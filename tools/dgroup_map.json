@@ -1,0 +1,7347 @@
+{
+  "scalar_region": "0x4C00..0x519E",
+  "array_region": "0x0000..0x4BFF",
+  "scalar_count": 357,
+  "verified_scalar_count": 66,
+  "array_count": 123,
+  "verified_array_count": 10,
+  "active_scalars_covered": "357/357",
+  "active_arrays_covered": "123/123",
+  "missing_scalars": [],
+  "missing_arrays": [],
+  "scalars": {
+    "0x4C66": {
+      "offset": 19558,
+      "name": "G_4C66_JTCOOL",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JTCOOL",
+      "verified": false,
+      "reads": [
+        "JTCOOL"
+      ],
+      "writes": [
+        "JTCOOL"
+      ],
+      "ref_count": 2
+    },
+    "0x4C92": {
+      "offset": 19602,
+      "name": "G_4C92_PRGST7",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by PRGST7HD",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 2
+    },
+    "0x4C96": {
+      "offset": 19606,
+      "name": "QUEN_TEMP",
+      "type": "f32",
+      "size": 4,
+      "description": "Start quench bath temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "CURRENT.AMB",
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CURRENT.AMB",
+        "MAIN"
+      ],
+      "ref_count": 29
+    },
+    "0x4C98": {
+      "offset": 19608,
+      "name": "G_4C98_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4C9A": {
+      "offset": 19610,
+      "name": "END_QUENCH_TEMP",
+      "type": "f32",
+      "size": 4,
+      "description": "End quench bath temperature (C)",
+      "verified": true,
+      "reads": [
+        "CURRENT.AMB",
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CURRENT.AMB",
+        "MAIN"
+      ],
+      "ref_count": 33
+    },
+    "0x4C9C": {
+      "offset": 19612,
+      "name": "G_4C9C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4C9E": {
+      "offset": 19614,
+      "name": "AMB_TEMP",
+      "type": "f32",
+      "size": 4,
+      "description": "Final ambient temperature (C)",
+      "verified": true,
+      "reads": [
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "JPRAT2",
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4CA0": {
+      "offset": 19616,
+      "name": "G_4CA0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4CA6": {
+      "offset": 19622,
+      "name": "Ac1",
+      "type": "f32",
+      "size": 4,
+      "description": "Ac1 critical temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 20
+    },
+    "0x4CAA": {
+      "offset": 19626,
+      "name": "Ac3",
+      "type": "f32",
+      "size": 4,
+      "description": "Ac3/Acm critical temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 31
+    },
+    "0x4CAE": {
+      "offset": 19630,
+      "name": "G_4CAE_JPRAT2",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JPRAT2, JPROT2",
+      "verified": false,
+      "reads": [
+        "JPRAT2",
+        "JPROT2"
+      ],
+      "writes": [
+        "JPRAT2"
+      ],
+      "ref_count": 15
+    },
+    "0x4CB2": {
+      "offset": 19634,
+      "name": "FLG_P",
+      "type": "i16",
+      "size": 2,
+      "description": "Pearlite nose flag",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 11
+    },
+    "0x4CB6": {
+      "offset": 19638,
+      "name": "AUS_TEMP",
+      "type": "f32",
+      "size": 4,
+      "description": "Austenitizing temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI",
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "MAIN"
+      ],
+      "ref_count": 74
+    },
+    "0x4CB8": {
+      "offset": 19640,
+      "name": "G_4CB8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4CBA": {
+      "offset": 19642,
+      "name": "Bn_temp",
+      "type": "f32",
+      "size": 4,
+      "description": "Bainite nose temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 14
+    },
+    "0x4CBE": {
+      "offset": 19646,
+      "name": "Bs",
+      "type": "f32",
+      "size": 4,
+      "description": "Bainite start temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 32
+    },
+    "0x4CC2": {
+      "offset": 19650,
+      "name": "tb_nose",
+      "type": "f32",
+      "size": 4,
+      "description": "Bainite nose time (s)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 10
+    },
+    "0x4CC6": {
+      "offset": 19654,
+      "name": "Jb_t",
+      "type": "f32",
+      "size": 4,
+      "description": "JBAIN transition time (s)",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "JBAIN"
+      ],
+      "writes": [
+        "JAREA3",
+        "JBAIN"
+      ],
+      "ref_count": 44
+    },
+    "0x4CCA": {
+      "offset": 19658,
+      "name": "Jb_T",
+      "type": "f32",
+      "size": 4,
+      "description": "JBAIN transition temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JAREA3",
+        "JBAIN"
+      ],
+      "writes": [
+        "JAREA3",
+        "JBAIN"
+      ],
+      "ref_count": 62
+    },
+    "0x4CCE": {
+      "offset": 19662,
+      "name": "FLG_B",
+      "type": "i16",
+      "size": 2,
+      "description": "Bainite flag",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 10
+    },
+    "0x4CD2": {
+      "offset": 19666,
+      "name": "C_cur",
+      "type": "f32",
+      "size": 4,
+      "description": "Current node effective carbon (%)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "PRGST7HD"
+      ],
+      "ref_count": 229
+    },
+    "0x4CD6": {
+      "offset": 19670,
+      "name": "C",
+      "type": "f32",
+      "size": 4,
+      "description": "Base steel carbon (%)",
+      "verified": true,
+      "reads": [
+        "MAIN",
+        "SINGLINIT"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 16
+    },
+    "0x4CD8": {
+      "offset": 19672,
+      "name": "G_4CD8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4CDA": {
+      "offset": 19674,
+      "name": "Cr",
+      "type": "f32",
+      "size": 4,
+      "description": "Chromium (%)",
+      "verified": true,
+      "reads": [
+        "CALC.K",
+        "CCTCTRL",
+        "JHISI",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CALC.K",
+        "CCTCTRL",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "ref_count": 116
+    },
+    "0x4CDC": {
+      "offset": 19676,
+      "name": "G_4CDC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4CDE": {
+      "offset": 19678,
+      "name": "Cu",
+      "type": "f32",
+      "size": 4,
+      "description": "Copper (%)",
+      "verified": true,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 7
+    },
+    "0x4CE0": {
+      "offset": 19680,
+      "name": "G_4CE0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4CE2": {
+      "offset": 19682,
+      "name": "tc_nose",
+      "type": "f32",
+      "size": 4,
+      "description": "Cementite/carbide nose time (s)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [
+        "CCTCTRL"
+      ],
+      "ref_count": 4
+    },
+    "0x4CE6": {
+      "offset": 19686,
+      "name": "G_4CE6_CCTCTR",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by CCTCTRL",
+      "verified": false,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [
+        "CCTCTRL"
+      ],
+      "ref_count": 7
+    },
+    "0x4CEA": {
+      "offset": 19690,
+      "name": "Tc_nose",
+      "type": "f32",
+      "size": 4,
+      "description": "Cementite/carbide nose temp (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [
+        "CCTCTRL"
+      ],
+      "ref_count": 7
+    },
+    "0x4CF2": {
+      "offset": 19698,
+      "name": "G_4CF2_CCTCTR",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by CCTCTRL, JPRAT2",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "JPRAT2"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JPRAT2"
+      ],
+      "ref_count": 16
+    },
+    "0x4CF6": {
+      "offset": 19702,
+      "name": "log_slope",
+      "type": "f32",
+      "size": 4,
+      "description": "Log cooling slope in JAREA3",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 16
+    },
+    "0x4CFA": {
+      "offset": 19706,
+      "name": "FLG_JB1",
+      "type": "i16",
+      "size": 2,
+      "description": "JBAIN1 flag",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JBAIN1"
+      ],
+      "ref_count": 4
+    },
+    "0x4CFE": {
+      "offset": 19710,
+      "name": "G_4CFE_JPRAT2",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JPRAT2",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [
+        "JPRAT2"
+      ],
+      "ref_count": 18
+    },
+    "0x4D02": {
+      "offset": 19714,
+      "name": "G_4D02_JPRAT2",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JPRAT2",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [
+        "JPRAT2"
+      ],
+      "ref_count": 4
+    },
+    "0x4D06": {
+      "offset": 19718,
+      "name": "X_t",
+      "type": "f32",
+      "size": 4,
+      "description": "Pearlite/bainite overlap time X",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 25
+    },
+    "0x4D0A": {
+      "offset": 19722,
+      "name": "X_T",
+      "type": "f32",
+      "size": 4,
+      "description": "Pearlite/bainite overlap temp X",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 23
+    },
+    "0x4D0E": {
+      "offset": 19726,
+      "name": "G_4D0E_JPRAT2",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JPRAT2",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [
+        "JPRAT2"
+      ],
+      "ref_count": 5
+    },
+    "0x4D12": {
+      "offset": 19730,
+      "name": "tf_nose",
+      "type": "f32",
+      "size": 4,
+      "description": "Ferrite nose time (s)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 6
+    },
+    "0x4D16": {
+      "offset": 19734,
+      "name": "Tf_nose",
+      "type": "f32",
+      "size": 4,
+      "description": "Ferrite nose temp (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 8
+    },
+    "0x4D1A": {
+      "offset": 19738,
+      "name": "G_4D1A_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x4D1C": {
+      "offset": 19740,
+      "name": "G_4D1C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4D1E": {
+      "offset": 19742,
+      "name": "G_4D1E_CARBON",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by CARBON.AXIS, CCTCTRL, JAREA3, JPRAT2",
+      "verified": false,
+      "reads": [
+        "CARBON.AXIS",
+        "CCTCTRL",
+        "JAREA3",
+        "JPRAT2",
+        "JTCOOL",
+        "MAIN"
+      ],
+      "writes": [
+        "CARBON.AXIS",
+        "CCTCTRL",
+        "JAREA3",
+        "JPRAT2",
+        "JTCOOL",
+        "MAIN"
+      ],
+      "ref_count": 55
+    },
+    "0x4D20": {
+      "offset": 19744,
+      "name": "Mn",
+      "type": "f32",
+      "size": 4,
+      "description": "Manganese (%)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "MAIN"
+      ],
+      "ref_count": 86
+    },
+    "0x4D22": {
+      "offset": 19746,
+      "name": "G_4D22_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4D24": {
+      "offset": 19748,
+      "name": "Mo",
+      "type": "f32",
+      "size": 4,
+      "description": "Molybdenum (%)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "ref_count": 135
+    },
+    "0x4D26": {
+      "offset": 19750,
+      "name": "G_4D26_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4D28": {
+      "offset": 19752,
+      "name": "Ms",
+      "type": "f32",
+      "size": 4,
+      "description": "Martensite start temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI",
+        "PRGST7HD"
+      ],
+      "ref_count": 28
+    },
+    "0x4D2C": {
+      "offset": 19756,
+      "name": "Mf",
+      "type": "f32",
+      "size": 4,
+      "description": "Martensite finish temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 3
+    },
+    "0x4D30": {
+      "offset": 19760,
+      "name": "Ni",
+      "type": "f32",
+      "size": 4,
+      "description": "Nickel (%)",
+      "verified": true,
+      "reads": [
+        "CALC.K",
+        "CCTCTRL",
+        "JHISI",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "ref_count": 149
+    },
+    "0x4D32": {
+      "offset": 19762,
+      "name": "G_4D32_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4D34": {
+      "offset": 19764,
+      "name": "Tp_nose",
+      "type": "f32",
+      "size": 4,
+      "description": "Pearlite nose temp (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 13
+    },
+    "0x4D38": {
+      "offset": 19768,
+      "name": "tp_nose",
+      "type": "f32",
+      "size": 4,
+      "description": "Pearlite nose time (s)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI"
+      ],
+      "ref_count": 11
+    },
+    "0x4D3C": {
+      "offset": 19772,
+      "name": "Si",
+      "type": "f32",
+      "size": 4,
+      "description": "Silicon (%)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "ref_count": 43
+    },
+    "0x4D3E": {
+      "offset": 19774,
+      "name": "G_4D3E_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4D40": {
+      "offset": 19776,
+      "name": "Y_t",
+      "type": "f32",
+      "size": 4,
+      "description": "Overlap time Y",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 7
+    },
+    "0x4D44": {
+      "offset": 19780,
+      "name": "Y_T",
+      "type": "f32",
+      "size": 4,
+      "description": "Overlap temp Y",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 6
+    },
+    "0x4D48": {
+      "offset": 19784,
+      "name": "AUS_TIME",
+      "type": "f32",
+      "size": 4,
+      "description": "Austenitizing time (min)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JHISI",
+        "MAIN",
+        "TITLE"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JHISI",
+        "MAIN"
+      ],
+      "ref_count": 21
+    },
+    "0x4D4A": {
+      "offset": 19786,
+      "name": "G_4D4A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN, TITLE",
+      "verified": false,
+      "reads": [
+        "MAIN",
+        "TITLE"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x4D4C": {
+      "offset": 19788,
+      "name": "G_4D4C_CCTCTR",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by CCTCTRL, CCTSCREE",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "CCTSCREE"
+      ],
+      "ref_count": 6
+    },
+    "0x4D50": {
+      "offset": 19792,
+      "name": "T_jb1",
+      "type": "f32",
+      "size": 4,
+      "description": "JBAIN1 temperature (C)",
+      "verified": true,
+      "reads": [
+        "CCTSCREE",
+        "JAREA3",
+        "JBAIN1"
+      ],
+      "writes": [
+        "JBAIN1"
+      ],
+      "ref_count": 28
+    },
+    "0x4D54": {
+      "offset": 19796,
+      "name": "LN10",
+      "type": "f32",
+      "size": 4,
+      "description": "Natural log of 10 constant (2.303f)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "CCTSCREE",
+        "JAREA3",
+        "JBAIN",
+        "JBAIN1",
+        "JHISI",
+        "JTCOOL",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "CCTSCREE",
+        "JAREA3",
+        "JBAIN",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "ref_count": 80
+    },
+    "0x4D58": {
+      "offset": 19800,
+      "name": "G_4D58_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4D60": {
+      "offset": 19808,
+      "name": "DIAM",
+      "type": "f32",
+      "size": 4,
+      "description": "Part diameter/thickness",
+      "verified": true,
+      "reads": [
+        "BOXDRAW",
+        "JPRAT2",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 11
+    },
+    "0x4D62": {
+      "offset": 19810,
+      "name": "G_4D62_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4D64": {
+      "offset": 19812,
+      "name": "V",
+      "type": "f32",
+      "size": 4,
+      "description": "Vanadium (%)",
+      "verified": true,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 7
+    },
+    "0x4D66": {
+      "offset": 19814,
+      "name": "G_4D66_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4D68": {
+      "offset": 19816,
+      "name": "G_4D68_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by CCTSCREE, MAIN, PRGST7HD, TITLE",
+      "verified": false,
+      "reads": [
+        "CCTSCREE",
+        "MAIN",
+        "PRGST7HD",
+        "TITLE"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 13
+    },
+    "0x4D70": {
+      "offset": 19824,
+      "name": "G_4D70_JPRAT2",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JPRAT2",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [
+        "JPRAT2"
+      ],
+      "ref_count": 3
+    },
+    "0x4D74": {
+      "offset": 19828,
+      "name": "G_4D74_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3, JPRAT2, JPROT2",
+      "verified": false,
+      "reads": [
+        "JAREA3",
+        "JPRAT2",
+        "JPROT2"
+      ],
+      "writes": [
+        "JAREA3",
+        "JPRAT2",
+        "JPROT2"
+      ],
+      "ref_count": 14
+    },
+    "0x4D78": {
+      "offset": 19832,
+      "name": "G_4D78_BOXDRA",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by BOXDRAW, CARBON.AXIS, CCTSCREE, DEPTH.AXIS",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "CARBON.AXIS",
+        "CCTSCREE",
+        "DEPTH.AXIS",
+        "FILESPACE",
+        "HARDNESS.AXIS",
+        "JPRAT2",
+        "JPROT2",
+        "JTCOOL",
+        "MAIN",
+        "PRGST7HD",
+        "SINGLINIT"
+      ],
+      "writes": [
+        "BOXDRAW",
+        "CARBON.AXIS",
+        "CCTSCREE",
+        "DEPTH.AXIS",
+        "FILESPACE",
+        "HARDNESS.AXIS",
+        "JPRAT2",
+        "JTCOOL",
+        "MAIN",
+        "PRGST7HD",
+        "SINGLINIT"
+      ],
+      "ref_count": 143
+    },
+    "0x4D7A": {
+      "offset": 19834,
+      "name": "PCT",
+      "type": "f32",
+      "size": 4,
+      "description": "Shared percent transformed in JAREA3",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "JBAIN",
+        "SBJPEAR"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "CCTSCREE",
+        "JAREA3",
+        "SBJPEAR"
+      ],
+      "ref_count": 117
+    },
+    "0x4D7E": {
+      "offset": 19838,
+      "name": "t_jb1",
+      "type": "f32",
+      "size": 4,
+      "description": "JBAIN1 time (s)",
+      "verified": true,
+      "reads": [
+        "CCTSCREE",
+        "JAREA3"
+      ],
+      "writes": [
+        "JBAIN1"
+      ],
+      "ref_count": 17
+    },
+    "0x4D82": {
+      "offset": 19842,
+      "name": "TEMPER_FACTOR",
+      "type": "f32",
+      "size": 4,
+      "description": "Tempering factor (AC3 line 1 field 1)",
+      "verified": true,
+      "reads": [
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4D84": {
+      "offset": 19844,
+      "name": "G_4D84_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x4D86": {
+      "offset": 19846,
+      "name": "G_4D86_BOXDRA",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by BOXDRAW, DEPTH.AXIS",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "DEPTH.AXIS"
+      ],
+      "writes": [
+        "BOXDRAW"
+      ],
+      "ref_count": 10
+    },
+    "0x4D8A": {
+      "offset": 19850,
+      "name": "CARB_SCALE_MAX",
+      "type": "f32",
+      "size": 4,
+      "description": "Carbon axis max (AC3 line 5)",
+      "verified": true,
+      "reads": [
+        "BOXDRAW",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4D8C": {
+      "offset": 19852,
+      "name": "G_4D8C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x4D8E": {
+      "offset": 19854,
+      "name": "G_4D8E_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 3
+    },
+    "0x4D92": {
+      "offset": 19858,
+      "name": "G_4D92_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 2
+    },
+    "0x4D96": {
+      "offset": 19862,
+      "name": "G_4D96_CCTSCR",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by CCTSCREE, JAREA3",
+      "verified": false,
+      "reads": [
+        "CCTSCREE",
+        "JAREA3"
+      ],
+      "writes": [
+        "CCTSCREE",
+        "JAREA3"
+      ],
+      "ref_count": 11
+    },
+    "0x4D9A": {
+      "offset": 19866,
+      "name": "G_4D9A_JAREA3",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 3
+    },
+    "0x4D9C": {
+      "offset": 19868,
+      "name": "G_4D9C_JAREA3",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 6
+    },
+    "0x4D9E": {
+      "offset": 19870,
+      "name": "G_4D9E_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 27
+    },
+    "0x4DA2": {
+      "offset": 19874,
+      "name": "G_4DA2_CCTSCR",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by CCTSCREE, JAREA3, JBAIN1",
+      "verified": false,
+      "reads": [
+        "JBAIN1"
+      ],
+      "writes": [
+        "CCTSCREE",
+        "JAREA3"
+      ],
+      "ref_count": 6
+    },
+    "0x4DA4": {
+      "offset": 19876,
+      "name": "G_4DA4_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 6
+    },
+    "0x4DA8": {
+      "offset": 19880,
+      "name": "G_4DA8_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 6
+    },
+    "0x4DAC": {
+      "offset": 19884,
+      "name": "G_4DAC_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 6
+    },
+    "0x4DB0": {
+      "offset": 19888,
+      "name": "dT_dt",
+      "type": "f32",
+      "size": 4,
+      "description": "Cooling rate dT/dt",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 14
+    },
+    "0x4DB4": {
+      "offset": 19892,
+      "name": "G_4DB4_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by JPRAT2, MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "JPRAT2",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4DB6": {
+      "offset": 19894,
+      "name": "G_4DB6_JAREA3",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 26
+    },
+    "0x4DB8": {
+      "offset": 19896,
+      "name": "G_4DB8_JAREA3",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by JAREA3",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 4
+    },
+    "0x4DBC": {
+      "offset": 19900,
+      "name": "G_4DBC_CCTCTR",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by CCTCTRL, CCTSCREE, JAREA3, JBAIN",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "CCTSCREE",
+        "JAREA3",
+        "JBAIN",
+        "JBAIN1",
+        "JTCOOL",
+        "PRGST7HD",
+        "SBJPEAR"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "CCTSCREE",
+        "PRGST7HD"
+      ],
+      "ref_count": 234
+    },
+    "0x4DBE": {
+      "offset": 19902,
+      "name": "G_4DBE_CCTSCR",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by CCTSCREE, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE",
+        "PRGST7HD"
+      ],
+      "ref_count": 7
+    },
+    "0x4DC2": {
+      "offset": 19906,
+      "name": "G_4DC2_PRGST7",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by PRGST7HD",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 1
+    },
+    "0x4DC6": {
+      "offset": 19910,
+      "name": "C_SURFACE",
+      "type": "f32",
+      "size": 4,
+      "description": "Surface carbon target (AC3 line 3)",
+      "verified": true,
+      "reads": [
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 12
+    },
+    "0x4DC8": {
+      "offset": 19912,
+      "name": "G_4DC8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4DCA": {
+      "offset": 19914,
+      "name": "CASE_DEPTH",
+      "type": "f32",
+      "size": 4,
+      "description": "Case depth (AC3 line 3)",
+      "verified": true,
+      "reads": [
+        "BOXDRAW",
+        "CCTCTRL",
+        "CCTSCREE",
+        "MAIN",
+        "PRGST7HD",
+        "SINGLINIT"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 20
+    },
+    "0x4DCC": {
+      "offset": 19916,
+      "name": "G_4DCC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4DCE": {
+      "offset": 19918,
+      "name": "G_4DCE_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 5
+    },
+    "0x4DD2": {
+      "offset": 19922,
+      "name": "G_4DD2_PRGST7",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by JAREA3, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 2
+    },
+    "0x4DD4": {
+      "offset": 19924,
+      "name": "G_4DD4_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by BOXDRAW, CCTSCREE, MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "CCTSCREE",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4DD8": {
+      "offset": 19928,
+      "name": "IS_METRIC_LEN",
+      "type": "i16",
+      "size": 2,
+      "description": "Metric length flag (mm vs in)",
+      "verified": true,
+      "reads": [
+        "DDEPTH",
+        "DEPTH.AXIS",
+        "DUNIT",
+        "INTOMM",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 9
+    },
+    "0x4DDA": {
+      "offset": 19930,
+      "name": "IS_CELSIUS",
+      "type": "i16",
+      "size": 2,
+      "description": "Celsius temperature flag (C vs F)",
+      "verified": true,
+      "reads": [
+        "CCTSCREE",
+        "DTEMP",
+        "FTOC",
+        "MAIN",
+        "TUNIT"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4DDC": {
+      "offset": 19932,
+      "name": "G_4DDC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4DDE": {
+      "offset": 19934,
+      "name": "G_4DDE_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN, TITLE",
+      "verified": false,
+      "reads": [
+        "MAIN",
+        "TITLE"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x4DE2": {
+      "offset": 19938,
+      "name": "TMPR_TEMP",
+      "type": "f32",
+      "size": 4,
+      "description": "Tempering temperature (C)",
+      "verified": true,
+      "reads": [
+        "BOXDRAW",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4DE4": {
+      "offset": 19940,
+      "name": "G_4DE4_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4DE6": {
+      "offset": 19942,
+      "name": "TMPR_TIME",
+      "type": "f32",
+      "size": 4,
+      "description": "Tempering time (min)",
+      "verified": true,
+      "reads": [
+        "MAIN",
+        "PRGST7HD",
+        "TITLE"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 8
+    },
+    "0x4DE8": {
+      "offset": 19944,
+      "name": "G_4DE8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN, TITLE",
+      "verified": false,
+      "reads": [
+        "MAIN",
+        "TITLE"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4DEA": {
+      "offset": 19946,
+      "name": "G_4DEA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 12
+    },
+    "0x4DEC": {
+      "offset": 19948,
+      "name": "G_4DEC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 11
+    },
+    "0x4DEE": {
+      "offset": 19950,
+      "name": "Jp_t",
+      "type": "f32",
+      "size": 4,
+      "description": "SBJPEAR transition time (s)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JAREA3",
+        "JBAIN1"
+      ],
+      "writes": [
+        "JAREA3",
+        "SBJPEAR"
+      ],
+      "ref_count": 27
+    },
+    "0x4DF2": {
+      "offset": 19954,
+      "name": "Jp_T",
+      "type": "f32",
+      "size": 4,
+      "description": "SBJPEAR transition temp (C)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "JAREA3",
+        "JBAIN1",
+        "SBJPEAR"
+      ],
+      "writes": [
+        "JAREA3",
+        "SBJPEAR"
+      ],
+      "ref_count": 36
+    },
+    "0x4DF6": {
+      "offset": 19958,
+      "name": "ERROR_ABORT_FLAG",
+      "type": "i16",
+      "size": 2,
+      "description": "Calculation abort/error flag",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "MAIN"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "ref_count": 21
+    },
+    "0x4DF8": {
+      "offset": 19960,
+      "name": "G_4DF8_CCTCTR",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by CCTCTRL, JPRAT2, MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 40
+    },
+    "0x4DFC": {
+      "offset": 19964,
+      "name": "G_4DFC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4DFE": {
+      "offset": 19966,
+      "name": "ACCURACY_MODE",
+      "type": "i16",
+      "size": 2,
+      "description": "Heat transfer accuracy mode (1/2/3)",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "JBAIN1",
+        "JPRAT2",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 14
+    },
+    "0x4E00": {
+      "offset": 19968,
+      "name": "CARBON_MODE",
+      "type": "str_desc",
+      "size": 4,
+      "description": "UNIFORM vs NON-UNIFORM carbon mode",
+      "verified": true,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4E04": {
+      "offset": 19972,
+      "name": "G_4E04_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by BOX, BOXDRAW, C.COLOR, CCTSCREE",
+      "verified": false,
+      "reads": [
+        "BOX",
+        "BOXDRAW",
+        "C.COLOR",
+        "CCTSCREE",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 12
+    },
+    "0x4E06": {
+      "offset": 19974,
+      "name": "G_4E06_CCTSCR",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by CCTSCREE, JTCOOL",
+      "verified": false,
+      "reads": [
+        "CCTSCREE",
+        "JTCOOL"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 14
+    },
+    "0x4E08": {
+      "offset": 19976,
+      "name": "GS",
+      "type": "f32",
+      "size": 4,
+      "description": "ASTM grain size number",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "MAIN"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "MAIN"
+      ],
+      "ref_count": 17
+    },
+    "0x4E0A": {
+      "offset": 19978,
+      "name": "G_4E0A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x4E0C": {
+      "offset": 19980,
+      "name": "P_PHOSPHORUS",
+      "type": "f32",
+      "size": 4,
+      "description": "Phosphorus (%)",
+      "verified": true,
+      "reads": [
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "ref_count": 9
+    },
+    "0x4E0E": {
+      "offset": 19982,
+      "name": "G_4E0E_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4E10": {
+      "offset": 19984,
+      "name": "G_4E10_PRGST7",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by PRGST7HD",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 1
+    },
+    "0x4E12": {
+      "offset": 19986,
+      "name": "G_4E12_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by CCTCTRL, JPRAT2, MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 34
+    },
+    "0x4E14": {
+      "offset": 19988,
+      "name": "G_4E14_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN, PRGST7HD",
+      "verified": false,
+      "reads": [
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 26
+    },
+    "0x4E16": {
+      "offset": 19990,
+      "name": "AGIT",
+      "type": "f32",
+      "size": 4,
+      "description": "Quenchant agitation (AC3 line 6 field 3)",
+      "verified": true,
+      "reads": [
+        "CALC.AGIT",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4E18": {
+      "offset": 19992,
+      "name": "G_4E18_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x4E1A": {
+      "offset": 19994,
+      "name": "HRD_SCALE_MAX1",
+      "type": "f32",
+      "size": 4,
+      "description": "Hardness plot scale max 1",
+      "verified": true,
+      "reads": [
+        "BOXDRAW",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4E1C": {
+      "offset": 19996,
+      "name": "G_4E1C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x4E1E": {
+      "offset": 19998,
+      "name": "HARDNESS_SCALE",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Hardness scale RC vs HV",
+      "verified": true,
+      "reads": [
+        "HARDNESS.AXIS",
+        "MAIN",
+        "RCREG",
+        "TITLE"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 15
+    },
+    "0x4E22": {
+      "offset": 20002,
+      "name": "G_4E22_BOXDRA",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by BOXDRAW, CARBON.AXIS",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "CARBON.AXIS"
+      ],
+      "writes": [
+        "BOXDRAW"
+      ],
+      "ref_count": 6
+    },
+    "0x4E26": {
+      "offset": 20006,
+      "name": "G_4E26_BOXDRA",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by BOXDRAW, CARBON.AXIS",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "CARBON.AXIS"
+      ],
+      "writes": [
+        "BOXDRAW"
+      ],
+      "ref_count": 9
+    },
+    "0x4E2A": {
+      "offset": 20010,
+      "name": "G_4E2A_DEPTH_",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by DEPTH.AXIS",
+      "verified": false,
+      "reads": [
+        "DEPTH.AXIS"
+      ],
+      "writes": [
+        "DEPTH.AXIS"
+      ],
+      "ref_count": 12
+    },
+    "0x4E2E": {
+      "offset": 20014,
+      "name": "G_4E2E_DEPTH_",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by DEPTH.AXIS",
+      "verified": false,
+      "reads": [
+        "DEPTH.AXIS"
+      ],
+      "writes": [
+        "DEPTH.AXIS"
+      ],
+      "ref_count": 2
+    },
+    "0x4E32": {
+      "offset": 20018,
+      "name": "G_4E32_BOXDRA",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by BOXDRAW, HARDNESS.AXIS",
+      "verified": false,
+      "reads": [
+        "HARDNESS.AXIS"
+      ],
+      "writes": [
+        "BOXDRAW"
+      ],
+      "ref_count": 2
+    },
+    "0x4E36": {
+      "offset": 20022,
+      "name": "HRD_SCALE_MAX2",
+      "type": "f32",
+      "size": 4,
+      "description": "Hardness plot scale max 2",
+      "verified": true,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 7
+    },
+    "0x4E38": {
+      "offset": 20024,
+      "name": "G_4E38_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x4E3E": {
+      "offset": 20030,
+      "name": "G_4E3E_PRGST7",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by PRGST7HD",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 19
+    },
+    "0x4E42": {
+      "offset": 20034,
+      "name": "G_4E42_PRGST7",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by PRGST7HD",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 40
+    },
+    "0x4E46": {
+      "offset": 20038,
+      "name": "G_4E46_PRGST7",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by PRGST7HD",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x4E4A": {
+      "offset": 20042,
+      "name": "GEOM_FLAG",
+      "type": "i16",
+      "size": 2,
+      "description": "Geometry flag (round/flat)",
+      "verified": true,
+      "reads": [
+        "CURRENT.AMB",
+        "JPRAT2",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 12
+    },
+    "0x4E4C": {
+      "offset": 20044,
+      "name": "G_4E4C_JPRAT2",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by CURRENT.AMB, JPRAT2",
+      "verified": false,
+      "reads": [
+        "CURRENT.AMB"
+      ],
+      "writes": [
+        "JPRAT2"
+      ],
+      "ref_count": 6
+    },
+    "0x4E50": {
+      "offset": 20048,
+      "name": "QUENCH_SOURCE",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Quenchant source name/LIB",
+      "verified": true,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4E54": {
+      "offset": 20052,
+      "name": "G_4E54_CCTCTR",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by CCTCTRL, JPRAT2, MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "CCTCTRL",
+        "JPRAT2"
+      ],
+      "ref_count": 4
+    },
+    "0x4E56": {
+      "offset": 20054,
+      "name": "BATCH_MODE",
+      "type": "i16",
+      "size": 2,
+      "description": "Headless CLI batch flag (0xFFFF)",
+      "verified": true,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4E5E": {
+      "offset": 20062,
+      "name": "G_4E5E_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4E6A": {
+      "offset": 20074,
+      "name": "G_4E6A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4E6C": {
+      "offset": 20076,
+      "name": "G_4E6C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x4E6E": {
+      "offset": 20078,
+      "name": "G_4E6E_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4E72": {
+      "offset": 20082,
+      "name": "G_4E72_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4E74": {
+      "offset": 20084,
+      "name": "G_4E74_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4E78": {
+      "offset": 20088,
+      "name": "G_4E78_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4E7C": {
+      "offset": 20092,
+      "name": "G_4E7C_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x4E84": {
+      "offset": 20100,
+      "name": "G_4E84_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 161
+    },
+    "0x4E88": {
+      "offset": 20104,
+      "name": "G_4E88_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 5
+    },
+    "0x4E8C": {
+      "offset": 20108,
+      "name": "G_4E8C_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 12
+    },
+    "0x4E90": {
+      "offset": 20112,
+      "name": "G_4E90_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4E9A": {
+      "offset": 20122,
+      "name": "G_4E9A_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 41
+    },
+    "0x4E9E": {
+      "offset": 20126,
+      "name": "G_4E9E_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4EA0": {
+      "offset": 20128,
+      "name": "G_4EA0_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EA4": {
+      "offset": 20132,
+      "name": "G_4EA4_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EA8": {
+      "offset": 20136,
+      "name": "G_4EA8_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EAC": {
+      "offset": 20140,
+      "name": "G_4EAC_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EB0": {
+      "offset": 20144,
+      "name": "G_4EB0_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EB4": {
+      "offset": 20148,
+      "name": "G_4EB4_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EB8": {
+      "offset": 20152,
+      "name": "G_4EB8_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EBC": {
+      "offset": 20156,
+      "name": "G_4EBC_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EC0": {
+      "offset": 20160,
+      "name": "G_4EC0_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EC4": {
+      "offset": 20164,
+      "name": "Al_W",
+      "type": "f32",
+      "size": 4,
+      "description": "Aluminum (%)",
+      "verified": true,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 7
+    },
+    "0x4EC6": {
+      "offset": 20166,
+      "name": "G_4EC6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x4EC8": {
+      "offset": 20168,
+      "name": "G_4EC8_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4ECC": {
+      "offset": 20172,
+      "name": "G_4ECC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 11
+    },
+    "0x4ED2": {
+      "offset": 20178,
+      "name": "G_4ED2_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4ED6": {
+      "offset": 20182,
+      "name": "G_4ED6_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EDA": {
+      "offset": 20186,
+      "name": "G_4EDA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 14
+    },
+    "0x4EDC": {
+      "offset": 20188,
+      "name": "G_4EDC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4EDE": {
+      "offset": 20190,
+      "name": "G_4EDE_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 7
+    },
+    "0x4EE0": {
+      "offset": 20192,
+      "name": "G_4EE0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EE2": {
+      "offset": 20194,
+      "name": "G_4EE2_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 30
+    },
+    "0x4EE4": {
+      "offset": 20196,
+      "name": "G_4EE4_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 5
+    },
+    "0x4EE8": {
+      "offset": 20200,
+      "name": "G_4EE8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 12
+    },
+    "0x4EEA": {
+      "offset": 20202,
+      "name": "G_4EEA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4EEC": {
+      "offset": 20204,
+      "name": "G_4EEC_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 5
+    },
+    "0x4EF8": {
+      "offset": 20216,
+      "name": "G_4EF8_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4EFC": {
+      "offset": 20220,
+      "name": "G_4EFC_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4F00": {
+      "offset": 20224,
+      "name": "G_4F00_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4F06": {
+      "offset": 20230,
+      "name": "G_4F06_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 7
+    },
+    "0x4F08": {
+      "offset": 20232,
+      "name": "G_4F08_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4F12": {
+      "offset": 20242,
+      "name": "G_4F12_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x4F14": {
+      "offset": 20244,
+      "name": "G_4F14_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F18": {
+      "offset": 20248,
+      "name": "G_4F18_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F1C": {
+      "offset": 20252,
+      "name": "G_4F1C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 26
+    },
+    "0x4F1E": {
+      "offset": 20254,
+      "name": "G_4F1E_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F20": {
+      "offset": 20256,
+      "name": "G_4F20_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 21
+    },
+    "0x4F22": {
+      "offset": 20258,
+      "name": "G_4F22_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F24": {
+      "offset": 20260,
+      "name": "G_4F24_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F28": {
+      "offset": 20264,
+      "name": "G_4F28_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F2C": {
+      "offset": 20268,
+      "name": "G_4F2C_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4F30": {
+      "offset": 20272,
+      "name": "G_4F30_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4F34": {
+      "offset": 20276,
+      "name": "G_4F34_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4F38": {
+      "offset": 20280,
+      "name": "G_4F38_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 7
+    },
+    "0x4F3A": {
+      "offset": 20282,
+      "name": "G_4F3A_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F42": {
+      "offset": 20290,
+      "name": "G_4F42_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F46": {
+      "offset": 20294,
+      "name": "G_4F46_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F4A": {
+      "offset": 20298,
+      "name": "G_4F4A_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F4E": {
+      "offset": 20302,
+      "name": "G_4F4E_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F52": {
+      "offset": 20306,
+      "name": "G_4F52_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x4F56": {
+      "offset": 20310,
+      "name": "G_4F56_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x4F5A": {
+      "offset": 20314,
+      "name": "G_4F5A_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4F5E": {
+      "offset": 20318,
+      "name": "G_4F5E_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4F62": {
+      "offset": 20322,
+      "name": "G_4F62_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4F68": {
+      "offset": 20328,
+      "name": "G_4F68_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F6C": {
+      "offset": 20332,
+      "name": "G_4F6C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F70": {
+      "offset": 20336,
+      "name": "G_4F70_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F74": {
+      "offset": 20340,
+      "name": "G_4F74_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F78": {
+      "offset": 20344,
+      "name": "G_4F78_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F7C": {
+      "offset": 20348,
+      "name": "G_4F7C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F80": {
+      "offset": 20352,
+      "name": "G_4F80_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4F88": {
+      "offset": 20360,
+      "name": "G_4F88_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 11
+    },
+    "0x4F92": {
+      "offset": 20370,
+      "name": "G_4F92_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F96": {
+      "offset": 20374,
+      "name": "G_4F96_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4F98": {
+      "offset": 20376,
+      "name": "G_4F98_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4F9A": {
+      "offset": 20378,
+      "name": "G_4F9A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4F9C": {
+      "offset": 20380,
+      "name": "G_4F9C_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4FA8": {
+      "offset": 20392,
+      "name": "G_4FA8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4FAA": {
+      "offset": 20394,
+      "name": "G_4FAA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4FB0": {
+      "offset": 20400,
+      "name": "G_4FB0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 12
+    },
+    "0x4FB2": {
+      "offset": 20402,
+      "name": "G_4FB2_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4FB4": {
+      "offset": 20404,
+      "name": "G_4FB4_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 23
+    },
+    "0x4FB8": {
+      "offset": 20408,
+      "name": "G_4FB8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 29
+    },
+    "0x4FBA": {
+      "offset": 20410,
+      "name": "G_4FBA_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FBE": {
+      "offset": 20414,
+      "name": "G_4FBE_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 5
+    },
+    "0x4FC0": {
+      "offset": 20416,
+      "name": "G_4FC0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 13
+    },
+    "0x4FC2": {
+      "offset": 20418,
+      "name": "G_4FC2_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x4FC4": {
+      "offset": 20420,
+      "name": "G_4FC4_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FC8": {
+      "offset": 20424,
+      "name": "G_4FC8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4FCA": {
+      "offset": 20426,
+      "name": "G_4FCA_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FCE": {
+      "offset": 20430,
+      "name": "G_4FCE_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FD2": {
+      "offset": 20434,
+      "name": "G_4FD2_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4FD4": {
+      "offset": 20436,
+      "name": "G_4FD4_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x4FD6": {
+      "offset": 20438,
+      "name": "G_4FD6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x4FD8": {
+      "offset": 20440,
+      "name": "G_4FD8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 9
+    },
+    "0x4FDA": {
+      "offset": 20442,
+      "name": "G_4FDA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x4FDC": {
+      "offset": 20444,
+      "name": "G_4FDC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x4FE2": {
+      "offset": 20450,
+      "name": "G_4FE2_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FE6": {
+      "offset": 20454,
+      "name": "G_4FE6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FE8": {
+      "offset": 20456,
+      "name": "G_4FE8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FEE": {
+      "offset": 20462,
+      "name": "G_4FEE_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FF0": {
+      "offset": 20464,
+      "name": "G_4FF0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FF2": {
+      "offset": 20466,
+      "name": "G_4FF2_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FF6": {
+      "offset": 20470,
+      "name": "G_4FF6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FF8": {
+      "offset": 20472,
+      "name": "G_4FF8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x4FFE": {
+      "offset": 20478,
+      "name": "G_4FFE_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5000": {
+      "offset": 20480,
+      "name": "G_5000_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5006": {
+      "offset": 20486,
+      "name": "G_5006_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5008": {
+      "offset": 20488,
+      "name": "G_5008_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x500E": {
+      "offset": 20494,
+      "name": "G_500E_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5010": {
+      "offset": 20496,
+      "name": "G_5010_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5012": {
+      "offset": 20498,
+      "name": "G_5012_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5014": {
+      "offset": 20500,
+      "name": "G_5014_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5016": {
+      "offset": 20502,
+      "name": "G_5016_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x501A": {
+      "offset": 20506,
+      "name": "G_501A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x5020": {
+      "offset": 20512,
+      "name": "G_5020_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5022": {
+      "offset": 20514,
+      "name": "G_5022_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5024": {
+      "offset": 20516,
+      "name": "G_5024_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5028": {
+      "offset": 20520,
+      "name": "G_5028_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 18
+    },
+    "0x502A": {
+      "offset": 20522,
+      "name": "G_502A_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5032": {
+      "offset": 20530,
+      "name": "G_5032_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x5036": {
+      "offset": 20534,
+      "name": "G_5036_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x503A": {
+      "offset": 20538,
+      "name": "G_503A_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x503E": {
+      "offset": 20542,
+      "name": "G_503E_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x504A": {
+      "offset": 20554,
+      "name": "G_504A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 10
+    },
+    "0x504C": {
+      "offset": 20556,
+      "name": "G_504C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x5050": {
+      "offset": 20560,
+      "name": "G_5050_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x5054": {
+      "offset": 20564,
+      "name": "G_5054_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x5058": {
+      "offset": 20568,
+      "name": "G_5058_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x505C": {
+      "offset": 20572,
+      "name": "G_505C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x5060": {
+      "offset": 20576,
+      "name": "G_5060_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x5064": {
+      "offset": 20580,
+      "name": "G_5064_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5068": {
+      "offset": 20584,
+      "name": "G_5068_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x5070": {
+      "offset": 20592,
+      "name": "G_5070_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5074": {
+      "offset": 20596,
+      "name": "G_5074_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5078": {
+      "offset": 20600,
+      "name": "G_5078_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x507C": {
+      "offset": 20604,
+      "name": "G_507C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5080": {
+      "offset": 20608,
+      "name": "G_5080_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5084": {
+      "offset": 20612,
+      "name": "G_5084_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5088": {
+      "offset": 20616,
+      "name": "G_5088_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x508C": {
+      "offset": 20620,
+      "name": "G_508C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x508E": {
+      "offset": 20622,
+      "name": "G_508E_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5090": {
+      "offset": 20624,
+      "name": "G_5090_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x5092": {
+      "offset": 20626,
+      "name": "G_5092_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x5094": {
+      "offset": 20628,
+      "name": "G_5094_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5096": {
+      "offset": 20630,
+      "name": "G_5096_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5098": {
+      "offset": 20632,
+      "name": "G_5098_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x509A": {
+      "offset": 20634,
+      "name": "G_509A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x509C": {
+      "offset": 20636,
+      "name": "G_509C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x509E": {
+      "offset": 20638,
+      "name": "G_509E_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50A0": {
+      "offset": 20640,
+      "name": "G_50A0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x50A6": {
+      "offset": 20646,
+      "name": "G_50A6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50A8": {
+      "offset": 20648,
+      "name": "G_50A8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50AA": {
+      "offset": 20650,
+      "name": "G_50AA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50AC": {
+      "offset": 20652,
+      "name": "G_50AC_MAIN",
+      "type": "str_desc",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50B0": {
+      "offset": 20656,
+      "name": "G_50B0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50B2": {
+      "offset": 20658,
+      "name": "G_50B2_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50B4": {
+      "offset": 20660,
+      "name": "G_50B4_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50B6": {
+      "offset": 20662,
+      "name": "G_50B6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50B8": {
+      "offset": 20664,
+      "name": "G_50B8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50BA": {
+      "offset": 20666,
+      "name": "G_50BA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50BC": {
+      "offset": 20668,
+      "name": "G_50BC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50BE": {
+      "offset": 20670,
+      "name": "G_50BE_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50C0": {
+      "offset": 20672,
+      "name": "G_50C0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50C2": {
+      "offset": 20674,
+      "name": "G_50C2_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50C4": {
+      "offset": 20676,
+      "name": "G_50C4_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50CA": {
+      "offset": 20682,
+      "name": "G_50CA_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50CC": {
+      "offset": 20684,
+      "name": "G_50CC_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50CE": {
+      "offset": 20686,
+      "name": "G_50CE_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50D2": {
+      "offset": 20690,
+      "name": "G_50D2_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x50D4": {
+      "offset": 20692,
+      "name": "G_50D4_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50D6": {
+      "offset": 20694,
+      "name": "G_50D6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50D8": {
+      "offset": 20696,
+      "name": "G_50D8_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50E0": {
+      "offset": 20704,
+      "name": "G_50E0_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50E2": {
+      "offset": 20706,
+      "name": "G_50E2_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50E4": {
+      "offset": 20708,
+      "name": "G_50E4_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50E6": {
+      "offset": 20710,
+      "name": "G_50E6_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x50E8": {
+      "offset": 20712,
+      "name": "G_50E8_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x50EE": {
+      "offset": 20718,
+      "name": "G_50EE_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x50FC": {
+      "offset": 20732,
+      "name": "G_50FC_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5100": {
+      "offset": 20736,
+      "name": "G_5100_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5102": {
+      "offset": 20738,
+      "name": "G_5102_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5104": {
+      "offset": 20740,
+      "name": "G_5104_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x5106": {
+      "offset": 20742,
+      "name": "G_5106_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x510A": {
+      "offset": 20746,
+      "name": "G_510A_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x510C": {
+      "offset": 20748,
+      "name": "G_510C_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5116": {
+      "offset": 20758,
+      "name": "G_5116_MAIN",
+      "type": "i16",
+      "size": 2,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 3
+    },
+    "0x511C": {
+      "offset": 20764,
+      "name": "G_511C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5120": {
+      "offset": 20768,
+      "name": "G_5120_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5124": {
+      "offset": 20772,
+      "name": "G_5124_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5128": {
+      "offset": 20776,
+      "name": "G_5128_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x512C": {
+      "offset": 20780,
+      "name": "G_512C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5130": {
+      "offset": 20784,
+      "name": "G_5130_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5134": {
+      "offset": 20788,
+      "name": "G_5134_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5138": {
+      "offset": 20792,
+      "name": "G_5138_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5140": {
+      "offset": 20800,
+      "name": "G_5140_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5144": {
+      "offset": 20804,
+      "name": "G_5144_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5148": {
+      "offset": 20808,
+      "name": "G_5148_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x514C": {
+      "offset": 20812,
+      "name": "G_514C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5150": {
+      "offset": 20816,
+      "name": "G_5150_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5154": {
+      "offset": 20820,
+      "name": "G_5154_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x515C": {
+      "offset": 20828,
+      "name": "G_515C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5160": {
+      "offset": 20832,
+      "name": "G_5160_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x5164": {
+      "offset": 20836,
+      "name": "G_5164_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5168": {
+      "offset": 20840,
+      "name": "G_5168_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x516C": {
+      "offset": 20844,
+      "name": "G_516C_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x5170": {
+      "offset": 20848,
+      "name": "G_5170_MAIN",
+      "type": "f32",
+      "size": 4,
+      "description": "Active scalar referenced by MAIN",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    }
+  },
+  "arrays": {
+    "0x0041": {
+      "offset": 65,
+      "name": "ARR_0041",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x0064": {
+      "offset": 100,
+      "name": "ARR_0064",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "DEPTH.AXIS"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x0082": {
+      "offset": 130,
+      "name": "ARR_0082",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x10A0": {
+      "offset": 4256,
+      "name": "ARR_10A0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x10A4": {
+      "offset": 4260,
+      "name": "H_TBL",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 152,
+      "description": "Quenchant h(T) table",
+      "verified": true,
+      "reads": [
+        "CALC.HT",
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 18
+    },
+    "0x10A6": {
+      "offset": 4262,
+      "name": "ARR_10A6",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10A8": {
+      "offset": 4264,
+      "name": "ARR_10A8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CALC.HT",
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 9
+    },
+    "0x10AA": {
+      "offset": 4266,
+      "name": "ARR_10AA",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10AC": {
+      "offset": 4268,
+      "name": "ARR_10AC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10AE": {
+      "offset": 4270,
+      "name": "ARR_10AE",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10B0": {
+      "offset": 4272,
+      "name": "ARR_10B0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10B2": {
+      "offset": 4274,
+      "name": "ARR_10B2",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10B4": {
+      "offset": 4276,
+      "name": "ARR_10B4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10B6": {
+      "offset": 4278,
+      "name": "ARR_10B6",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10B8": {
+      "offset": 4280,
+      "name": "ARR_10B8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10BA": {
+      "offset": 4282,
+      "name": "ARR_10BA",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10BC": {
+      "offset": 4284,
+      "name": "ARR_10BC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10BE": {
+      "offset": 4286,
+      "name": "ARR_10BE",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10C0": {
+      "offset": 4288,
+      "name": "ARR_10C0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10C2": {
+      "offset": 4290,
+      "name": "ARR_10C2",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10C4": {
+      "offset": 4292,
+      "name": "ARR_10C4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10C6": {
+      "offset": 4294,
+      "name": "ARR_10C6",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x10C8": {
+      "offset": 4296,
+      "name": "ARR_10C8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x10CA": {
+      "offset": 4298,
+      "name": "ARR_10CA",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x113C": {
+      "offset": 4412,
+      "name": "ARR_113C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 136,
+      "description": "1D array (136 B max)",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 10
+    },
+    "0x1190": {
+      "offset": 4496,
+      "name": "ARR_1190",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x11C4": {
+      "offset": 4548,
+      "name": "ARR_11C4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 8,
+      "description": "1D array (8 B max)",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [],
+      "ref_count": 7
+    },
+    "0x11CC": {
+      "offset": 4556,
+      "name": "ARR_11CC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 60,
+      "description": "1D array (60 B max)",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x11D0": {
+      "offset": 4560,
+      "name": "ARR_11D0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 4
+    },
+    "0x11D4": {
+      "offset": 4564,
+      "name": "ARR_11D4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 4
+    },
+    "0x11D8": {
+      "offset": 4568,
+      "name": "ARR_11D8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 4
+    },
+    "0x11DC": {
+      "offset": 4572,
+      "name": "ARR_11DC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 4
+    },
+    "0x11E0": {
+      "offset": 4576,
+      "name": "ARR_11E0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 4
+    },
+    "0x11E4": {
+      "offset": 4580,
+      "name": "ARR_11E4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 8
+    },
+    "0x11E8": {
+      "offset": 4584,
+      "name": "ARR_11E8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x11EC": {
+      "offset": 4588,
+      "name": "ARR_11EC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x11F0": {
+      "offset": 4592,
+      "name": "ARR_11F0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 21
+    },
+    "0x11F4": {
+      "offset": 4596,
+      "name": "ARR_11F4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x11F8": {
+      "offset": 4600,
+      "name": "ARR_11F8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 27
+    },
+    "0x11FC": {
+      "offset": 4604,
+      "name": "ARR_11FC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 17
+    },
+    "0x1200": {
+      "offset": 4608,
+      "name": "ARR_1200",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 11
+    },
+    "0x1204": {
+      "offset": 4612,
+      "name": "ARR_1204",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [
+        "JAREA3"
+      ],
+      "ref_count": 9
+    },
+    "0x1208": {
+      "offset": 4616,
+      "name": "ARR_1208",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 308,
+      "description": "1D array (308 B max)",
+      "verified": false,
+      "reads": [
+        "JTCOOL"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x12E6": {
+      "offset": 4838,
+      "name": "ARR_12E6",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x12E8": {
+      "offset": 4840,
+      "name": "ARR_12E8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x12EA": {
+      "offset": 4842,
+      "name": "ARR_12EA",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x12EC": {
+      "offset": 4844,
+      "name": "ARR_12EC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x12EE": {
+      "offset": 4846,
+      "name": "ARR_12EE",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x12F0": {
+      "offset": 4848,
+      "name": "ARR_12F0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x12FC": {
+      "offset": 4860,
+      "name": "ARR_12FC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x12FE": {
+      "offset": 4862,
+      "name": "ARR_12FE",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x1300": {
+      "offset": 4864,
+      "name": "ARR_1300",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x1302": {
+      "offset": 4866,
+      "name": "ARR_1302",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x1304": {
+      "offset": 4868,
+      "name": "ARR_1304",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x1306": {
+      "offset": 4870,
+      "name": "ARR_1306",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 1
+    },
+    "0x1310": {
+      "offset": 4880,
+      "name": "ARR_1310",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x1314": {
+      "offset": 4884,
+      "name": "ARR_1314",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1318": {
+      "offset": 4888,
+      "name": "ARR_1318",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 3
+    },
+    "0x131C": {
+      "offset": 4892,
+      "name": "ARR_131C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 3
+    },
+    "0x1320": {
+      "offset": 4896,
+      "name": "ARR_1320",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 9
+    },
+    "0x1324": {
+      "offset": 4900,
+      "name": "ARR_1324",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1328": {
+      "offset": 4904,
+      "name": "ARR_1328",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x132C": {
+      "offset": 4908,
+      "name": "ARR_132C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1330": {
+      "offset": 4912,
+      "name": "ARR_1330",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x133C": {
+      "offset": 4924,
+      "name": "ARR_133C",
+      "type": "f32",
+      "dims": 2,
+      "elem_stride": 4,
+      "row_stride_bytes": 88,
+      "max_size_bytes": 304,
+      "description": "2D array (304 B max)",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [],
+      "ref_count": 17
+    },
+    "0x1444": {
+      "offset": 5188,
+      "name": "ARR_1444",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x144C": {
+      "offset": 5196,
+      "name": "ARR_144C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1450": {
+      "offset": 5200,
+      "name": "ARR_1450",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1454": {
+      "offset": 5204,
+      "name": "ARR_1454",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1458": {
+      "offset": 5208,
+      "name": "ARR_1458",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x145C": {
+      "offset": 5212,
+      "name": "ARR_145C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1460": {
+      "offset": 5216,
+      "name": "ARR_1460",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x1464": {
+      "offset": 5220,
+      "name": "ARR_1464",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 4
+    },
+    "0x1468": {
+      "offset": 5224,
+      "name": "ARR_1468",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [
+        "CCTSCREE"
+      ],
+      "ref_count": 2
+    },
+    "0x146C": {
+      "offset": 5228,
+      "name": "ARR_146C",
+      "type": "f32",
+      "dims": 2,
+      "elem_stride": 4,
+      "row_stride_bytes": 16,
+      "max_size_bytes": 196,
+      "description": "2D array (196 B max)",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 41
+    },
+    "0x1480": {
+      "offset": 5248,
+      "name": "ARR_1480",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 5
+    },
+    "0x1484": {
+      "offset": 5252,
+      "name": "ARR_1484",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x1488": {
+      "offset": 5256,
+      "name": "ARR_1488",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 7
+    },
+    "0x14A0": {
+      "offset": 5280,
+      "name": "ARR_14A0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x14A4": {
+      "offset": 5284,
+      "name": "ARR_14A4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x14B0": {
+      "offset": 5296,
+      "name": "ARR_14B0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 5
+    },
+    "0x14B4": {
+      "offset": 5300,
+      "name": "ARR_14B4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x14DC": {
+      "offset": 5340,
+      "name": "t_eff",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Effective cooling time per node",
+      "verified": true,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [],
+      "ref_count": 6
+    },
+    "0x1530": {
+      "offset": 5424,
+      "name": "ARR_1530",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 84,
+      "description": "1D array (84 B max)",
+      "verified": false,
+      "reads": [
+        "JAREA3"
+      ],
+      "writes": [],
+      "ref_count": 42
+    },
+    "0x1584": {
+      "offset": 5508,
+      "name": "ARR_1584",
+      "type": "f32",
+      "dims": 2,
+      "elem_stride": 4,
+      "row_stride_bytes": 168,
+      "max_size_bytes": 420,
+      "description": "2D array (420 B max)",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "JAREA3",
+        "JBAIN"
+      ],
+      "writes": [],
+      "ref_count": 21
+    },
+    "0x1724": {
+      "offset": 5924,
+      "name": "ARR_1724",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x1728": {
+      "offset": 5928,
+      "name": "ARR_1728",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 2000,
+      "description": "1D array (2000 B max)",
+      "verified": false,
+      "reads": [
+        "JPRAT2",
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x1EF8": {
+      "offset": 7928,
+      "name": "ARR_1EF8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 2092,
+      "description": "1D array (2092 B max)",
+      "verified": false,
+      "reads": [
+        "JPRAT2",
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 7
+    },
+    "0x1EFC": {
+      "offset": 7932,
+      "name": "ARR_1EFC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x26D0": {
+      "offset": 9936,
+      "name": "t_prev",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Previous step time per node",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 5
+    },
+    "0x2724": {
+      "offset": 10020,
+      "name": "T_prev",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 168,
+      "description": "Previous step temp per node",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 10
+    },
+    "0x2778": {
+      "offset": 10104,
+      "name": "t_curr",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Current step time per node",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 6
+    },
+    "0x27CC": {
+      "offset": 10188,
+      "name": "T_curr",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 84,
+      "description": "Current step temp per node",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 60
+    },
+    "0x2820": {
+      "offset": 10272,
+      "name": "CCT",
+      "type": "f32",
+      "dims": 2,
+      "elem_stride": 4,
+      "row_stride_bytes": 84,
+      "max_size_bytes": 3024,
+      "description": "CCT parameter matrix (35 x 20)",
+      "verified": true,
+      "reads": [
+        "CCTCTRL",
+        "CCTSCREE",
+        "JAREA3",
+        "JBAIN",
+        "JBAIN1",
+        "JTCOOL",
+        "PRGST7HD",
+        "SBJPEAR"
+      ],
+      "writes": [],
+      "ref_count": 315
+    },
+    "0x3100": {
+      "offset": 12544,
+      "name": "ARR_3100",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x314C": {
+      "offset": 12620,
+      "name": "ARR_314C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTSCREE"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x33F0": {
+      "offset": 13296,
+      "name": "ASQU_HV",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 84,
+      "description": "As-quenched Vickers hardness (20 nodes)",
+      "verified": true,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 5
+    },
+    "0x3444": {
+      "offset": 13380,
+      "name": "TMPR_HV",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 84,
+      "description": "Tempered Vickers hardness (20 nodes)",
+      "verified": true,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x3494": {
+      "offset": 13460,
+      "name": "ARR_3494",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x3498": {
+      "offset": 13464,
+      "name": "ARR_3498",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 84,
+      "description": "1D array (84 B max)",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "CURRENT.AMB",
+        "JPRAT2",
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 17
+    },
+    "0x349C": {
+      "offset": 13468,
+      "name": "ARR_349C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CURRENT.AMB",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 4
+    },
+    "0x34E4": {
+      "offset": 13540,
+      "name": "ARR_34E4",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 6
+    },
+    "0x34E8": {
+      "offset": 13544,
+      "name": "ARR_34E8",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CURRENT.AMB",
+        "JPRAT2",
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 20
+    },
+    "0x34EC": {
+      "offset": 13548,
+      "name": "ARR_34EC",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 84,
+      "description": "1D array (84 B max)",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "CCTCTRL",
+        "JPRAT2",
+        "MAIN",
+        "PRGST7HD",
+        "SINGLINIT"
+      ],
+      "writes": [],
+      "ref_count": 12
+    },
+    "0x34F0": {
+      "offset": 13552,
+      "name": "ARR_34F0",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "BOXDRAW",
+        "MAIN"
+      ],
+      "writes": [],
+      "ref_count": 6
+    },
+    "0x353C": {
+      "offset": 13628,
+      "name": "ARR_353C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 6
+    },
+    "0x3540": {
+      "offset": 13632,
+      "name": "ARR_3540",
+      "type": "f32",
+      "dims": 2,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 218,
+      "description": "2D array (218 B max)",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [],
+      "ref_count": 26
+    },
+    "0x3544": {
+      "offset": 13636,
+      "name": "ARR_3544",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [],
+      "ref_count": 13
+    },
+    "0x3548": {
+      "offset": 13640,
+      "name": "ARR_3548",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [],
+      "ref_count": 14
+    },
+    "0x359C": {
+      "offset": 13724,
+      "name": "ARR_359C",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [
+        "JPRAT2"
+      ],
+      "ref_count": 9
+    },
+    "0x35F2": {
+      "offset": 13810,
+      "name": "ARR_35F2",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JPRAT2"
+      ],
+      "writes": [],
+      "ref_count": 1
+    },
+    "0x361A": {
+      "offset": 13850,
+      "name": "PH",
+      "type": "f32",
+      "dims": 2,
+      "elem_stride": 4,
+      "row_stride_bytes": 84,
+      "max_size_bytes": 872,
+      "description": "Phase fraction matrix (6 x 20)",
+      "verified": true,
+      "reads": [
+        "JAREA3",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 66
+    },
+    "0x38BA": {
+      "offset": 14522,
+      "name": "ARR_38BA",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JAREA3",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 3
+    },
+    "0x38D6": {
+      "offset": 14550,
+      "name": "ARR_38D6",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "PRGST7HD"
+      ],
+      "writes": [
+        "PRGST7HD"
+      ],
+      "ref_count": 2
+    },
+    "0x38DA": {
+      "offset": 14554,
+      "name": "ARR_38DA",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 6
+    },
+    "0x38DE": {
+      "offset": 14558,
+      "name": "ARR_38DE",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x392E": {
+      "offset": 14638,
+      "name": "ARR_392E",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTCTRL",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 6
+    },
+    "0x3932": {
+      "offset": 14642,
+      "name": "ARR_3932",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "CCTCTRL"
+      ],
+      "writes": [],
+      "ref_count": 2
+    },
+    "0x3982": {
+      "offset": 14722,
+      "name": "ARR_3982",
+      "type": "f32",
+      "dims": 2,
+      "elem_stride": 4,
+      "row_stride_bytes": 4452,
+      "max_size_bytes": 4620,
+      "description": "2D array (4620 B max)",
+      "verified": false,
+      "reads": [
+        "JPRAT2",
+        "JTCOOL",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 27
+    },
+    "0x4B8A": {
+      "offset": 19338,
+      "name": "ARR_4B8A",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "JPRAT2",
+        "JTCOOL",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 4
+    },
+    "0x4B8E": {
+      "offset": 19342,
+      "name": "ARR_4B8E",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": 114,
+      "description": "1D array (114 B max)",
+      "verified": false,
+      "reads": [
+        "JPRAT2",
+        "JTCOOL",
+        "MAIN",
+        "PRGST7HD"
+      ],
+      "writes": [],
+      "ref_count": 11
+    },
+    "0x4B92": {
+      "offset": 19346,
+      "name": "ARR_4B92",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    },
+    "0x4B96": {
+      "offset": 19350,
+      "name": "ARR_4B96",
+      "type": "f32",
+      "dims": 1,
+      "elem_stride": 4,
+      "row_stride_bytes": null,
+      "max_size_bytes": null,
+      "description": "Array base referenced in code",
+      "verified": false,
+      "reads": [
+        "MAIN"
+      ],
+      "writes": [
+        "MAIN"
+      ],
+      "ref_count": 2
+    }
+  }
+}

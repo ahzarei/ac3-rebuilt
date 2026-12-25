@@ -1,0 +1,5097 @@
+{
+  "dgroup_linear": "0x279D0",
+  "dgroup_size": 34544,
+  "descriptor_count": 385,
+  "inline_descriptor_count": 385,
+  "raw_string_count": 56,
+  "descriptors": {
+    "0x5190": {
+      "offset": 20880,
+      "offset_hex": "0x5190",
+      "length": 3,
+      "ptr": 20884,
+      "ptr_hex": "0x5194",
+      "text": "1.2",
+      "inline": true,
+      "refs": [
+        "0000:004F"
+      ]
+    },
+    "0x519C": {
+      "offset": 20892,
+      "offset_hex": "0x519C",
+      "length": 4,
+      "ptr": 20896,
+      "ptr_hex": "0x51A0",
+      "text": ".PRN",
+      "inline": true,
+      "refs": [
+        "0000:0079",
+        "0000:5D86"
+      ]
+    },
+    "0x51A4": {
+      "offset": 20900,
+      "offset_hex": "0x51A4",
+      "length": 40,
+      "ptr": 20904,
+      "ptr_hex": "0x51A8",
+      "text": "SORRY, AC3 NEEDS A VIDEO ADAPTOR THAT IS",
+      "inline": true,
+      "refs": [
+        "0000:0112"
+      ]
+    },
+    "0x51D0": {
+      "offset": 20944,
+      "offset_hex": "0x51D0",
+      "length": 47,
+      "ptr": 20948,
+      "ptr_hex": "0x51D4",
+      "text": "CAPABLE OF RUNNING CGA OR BETTER GRAPHICS MODES",
+      "inline": true,
+      "refs": [
+        "0000:011B"
+      ]
+    },
+    "0x5204": {
+      "offset": 20996,
+      "offset_hex": "0x5204",
+      "length": 7,
+      "ptr": 21000,
+      "ptr_hex": "0x5208",
+      "text": "AC3.SYS",
+      "inline": true,
+      "refs": [
+        "0000:014A"
+      ]
+    },
+    "0x5210": {
+      "offset": 21008,
+      "offset_hex": "0x5210",
+      "length": 7,
+      "ptr": 21012,
+      "ptr_hex": "0x5214",
+      "text": " (DEMO)",
+      "inline": true,
+      "refs": [
+        "0000:0165"
+      ]
+    },
+    "0x521C": {
+      "offset": 21020,
+      "offset_hex": "0x521C",
+      "length": 4,
+      "ptr": 21024,
+      "ptr_hex": "0x5220",
+      "text": ".AC3",
+      "inline": true,
+      "refs": [
+        "0000:01AF",
+        "0000:1EFD"
+      ]
+    },
+    "0x5224": {
+      "offset": 21028,
+      "offset_hex": "0x5224",
+      "length": 11,
+      "ptr": 21032,
+      "ptr_hex": "0x5228",
+      "text": "DEFAULT.AC3",
+      "inline": true,
+      "refs": [
+        "0000:01C0"
+      ]
+    },
+    "0x5234": {
+      "offset": 21044,
+      "offset_hex": "0x5234",
+      "length": 16,
+      "ptr": 21048,
+      "ptr_hex": "0x5238",
+      "text": "SELECT OPERATION",
+      "inline": true,
+      "refs": [
+        "0000:0278"
+      ]
+    },
+    "0x5248": {
+      "offset": 21064,
+      "offset_hex": "0x5248",
+      "length": 39,
+      "ptr": 21068,
+      "ptr_hex": "0x524C",
+      "text": "HARD   STRUC   CCT   MATL   GEOM   AUST",
+      "inline": true,
+      "refs": [
+        "0000:0281"
+      ]
+    },
+    "0x5274": {
+      "offset": 21108,
+      "offset_hex": "0x5274",
+      "length": 39,
+      "ptr": 21112,
+      "ptr_hex": "0x5278",
+      "text": "   QUENCH   TEMPER   PRES   DISK   EXIT",
+      "inline": true,
+      "refs": [
+        "0000:028A"
+      ]
+    },
+    "0x52A0": {
+      "offset": 21152,
+      "offset_hex": "0x52A0",
+      "length": 1,
+      "ptr": 21156,
+      "ptr_hex": "0x52A4",
+      "text": "M",
+      "inline": true,
+      "refs": [
+        "0000:02A8",
+        "0000:05C3",
+        "0000:2084"
+      ]
+    },
+    "0x52A6": {
+      "offset": 21158,
+      "offset_hex": "0x52A6",
+      "length": 1,
+      "ptr": 21162,
+      "ptr_hex": "0x52AA",
+      "text": "G",
+      "inline": true,
+      "refs": [
+        "0000:02BD",
+        "0000:05D5",
+        "0000:540B"
+      ]
+    },
+    "0x52AC": {
+      "offset": 21164,
+      "offset_hex": "0x52AC",
+      "length": 1,
+      "ptr": 21168,
+      "ptr_hex": "0x52B0",
+      "text": "A",
+      "inline": true,
+      "refs": [
+        "0000:02D8",
+        "0000:05E7",
+        "0000:53F9",
+        "0000:5710",
+        "0000:6638",
+        "0000:6DF1"
+      ]
+    },
+    "0x52B2": {
+      "offset": 21170,
+      "offset_hex": "0x52B2",
+      "length": 1,
+      "ptr": 21174,
+      "ptr_hex": "0x52B6",
+      "text": "Q",
+      "inline": true,
+      "refs": [
+        "0000:02F3",
+        "0000:05F9",
+        "0000:20A8"
+      ]
+    },
+    "0x52B8": {
+      "offset": 21176,
+      "offset_hex": "0x52B8",
+      "length": 1,
+      "ptr": 21180,
+      "ptr_hex": "0x52BC",
+      "text": "T",
+      "inline": true,
+      "refs": [
+        "0000:031F",
+        "0000:060B",
+        "0000:1FBF",
+        "0000:53E7",
+        "0000:5692",
+        "0000:6DDF"
+      ]
+    },
+    "0x52BE": {
+      "offset": 21182,
+      "offset_hex": "0x52BE",
+      "length": 1,
+      "ptr": 21186,
+      "ptr_hex": "0x52C2",
+      "text": "H",
+      "inline": true,
+      "refs": [
+        "0000:0337",
+        "0000:56DA"
+      ]
+    },
+    "0x52C4": {
+      "offset": 21188,
+      "offset_hex": "0x52C4",
+      "length": 33,
+      "ptr": 21192,
+      "ptr_hex": "0x52C8",
+      "text": "HARDNESS CALCULATIONS IN PROGRESS",
+      "inline": true,
+      "refs": [
+        "0000:039D"
+      ]
+    },
+    "0x52EA": {
+      "offset": 21226,
+      "offset_hex": "0x52EA",
+      "length": 1,
+      "ptr": 21230,
+      "ptr_hex": "0x52EE",
+      "text": "S",
+      "inline": true,
+      "refs": [
+        "0000:0420",
+        "0000:1687",
+        "0000:1CE6",
+        "0000:1F4B",
+        "0000:21C0",
+        "0000:5722",
+        "0000:6614"
+      ]
+    },
+    "0x52F0": {
+      "offset": 21232,
+      "offset_hex": "0x52F0",
+      "length": 34,
+      "ptr": 21236,
+      "ptr_hex": "0x52F4",
+      "text": "STRUCTURE CALCULATIONS IN PROGRESS",
+      "inline": true,
+      "refs": [
+        "0000:048A"
+      ]
+    },
+    "0x5316": {
+      "offset": 21270,
+      "offset_hex": "0x5316",
+      "length": 1,
+      "ptr": 21274,
+      "ptr_hex": "0x531A",
+      "text": "C",
+      "inline": true,
+      "refs": [
+        "0000:0505",
+        "0000:07E0",
+        "0000:1152",
+        "0000:1604",
+        "0000:1699",
+        "0000:1F9B",
+        "0000:56EC",
+        "0000:6602"
+      ]
+    },
+    "0x531C": {
+      "offset": 21276,
+      "offset_hex": "0x531C",
+      "length": 28,
+      "ptr": 21280,
+      "ptr_hex": "0x5320",
+      "text": "CCT CALCULATIONS IN PROGRESS",
+      "inline": true,
+      "refs": [
+        "0000:0565"
+      ]
+    },
+    "0x533C": {
+      "offset": 21308,
+      "offset_hex": "0x533C",
+      "length": 1,
+      "ptr": 21312,
+      "ptr_hex": "0x5340",
+      "text": "P",
+      "inline": true,
+      "refs": [
+        "0000:061D",
+        "0000:12EC",
+        "0000:14F7"
+      ]
+    },
+    "0x5342": {
+      "offset": 21314,
+      "offset_hex": "0x5342",
+      "length": 1,
+      "ptr": 21318,
+      "ptr_hex": "0x5346",
+      "text": "D",
+      "inline": true,
+      "refs": [
+        "0000:062F",
+        "0000:1FE3",
+        "0000:5734"
+      ]
+    },
+    "0x5348": {
+      "offset": 21320,
+      "offset_hex": "0x5348",
+      "length": 1,
+      "ptr": 21324,
+      "ptr_hex": "0x534C",
+      "text": "E",
+      "inline": true,
+      "refs": [
+        "0000:0641",
+        "0000:1F7B",
+        "0000:21F0",
+        "0000:56FE",
+        "0000:6626"
+      ]
+    },
+    "0x534E": {
+      "offset": 21326,
+      "offset_hex": "0x534E",
+      "length": 11,
+      "ptr": 21330,
+      "ptr_hex": "0x5352",
+      "text": "PLEASE WAIT",
+      "inline": true,
+      "refs": [
+        "0000:06C8"
+      ]
+    },
+    "0x535E": {
+      "offset": 21342,
+      "offset_hex": "0x535E",
+      "length": 4,
+      "ptr": 21346,
+      "ptr_hex": "0x5362",
+      "text": "*** ",
+      "inline": true,
+      "refs": [
+        "0000:06A9"
+      ]
+    },
+    "0x5366": {
+      "offset": 21350,
+      "offset_hex": "0x5366",
+      "length": 4,
+      "ptr": 21354,
+      "ptr_hex": "0x536A",
+      "text": " ***",
+      "inline": true,
+      "refs": [
+        "0000:06E7"
+      ]
+    },
+    "0x536E": {
+      "offset": 21358,
+      "offset_hex": "0x536E",
+      "length": 73,
+      "ptr": 21362,
+      "ptr_hex": "0x5372",
+      "text": "** PROBLEM * HEAT TRANSFER CALCULATION DIVERGENCE - USE STANDARD ACCURACY",
+      "inline": true,
+      "refs": [
+        "0000:0722"
+      ]
+    },
+    "0x53BC": {
+      "offset": 21436,
+      "offset_hex": "0x53BC",
+      "length": 59,
+      "ptr": 21440,
+      "ptr_hex": "0x53C0",
+      "text": "** PROBLEM * AUSTENITIZING TEMP IS BELOW AC1 FOR THIS ALLOY",
+      "inline": true,
+      "refs": [
+        "0000:0752"
+      ]
+    },
+    "0x53FC": {
+      "offset": 21500,
+      "offset_hex": "0x53FC",
+      "length": 45,
+      "ptr": 21504,
+      "ptr_hex": "0x5400",
+      "text": "ARE YOU SURE YOU WISH TO EXIT PROGRAM? (Y/N) ",
+      "inline": true,
+      "refs": [
+        "0000:0769"
+      ]
+    },
+    "0x542E": {
+      "offset": 21550,
+      "offset_hex": "0x542E",
+      "length": 1,
+      "ptr": 21554,
+      "ptr_hex": "0x5432",
+      "text": "Y",
+      "inline": true,
+      "refs": [
+        "0000:0787",
+        "0000:13F7",
+        "0000:145E",
+        "0000:2160",
+        "0000:2244",
+        "0000:2649",
+        "0000:278F",
+        "0000:5758"
+      ]
+    },
+    "0x5434": {
+      "offset": 21556,
+      "offset_hex": "0x5434",
+      "length": 59,
+      "ptr": 21560,
+      "ptr_hex": "0x5438",
+      "text": "CHOOSE BETWEEN STANDARD LIBRARY MATERIAL OR CUSTOM MATERIAL",
+      "inline": true,
+      "refs": [
+        "0000:079E"
+      ]
+    },
+    "0x5474": {
+      "offset": 21620,
+      "offset_hex": "0x5474",
+      "length": 18,
+      "ptr": 21624,
+      "ptr_hex": "0x5478",
+      "text": "LIBRARY     CUSTOM",
+      "inline": true,
+      "refs": [
+        "0000:07A7"
+      ]
+    },
+    "0x548A": {
+      "offset": 21642,
+      "offset_hex": "0x548A",
+      "length": 1,
+      "ptr": 21646,
+      "ptr_hex": "0x548E",
+      "text": "L",
+      "inline": true,
+      "refs": [
+        "0000:07CE",
+        "0000:1F60",
+        "0000:21D8",
+        "0000:65F0"
+      ]
+    },
+    "0x5490": {
+      "offset": 21648,
+      "offset_hex": "0x5490",
+      "length": 7,
+      "ptr": 21652,
+      "ptr_hex": "0x5494",
+      "text": "UNIFORM",
+      "inline": true,
+      "refs": [
+        "0000:0810"
+      ]
+    },
+    "0x549C": {
+      "offset": 21660,
+      "offset_hex": "0x549C",
+      "length": 12,
+      "ptr": 21664,
+      "ptr_hex": "0x54A0",
+      "text": "MATLDATA.LIB",
+      "inline": true,
+      "refs": [
+        "0000:0819"
+      ]
+    },
+    "0x54AC": {
+      "offset": 21676,
+      "offset_hex": "0x54AC",
+      "length": 37,
+      "ptr": 21680,
+      "ptr_hex": "0x54B0",
+      "text": "LIBRARY MATERIAL NAME (7 LETTERS MAX)",
+      "inline": true,
+      "refs": [
+        "0000:082A"
+      ]
+    },
+    "0x54DE": {
+      "offset": 21726,
+      "offset_hex": "0x54DE",
+      "length": 1,
+      "ptr": 21730,
+      "ptr_hex": "0x54E2",
+      "text": "R",
+      "inline": true,
+      "refs": [
+        "0000:0A14",
+        "0000:0B05",
+        "0000:0D47",
+        "0000:1D3A",
+        "0000:56C8"
+      ]
+    },
+    "0x54E4": {
+      "offset": 21732,
+      "offset_hex": "0x54E4",
+      "length": 7,
+      "ptr": 21736,
+      "ptr_hex": "0x54E8",
+      "text": "       ",
+      "inline": true,
+      "refs": [
+        "0000:0B7E"
+      ]
+    },
+    "0x54F4": {
+      "offset": 21748,
+      "offset_hex": "0x54F4",
+      "length": 3,
+      "ptr": 21752,
+      "ptr_hex": "0x54F8",
+      "text": "###",
+      "inline": true,
+      "refs": [
+        "0000:0EF0",
+        "0000:8848",
+        "0000:890A"
+      ]
+    },
+    "0x54FC": {
+      "offset": 21756,
+      "offset_hex": "0x54FC",
+      "length": 1,
+      "ptr": 21760,
+      "ptr_hex": "0x5500",
+      "text": ",",
+      "inline": true,
+      "refs": [
+        "0000:0F10",
+        "0000:3389"
+      ]
+    },
+    "0x550A": {
+      "offset": 21770,
+      "offset_hex": "0x550A",
+      "length": 13,
+      "ptr": 21774,
+      "ptr_hex": "0x550E",
+      "text": "** PROBLEM * ",
+      "inline": true,
+      "refs": [
+        "0000:0FD7"
+      ]
+    },
+    "0x551C": {
+      "offset": 21788,
+      "offset_hex": "0x551C",
+      "length": 10,
+      "ptr": 21792,
+      "ptr_hex": "0x5520",
+      "text": " NOT FOUND",
+      "inline": true,
+      "refs": [
+        "0000:0FDF"
+      ]
+    },
+    "0x552A": {
+      "offset": 21802,
+      "offset_hex": "0x552A",
+      "length": 12,
+      "ptr": 21806,
+      "ptr_hex": "0x552E",
+      "text": "MATLDATA.LIB",
+      "inline": true,
+      "refs": [
+        "0000:1099"
+      ]
+    },
+    "0x553A": {
+      "offset": 21818,
+      "offset_hex": "0x553A",
+      "length": 30,
+      "ptr": 21822,
+      "ptr_hex": "0x553E",
+      "text": "COMPOSITION OF CUSTOM MATERIAL",
+      "inline": true,
+      "refs": [
+        "0000:10D2"
+      ]
+    },
+    "0x555C": {
+      "offset": 21852,
+      "offset_hex": "0x555C",
+      "length": 46,
+      "ptr": 21856,
+      "ptr_hex": "0x5560",
+      "text": "ELEMENT TO CHANGE (C,MN,NI,CR,MO,SI,V,CU,AL,P)",
+      "inline": true,
+      "refs": [
+        "0000:10DB"
+      ]
+    },
+    "0x558E": {
+      "offset": 21902,
+      "offset_hex": "0x558E",
+      "length": 2,
+      "ptr": 21906,
+      "ptr_hex": "0x5592",
+      "text": "MN",
+      "inline": true,
+      "refs": [
+        "0000:1164"
+      ]
+    },
+    "0x5594": {
+      "offset": 21908,
+      "offset_hex": "0x5594",
+      "length": 2,
+      "ptr": 21912,
+      "ptr_hex": "0x5598",
+      "text": "NI",
+      "inline": true,
+      "refs": [
+        "0000:119C",
+        "0000:1519"
+      ]
+    },
+    "0x559A": {
+      "offset": 21914,
+      "offset_hex": "0x559A",
+      "length": 2,
+      "ptr": 21918,
+      "ptr_hex": "0x559E",
+      "text": "CR",
+      "inline": true,
+      "refs": [
+        "0000:11D4"
+      ]
+    },
+    "0x55A0": {
+      "offset": 21920,
+      "offset_hex": "0x55A0",
+      "length": 2,
+      "ptr": 21924,
+      "ptr_hex": "0x55A4",
+      "text": "MO",
+      "inline": true,
+      "refs": [
+        "0000:120C"
+      ]
+    },
+    "0x55A6": {
+      "offset": 21926,
+      "offset_hex": "0x55A6",
+      "length": 2,
+      "ptr": 21930,
+      "ptr_hex": "0x55AA",
+      "text": "SI",
+      "inline": true,
+      "refs": [
+        "0000:1244"
+      ]
+    },
+    "0x55AC": {
+      "offset": 21932,
+      "offset_hex": "0x55AC",
+      "length": 2,
+      "ptr": 21936,
+      "ptr_hex": "0x55B0",
+      "text": "CU",
+      "inline": true,
+      "refs": [
+        "0000:127C"
+      ]
+    },
+    "0x55B2": {
+      "offset": 21938,
+      "offset_hex": "0x55B2",
+      "length": 2,
+      "ptr": 21942,
+      "ptr_hex": "0x55B6",
+      "text": "AL",
+      "inline": true,
+      "refs": [
+        "0000:12B4"
+      ]
+    },
+    "0x55B8": {
+      "offset": 21944,
+      "offset_hex": "0x55B8",
+      "length": 1,
+      "ptr": 21948,
+      "ptr_hex": "0x55BC",
+      "text": "V",
+      "inline": true,
+      "refs": [
+        "0000:1324",
+        "0000:1FD1"
+      ]
+    },
+    "0x55BE": {
+      "offset": 21950,
+      "offset_hex": "0x55BE",
+      "length": 37,
+      "ptr": 21954,
+      "ptr_hex": "0x55C2",
+      "text": "LIBRARY MATERIAL NAME (7 LETTERS MAX)",
+      "inline": true,
+      "refs": [
+        "0000:136B"
+      ]
+    },
+    "0x55E8": {
+      "offset": 21992,
+      "offset_hex": "0x55E8",
+      "length": 19,
+      "ptr": 21996,
+      "ptr_hex": "0x55EC",
+      "text": " TO LIBRARY ? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:13D4"
+      ]
+    },
+    "0x5600": {
+      "offset": 22016,
+      "offset_hex": "0x5600",
+      "length": 4,
+      "ptr": 22020,
+      "ptr_hex": "0x5604",
+      "text": "ADD ",
+      "inline": true,
+      "refs": [
+        "0000:13CC",
+        "0000:69C2"
+      ]
+    },
+    "0x5608": {
+      "offset": 22024,
+      "offset_hex": "0x5608",
+      "length": 13,
+      "ptr": 22028,
+      "ptr_hex": "0x560C",
+      "text": "** WARNING * ",
+      "inline": true,
+      "refs": [
+        "0000:1433"
+      ]
+    },
+    "0x561A": {
+      "offset": 22042,
+      "offset_hex": "0x561A",
+      "length": 36,
+      "ptr": 22046,
+      "ptr_hex": "0x561E",
+      "text": " IS IN THE LIBRARY - REPLACE ? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:143B"
+      ]
+    },
+    "0x5642": {
+      "offset": 22082,
+      "offset_hex": "0x5642",
+      "length": 48,
+      "ptr": 22086,
+      "ptr_hex": "0x5646",
+      "text": "** PROBLEM * LIBRARY IS FULL - NEED TO MAKE ROOM",
+      "inline": true,
+      "refs": [
+        "0000:14AC"
+      ]
+    },
+    "0x5676": {
+      "offset": 22134,
+      "offset_hex": "0x5676",
+      "length": 6,
+      "ptr": 22138,
+      "ptr_hex": "0x567A",
+      "text": "ENTER ",
+      "inline": true,
+      "refs": [
+        "0000:14C8"
+      ]
+    },
+    "0x5680": {
+      "offset": 22144,
+      "offset_hex": "0x5680",
+      "length": 2,
+      "ptr": 22148,
+      "ptr_hex": "0x5684",
+      "text": "% ",
+      "inline": true,
+      "refs": [
+        "0000:14DA"
+      ]
+    },
+    "0x5692": {
+      "offset": 22162,
+      "offset_hex": "0x5692",
+      "length": 31,
+      "ptr": 22166,
+      "ptr_hex": "0x5696",
+      "text": "TYPE OF CARBON PROFILE IN STEEL",
+      "inline": true,
+      "refs": [
+        "0000:158F"
+      ]
+    },
+    "0x56B6": {
+      "offset": 22198,
+      "offset_hex": "0x56B6",
+      "length": 25,
+      "ptr": 22202,
+      "ptr_hex": "0x56BA",
+      "text": "UNIFORM       NON-UNIFORM",
+      "inline": true,
+      "refs": [
+        "0000:1598"
+      ]
+    },
+    "0x56D4": {
+      "offset": 22228,
+      "offset_hex": "0x56D4",
+      "length": 11,
+      "ptr": 22232,
+      "ptr_hex": "0x56D8",
+      "text": "NON-UNIFORM",
+      "inline": true,
+      "refs": [
+        "0000:15CD"
+      ]
+    },
+    "0x56E4": {
+      "offset": 22244,
+      "offset_hex": "0x56E4",
+      "length": 1,
+      "ptr": 22248,
+      "ptr_hex": "0x56E8",
+      "text": "N",
+      "inline": true,
+      "refs": [
+        "0000:15BF"
+      ]
+    },
+    "0x56EA": {
+      "offset": 22250,
+      "offset_hex": "0x56EA",
+      "length": 7,
+      "ptr": 22254,
+      "ptr_hex": "0x56EE",
+      "text": "UNIFORM",
+      "inline": true,
+      "refs": [
+        "0000:15FB"
+      ]
+    },
+    "0x56F6": {
+      "offset": 22262,
+      "offset_hex": "0x56F6",
+      "length": 1,
+      "ptr": 22266,
+      "ptr_hex": "0x56FA",
+      "text": "U",
+      "inline": true,
+      "refs": [
+        "0000:15ED"
+      ]
+    },
+    "0x56FC": {
+      "offset": 22268,
+      "offset_hex": "0x56FC",
+      "length": 38,
+      "ptr": 22272,
+      "ptr_hex": "0x5700",
+      "text": "SELECT OPTION TO ALTER CARBON PROFILE ",
+      "inline": true,
+      "refs": [
+        "0000:1669"
+      ]
+    },
+    "0x5726": {
+      "offset": 22310,
+      "offset_hex": "0x5726",
+      "length": 46,
+      "ptr": 22314,
+      "ptr_hex": "0x572A",
+      "text": "SURFACE/CARB    CASE/DEPTH    IMPORT/CARB-CALC",
+      "inline": true,
+      "refs": [
+        "0000:1672"
+      ]
+    },
+    "0x5758": {
+      "offset": 22360,
+      "offset_hex": "0x5758",
+      "length": 1,
+      "ptr": 22364,
+      "ptr_hex": "0x575C",
+      "text": "I",
+      "inline": true,
+      "refs": [
+        "0000:16AB",
+        "0000:1FAD",
+        "0000:56A4"
+      ]
+    },
+    "0x575E": {
+      "offset": 22366,
+      "offset_hex": "0x575E",
+      "length": 71,
+      "ptr": 22370,
+      "ptr_hex": "0x5762",
+      "text": "** WARNING * -- BASE MATERIAL AND GEOMETRY MUST BE SET BEFORE IMPORTING",
+      "inline": true,
+      "refs": [
+        "0000:16D2"
+      ]
+    },
+    "0x57AA": {
+      "offset": 22442,
+      "offset_hex": "0x57AA",
+      "length": 4,
+      "ptr": 22446,
+      "ptr_hex": "0x57AE",
+      "text": ".MMI",
+      "inline": true,
+      "refs": [
+        "0000:16F5",
+        "0000:2683"
+      ]
+    },
+    "0x57B2": {
+      "offset": 22450,
+      "offset_hex": "0x57B2",
+      "length": 4,
+      "ptr": 22454,
+      "ptr_hex": "0x57B6",
+      "text": "{{}}",
+      "inline": true,
+      "refs": [
+        "0000:173A"
+      ]
+    },
+    "0x57CA": {
+      "offset": 22474,
+      "offset_hex": "0x57CA",
+      "length": 47,
+      "ptr": 22478,
+      "ptr_hex": "0x57CE",
+      "text": "ENTER AMOUNT OF CARBON AT SURFACE OF WORK PIECE",
+      "inline": true,
+      "refs": [
+        "0000:18F1"
+      ]
+    },
+    "0x57FE": {
+      "offset": 22526,
+      "offset_hex": "0x57FE",
+      "length": 22,
+      "ptr": 22530,
+      "ptr_hex": "0x5802",
+      "text": "ENTER TOTAL CASE DEPTH",
+      "inline": true,
+      "refs": [
+        "0000:19A5"
+      ]
+    },
+    "0x582C": {
+      "offset": 22572,
+      "offset_hex": "0x582C",
+      "length": 41,
+      "ptr": 22576,
+      "ptr_hex": "0x5830",
+      "text": "DEMO VERSION -- UNABLE TO CHANGE GEOMETRY",
+      "inline": true,
+      "refs": [
+        "0000:1C90"
+      ]
+    },
+    "0x585A": {
+      "offset": 22618,
+      "offset_hex": "0x585A",
+      "length": 30,
+      "ptr": 22622,
+      "ptr_hex": "0x585E",
+      "text": "SELECT GEOMETRY CHARACTERISTIC",
+      "inline": true,
+      "refs": [
+        "0000:1CA4"
+      ]
+    },
+    "0x587C": {
+      "offset": 22652,
+      "offset_hex": "0x587C",
+      "length": 22,
+      "ptr": 22656,
+      "ptr_hex": "0x5880",
+      "text": "FORM      SECTION/SIZE",
+      "inline": true,
+      "refs": [
+        "0000:1CAD"
+      ]
+    },
+    "0x5896": {
+      "offset": 22678,
+      "offset_hex": "0x5896",
+      "length": 1,
+      "ptr": 22682,
+      "ptr_hex": "0x589A",
+      "text": "F",
+      "inline": true,
+      "refs": [
+        "0000:1CD4",
+        "0000:1D28",
+        "0000:56B6",
+        "0000:664A",
+        "0000:6E03"
+      ]
+    },
+    "0x589C": {
+      "offset": 22684,
+      "offset_hex": "0x589C",
+      "length": 11,
+      "ptr": 22688,
+      "ptr_hex": "0x58A0",
+      "text": "SELECT FORM",
+      "inline": true,
+      "refs": [
+        "0000:1CFB"
+      ]
+    },
+    "0x58AC": {
+      "offset": 22700,
+      "offset_hex": "0x58AC",
+      "length": 14,
+      "ptr": 22704,
+      "ptr_hex": "0x58B0",
+      "text": "FLAT     ROUND",
+      "inline": true,
+      "refs": [
+        "0000:1D04"
+      ]
+    },
+    "0x58BE": {
+      "offset": 22718,
+      "offset_hex": "0x58BE",
+      "length": 26,
+      "ptr": 22722,
+      "ptr_hex": "0x58C2",
+      "text": "ENTER DESIRED SECTION SIZE",
+      "inline": true,
+      "refs": [
+        "0000:1D82"
+      ]
+    },
+    "0x58DC": {
+      "offset": 22748,
+      "offset_hex": "0x58DC",
+      "length": 3,
+      "ptr": 22752,
+      "ptr_hex": "0x58E0",
+      "text": " - ",
+      "inline": true,
+      "refs": [
+        "0000:1D8A",
+        "0000:2F6D",
+        "0000:407F"
+      ]
+    },
+    "0x58E8": {
+      "offset": 22760,
+      "offset_hex": "0x58E8",
+      "length": 67,
+      "ptr": 22764,
+      "ptr_hex": "0x58EC",
+      "text": "** PROBLEM * -- SECTION CHANGE REQUIRES RE-IMPORT OF CARBON PROFILE",
+      "inline": true,
+      "refs": [
+        "0000:1E98"
+      ]
+    },
+    "0x5930": {
+      "offset": 22832,
+      "offset_hex": "0x5930",
+      "length": 44,
+      "ptr": 22836,
+      "ptr_hex": "0x5934",
+      "text": "DEMO VERSION -- UNABLE TO USE DISK FUNCTIONS",
+      "inline": true,
+      "refs": [
+        "0000:1EE9"
+      ]
+    },
+    "0x5960": {
+      "offset": 22880,
+      "offset_hex": "0x5960",
+      "length": 44,
+      "ptr": 22884,
+      "ptr_hex": "0x5964",
+      "text": "SELECT DISK OPERATION   (LAST FILE LOADED = ",
+      "inline": true,
+      "refs": [
+        "0000:1F0E"
+      ]
+    },
+    "0x5990": {
+      "offset": 22928,
+      "offset_hex": "0x5990",
+      "length": 35,
+      "ptr": 22932,
+      "ptr_hex": "0x5994",
+      "text": "CATALOG    SAVE    LOAD   ERASE    ",
+      "inline": true,
+      "refs": [
+        "0000:1F2D"
+      ]
+    },
+    "0x59B8": {
+      "offset": 22968,
+      "offset_hex": "0x59B8",
+      "length": 45,
+      "ptr": 22972,
+      "ptr_hex": "0x59BC",
+      "text": "INIT/DEFAULT    TRIM/LIBRARY    VERSION   DOS",
+      "inline": true,
+      "refs": [
+        "0000:1F36"
+      ]
+    },
+    "0x59EA": {
+      "offset": 23018,
+      "offset_hex": "0x59EA",
+      "length": 1,
+      "ptr": 23022,
+      "ptr_hex": "0x59EE",
+      "text": ")",
+      "inline": true,
+      "refs": [
+        "0000:1F1F",
+        "0000:2438",
+        "0000:25EB",
+        "0000:4B70",
+        "0000:5869",
+        "0000:589D",
+        "0000:5E5D",
+        "0000:5E95"
+      ]
+    },
+    "0x59F0": {
+      "offset": 23024,
+      "offset_hex": "0x59F0",
+      "length": 31,
+      "ptr": 23028,
+      "ptr_hex": "0x59F4",
+      "text": "TYPE `EXIT' TO RETURN TO AC3...",
+      "inline": true,
+      "refs": [
+        "0000:2025"
+      ]
+    },
+    "0x5A14": {
+      "offset": 23060,
+      "offset_hex": "0x5A14",
+      "length": 16,
+      "ptr": 23064,
+      "ptr_hex": "0x5A18",
+      "text": "MMI AC3 VERSION ",
+      "inline": true,
+      "refs": [
+        "0000:2045"
+      ]
+    },
+    "0x5A28": {
+      "offset": 23080,
+      "offset_hex": "0x5A28",
+      "length": 26,
+      "ptr": 23084,
+      "ptr_hex": "0x5A2C",
+      "text": " (c) DAVID BROWN GEAR LTD.",
+      "inline": true,
+      "refs": [
+        "0000:204D"
+      ]
+    },
+    "0x5A46": {
+      "offset": 23110,
+      "offset_hex": "0x5A46",
+      "length": 14,
+      "ptr": 23114,
+      "ptr_hex": "0x5A4A",
+      "text": "SELECT LIBRARY",
+      "inline": true,
+      "refs": [
+        "0000:2066"
+      ]
+    },
+    "0x5A58": {
+      "offset": 23128,
+      "offset_hex": "0x5A58",
+      "length": 19,
+      "ptr": 23132,
+      "ptr_hex": "0x5A5C",
+      "text": "MATERIAL     QUENCH",
+      "inline": true,
+      "refs": [
+        "0000:206F"
+      ]
+    },
+    "0x5A70": {
+      "offset": 23152,
+      "offset_hex": "0x5A70",
+      "length": 12,
+      "ptr": 23156,
+      "ptr_hex": "0x5A74",
+      "text": "MATLDATA.LIB",
+      "inline": true,
+      "refs": [
+        "0000:2092"
+      ]
+    },
+    "0x5A80": {
+      "offset": 23168,
+      "offset_hex": "0x5A80",
+      "length": 10,
+      "ptr": 23172,
+      "ptr_hex": "0x5A84",
+      "text": "QUDATA.LIB",
+      "inline": true,
+      "refs": [
+        "0000:20B6"
+      ]
+    },
+    "0x5A8E": {
+      "offset": 23182,
+      "offset_hex": "0x5A8E",
+      "length": 37,
+      "ptr": 23186,
+      "ptr_hex": "0x5A92",
+      "text": "LIBRARY MATERIAL NAME (7 LETTERS MAX)",
+      "inline": true,
+      "refs": [
+        "0000:20FB"
+      ]
+    },
+    "0x5AB8": {
+      "offset": 23224,
+      "offset_hex": "0x5AB8",
+      "length": 7,
+      "ptr": 23228,
+      "ptr_hex": "0x5ABC",
+      "text": "DELETE ",
+      "inline": true,
+      "refs": [
+        "0000:2135"
+      ]
+    },
+    "0x5AC4": {
+      "offset": 23236,
+      "offset_hex": "0x5AC4",
+      "length": 8,
+      "ptr": 23240,
+      "ptr_hex": "0x5AC8",
+      "text": " ? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:213D"
+      ]
+    },
+    "0x5AD0": {
+      "offset": 23248,
+      "offset_hex": "0x5AD0",
+      "length": 7,
+      "ptr": 23252,
+      "ptr_hex": "0x5AD4",
+      "text": "       ",
+      "inline": true,
+      "refs": [
+        "0000:2188"
+      ]
+    },
+    "0x5ADC": {
+      "offset": 23260,
+      "offset_hex": "0x5ADC",
+      "length": 6,
+      "ptr": 23264,
+      "ptr_hex": "0x5AE0",
+      "text": "ERASE ",
+      "inline": true,
+      "refs": [
+        "0000:2219"
+      ]
+    },
+    "0x5AE6": {
+      "offset": 23270,
+      "offset_hex": "0x5AE6",
+      "length": 22,
+      "ptr": 23274,
+      "ptr_hex": "0x5AEA",
+      "text": " - ARE YOU SURE? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:2221"
+      ]
+    },
+    "0x5B00": {
+      "offset": 23296,
+      "offset_hex": "0x5B00",
+      "length": 10,
+      "ptr": 23300,
+      "ptr_hex": "0x5B04",
+      "text": "FILENAME (",
+      "inline": true,
+      "refs": [
+        "0000:22C1"
+      ]
+    },
+    "0x5B0E": {
+      "offset": 23310,
+      "offset_hex": "0x5B0E",
+      "length": 19,
+      "ptr": 23314,
+      "ptr_hex": "0x5B12",
+      "text": " EXTENSION ASSUMED)",
+      "inline": true,
+      "refs": [
+        "0000:22C9"
+      ]
+    },
+    "0x5B26": {
+      "offset": 23334,
+      "offset_hex": "0x5B26",
+      "length": 1,
+      "ptr": 23338,
+      "ptr_hex": "0x5B2A",
+      "text": "*",
+      "inline": true,
+      "refs": [
+        "0000:2353",
+        "0000:23E8"
+      ]
+    },
+    "0x5B2C": {
+      "offset": 23340,
+      "offset_hex": "0x5B2C",
+      "length": 1,
+      "ptr": 23344,
+      "ptr_hex": "0x5B30",
+      "text": "?",
+      "inline": true,
+      "refs": [
+        "0000:236E"
+      ]
+    },
+    "0x5B32": {
+      "offset": 23346,
+      "offset_hex": "0x5B32",
+      "length": 44,
+      "ptr": 23350,
+      "ptr_hex": "0x5B36",
+      "text": "ABORTING - PROBLEM WITH DISK READ OR WRITE (",
+      "inline": true,
+      "refs": [
+        "0000:2424"
+      ]
+    },
+    "0x5B62": {
+      "offset": 23394,
+      "offset_hex": "0x5B62",
+      "length": 11,
+      "ptr": 23398,
+      "ptr_hex": "0x5B66",
+      "text": "DEFAULT.AC3",
+      "inline": true,
+      "refs": [
+        "0000:2453"
+      ]
+    },
+    "0x5B72": {
+      "offset": 23410,
+      "offset_hex": "0x5B72",
+      "length": 14,
+      "ptr": 23414,
+      "ptr_hex": "0x5B76",
+      "text": "FILE NOT FOUND",
+      "inline": true,
+      "refs": [
+        "0000:2482"
+      ]
+    },
+    "0x5B84": {
+      "offset": 23428,
+      "offset_hex": "0x5B84",
+      "length": 25,
+      "ptr": 23432,
+      "ptr_hex": "0x5B88",
+      "text": "CORRUPTED OR MISSING FILE",
+      "inline": true,
+      "refs": [
+        "0000:24B7"
+      ]
+    },
+    "0x5BA2": {
+      "offset": 23458,
+      "offset_hex": "0x5BA2",
+      "length": 19,
+      "ptr": 23462,
+      "ptr_hex": "0x5BA6",
+      "text": "FILE ALREADY EXISTS",
+      "inline": true,
+      "refs": [
+        "0000:24D0"
+      ]
+    },
+    "0x5BBA": {
+      "offset": 23482,
+      "offset_hex": "0x5BBA",
+      "length": 9,
+      "ptr": 23486,
+      "ptr_hex": "0x5BBE",
+      "text": "DISK FULL",
+      "inline": true,
+      "refs": [
+        "0000:24E9"
+      ]
+    },
+    "0x5BC8": {
+      "offset": 23496,
+      "offset_hex": "0x5BC8",
+      "length": 17,
+      "ptr": 23500,
+      "ptr_hex": "0x5BCC",
+      "text": "INCOMPATIBLE FILE",
+      "inline": true,
+      "refs": [
+        "0000:2502"
+      ]
+    },
+    "0x5BDE": {
+      "offset": 23518,
+      "offset_hex": "0x5BDE",
+      "length": 12,
+      "ptr": 23522,
+      "ptr_hex": "0x5BE2",
+      "text": "BAD FILENAME",
+      "inline": true,
+      "refs": [
+        "0000:251B"
+      ]
+    },
+    "0x5BEE": {
+      "offset": 23534,
+      "offset_hex": "0x5BEE",
+      "length": 14,
+      "ptr": 23538,
+      "ptr_hex": "0x5BF2",
+      "text": "TOO MANY FILES",
+      "inline": true,
+      "refs": [
+        "0000:2534"
+      ]
+    },
+    "0x5C00": {
+      "offset": 23552,
+      "offset_hex": "0x5C00",
+      "length": 23,
+      "ptr": 23556,
+      "ptr_hex": "0x5C04",
+      "text": "DISK IS WRITE-PROTECTED",
+      "inline": true,
+      "refs": [
+        "0000:254D"
+      ]
+    },
+    "0x5C1C": {
+      "offset": 23580,
+      "offset_hex": "0x5C1C",
+      "length": 17,
+      "ptr": 23584,
+      "ptr_hex": "0x5C20",
+      "text": "DISK IS NOT READY",
+      "inline": true,
+      "refs": [
+        "0000:2566"
+      ]
+    },
+    "0x5C32": {
+      "offset": 23602,
+      "offset_hex": "0x5C32",
+      "length": 16,
+      "ptr": 23606,
+      "ptr_hex": "0x5C36",
+      "text": "DISK MEDIA ERROR",
+      "inline": true,
+      "refs": [
+        "0000:257F"
+      ]
+    },
+    "0x5C46": {
+      "offset": 23622,
+      "offset_hex": "0x5C46",
+      "length": 7,
+      "ptr": 23626,
+      "ptr_hex": "0x5C4A",
+      "text": "ERROR #",
+      "inline": true,
+      "refs": [
+        "0000:2598"
+      ]
+    },
+    "0x5C52": {
+      "offset": 23634,
+      "offset_hex": "0x5C52",
+      "length": 14,
+      "ptr": 23638,
+      "ptr_hex": "0x5C56",
+      "text": "** PROBLEM ** ",
+      "inline": true,
+      "refs": [
+        "0000:25D3"
+      ]
+    },
+    "0x5C64": {
+      "offset": 23652,
+      "offset_hex": "0x5C64",
+      "length": 2,
+      "ptr": 23656,
+      "ptr_hex": "0x5C68",
+      "text": " (",
+      "inline": true,
+      "refs": [
+        "0000:25DB"
+      ]
+    },
+    "0x5C6A": {
+      "offset": 23658,
+      "offset_hex": "0x5C6A",
+      "length": 19,
+      "ptr": 23662,
+      "ptr_hex": "0x5C6E",
+      "text": " -  REPLACE ? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:2621"
+      ]
+    },
+    "0x5C82": {
+      "offset": 23682,
+      "offset_hex": "0x5C82",
+      "length": 12,
+      "ptr": 23686,
+      "ptr_hex": "0x5C86",
+      "text": "MATLDATA.LIB",
+      "inline": true,
+      "refs": [
+        "0000:269D"
+      ]
+    },
+    "0x5C92": {
+      "offset": 23698,
+      "offset_hex": "0x5C92",
+      "length": 47,
+      "ptr": 23702,
+      "ptr_hex": "0x5C96",
+      "text": "REWRITE DEFAULT FILE TO MATCH PARAMETERS? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:2771"
+      ]
+    },
+    "0x5CC6": {
+      "offset": 23750,
+      "offset_hex": "0x5CC6",
+      "length": 11,
+      "ptr": 23754,
+      "ptr_hex": "0x5CCA",
+      "text": "DEFAULT.AC3",
+      "inline": true,
+      "refs": [
+        "0000:279D"
+      ]
+    },
+    "0x5CD6": {
+      "offset": 23766,
+      "offset_hex": "0x5CD6",
+      "length": 11,
+      "ptr": 23770,
+      "ptr_hex": "0x5CDA",
+      "text": "DEFAULT.AC3",
+      "inline": true,
+      "refs": [
+        "0000:27BF"
+      ]
+    },
+    "0x5CEE": {
+      "offset": 23790,
+      "offset_hex": "0x5CEE",
+      "length": 5,
+      "ptr": 23794,
+      "ptr_hex": "0x5CF2",
+      "text": ".####",
+      "inline": true,
+      "refs": [
+        "0000:2F81",
+        "0000:44EF"
+      ]
+    },
+    "0x5CFC": {
+      "offset": 23804,
+      "offset_hex": "0x5CFC",
+      "length": 5,
+      "ptr": 23808,
+      "ptr_hex": "0x5D00",
+      "text": "#.###",
+      "inline": true,
+      "refs": [
+        "0000:2FA4",
+        "0000:4314",
+        "0000:434C"
+      ]
+    },
+    "0x5D0A": {
+      "offset": 23818,
+      "offset_hex": "0x5D0A",
+      "length": 5,
+      "ptr": 23822,
+      "ptr_hex": "0x5D0E",
+      "text": "##.##",
+      "inline": true,
+      "refs": [
+        "0000:2FC4"
+      ]
+    },
+    "0x5D18": {
+      "offset": 23832,
+      "offset_hex": "0x5D18",
+      "length": 5,
+      "ptr": 23836,
+      "ptr_hex": "0x5D1C",
+      "text": "###.#",
+      "inline": true,
+      "refs": [
+        "0000:2FE7"
+      ]
+    },
+    "0x5D26": {
+      "offset": 23846,
+      "offset_hex": "0x5D26",
+      "length": 4,
+      "ptr": 23850,
+      "ptr_hex": "0x5D2A",
+      "text": "####",
+      "inline": true,
+      "refs": [
+        "0000:300A",
+        "0000:4250",
+        "0000:45A2",
+        "0000:45FF",
+        "0000:4699",
+        "0000:492E",
+        "0000:49B5",
+        "0000:4A2A"
+      ]
+    },
+    "0x5D32": {
+      "offset": 23858,
+      "offset_hex": "0x5D32",
+      "length": 5,
+      "ptr": 23862,
+      "ptr_hex": "0x5D36",
+      "text": "#####",
+      "inline": true,
+      "refs": [
+        "0000:302D"
+      ]
+    },
+    "0x5D3C": {
+      "offset": 23868,
+      "offset_hex": "0x5D3C",
+      "length": 1,
+      "ptr": 23872,
+      "ptr_hex": "0x5D40",
+      "text": "#",
+      "inline": true,
+      "refs": [
+        "0000:3036",
+        "0000:307C"
+      ]
+    },
+    "0x5D42": {
+      "offset": 23874,
+      "offset_hex": "0x5D42",
+      "length": 1,
+      "ptr": 23878,
+      "ptr_hex": "0x5D46",
+      "text": "(",
+      "inline": true,
+      "refs": [
+        "0000:308D",
+        "0000:5857",
+        "0000:588B",
+        "0000:5E4B",
+        "0000:5E83",
+        "0000:6433"
+      ]
+    },
+    "0x5D48": {
+      "offset": 23880,
+      "offset_hex": "0x5D48",
+      "length": 4,
+      "ptr": 23884,
+      "ptr_hex": "0x5D4C",
+      "text": " TO ",
+      "inline": true,
+      "refs": [
+        "0000:3095"
+      ]
+    },
+    "0x5D50": {
+      "offset": 23888,
+      "offset_hex": "0x5D50",
+      "length": 4,
+      "ptr": 23892,
+      "ptr_hex": "0x5D54",
+      "text": ") - ",
+      "inline": true,
+      "refs": [
+        "0000:30A5"
+      ]
+    },
+    "0x5D60": {
+      "offset": 23904,
+      "offset_hex": "0x5D60",
+      "length": 1,
+      "ptr": 23908,
+      "ptr_hex": "0x5D64",
+      "text": "$",
+      "inline": true,
+      "refs": [
+        "0000:32D4",
+        "0000:334B",
+        "0000:35ED",
+        "0000:38C0",
+        "0000:5CF0"
+      ]
+    },
+    "0x5D66": {
+      "offset": 23910,
+      "offset_hex": "0x5D66",
+      "length": 1,
+      "ptr": 23914,
+      "ptr_hex": "0x5D6A",
+      "text": ":",
+      "inline": true,
+      "refs": [
+        "0000:337C"
+      ]
+    },
+    "0x5D6C": {
+      "offset": 23916,
+      "offset_hex": "0x5D6C",
+      "length": 1,
+      "ptr": 23920,
+      "ptr_hex": "0x5D70",
+      "text": ";",
+      "inline": true,
+      "refs": [
+        "0000:339E"
+      ]
+    },
+    "0x5D72": {
+      "offset": 23922,
+      "offset_hex": "0x5D72",
+      "length": 1,
+      "ptr": 23926,
+      "ptr_hex": "0x5D76",
+      "text": "/",
+      "inline": true,
+      "refs": [
+        "0000:33BA"
+      ]
+    },
+    "0x5D78": {
+      "offset": 23928,
+      "offset_hex": "0x5D78",
+      "length": 24,
+      "ptr": 23932,
+      "ptr_hex": "0x5D7C",
+      "text": "-- HIT A KEY TO CONTINUE",
+      "inline": true,
+      "refs": [
+        "0000:3562"
+      ]
+    },
+    "0x5D98": {
+      "offset": 23960,
+      "offset_hex": "0x5D98",
+      "length": 12,
+      "ptr": 23964,
+      "ptr_hex": "0x5D9C",
+      "text": "MATERIAL -  ",
+      "inline": true,
+      "refs": [
+        "0000:3EE8"
+      ]
+    },
+    "0x5DA8": {
+      "offset": 23976,
+      "offset_hex": "0x5DA8",
+      "length": 15,
+      "ptr": 23980,
+      "ptr_hex": "0x5DAC",
+      "text": "\\     \\ \\     \\",
+      "inline": true,
+      "refs": [
+        "0000:3F09"
+      ]
+    },
+    "0x5DBC": {
+      "offset": 23996,
+      "offset_hex": "0x5DBC",
+      "length": 8,
+      "ptr": 24000,
+      "ptr_hex": "0x5DC0",
+      "text": "GEOMETRY",
+      "inline": true,
+      "refs": [
+        "0000:3F65"
+      ]
+    },
+    "0x5DC8": {
+      "offset": 24008,
+      "offset_hex": "0x5DC8",
+      "length": 15,
+      "ptr": 24012,
+      "ptr_hex": "0x5DCC",
+      "text": "BASE %C    -   ",
+      "inline": true,
+      "refs": [
+        "0000:3FA7"
+      ]
+    },
+    "0x5DDC": {
+      "offset": 24028,
+      "offset_hex": "0x5DDC",
+      "length": 1,
+      "ptr": 24032,
+      "ptr_hex": "0x5DE0",
+      "text": " ",
+      "inline": true,
+      "refs": [
+        "0000:3EB1",
+        "0000:4DB4",
+        "0000:85AD"
+      ]
+    },
+    "0x5DE2": {
+      "offset": 24034,
+      "offset_hex": "0x5DE2",
+      "length": 5,
+      "ptr": 24038,
+      "ptr_hex": "0x5DE6",
+      "text": "#.## ",
+      "inline": true,
+      "refs": [
+        "0000:3FB0",
+        "0000:40CA",
+        "0000:4104",
+        "0000:41A6",
+        "0000:4203",
+        "0000:429A",
+        "0000:43BE",
+        "0000:44B2"
+      ]
+    },
+    "0x5DEC": {
+      "offset": 24044,
+      "offset_hex": "0x5DEC",
+      "length": 4,
+      "ptr": 24048,
+      "ptr_hex": "0x5DF0",
+      "text": "FORM",
+      "inline": true,
+      "refs": [
+        "0000:3FE4"
+      ]
+    },
+    "0x5DF4": {
+      "offset": 24052,
+      "offset_hex": "0x5DF4",
+      "length": 4,
+      "ptr": 24056,
+      "ptr_hex": "0x5DF8",
+      "text": "-   ",
+      "inline": true,
+      "refs": [
+        "0000:4006"
+      ]
+    },
+    "0x5DFC": {
+      "offset": 24060,
+      "offset_hex": "0x5DFC",
+      "length": 5,
+      "ptr": 24064,
+      "ptr_hex": "0x5E00",
+      "text": " FLAT",
+      "inline": true,
+      "refs": [
+        "0000:4019"
+      ]
+    },
+    "0x5E06": {
+      "offset": 24070,
+      "offset_hex": "0x5E06",
+      "length": 5,
+      "ptr": 24074,
+      "ptr_hex": "0x5E0A",
+      "text": "ROUND",
+      "inline": true,
+      "refs": [
+        "0000:4025"
+      ]
+    },
+    "0x5E10": {
+      "offset": 24080,
+      "offset_hex": "0x5E10",
+      "length": 7,
+      "ptr": 24084,
+      "ptr_hex": "0x5E14",
+      "text": "SECTION",
+      "inline": true,
+      "refs": [
+        "0000:4047"
+      ]
+    },
+    "0x5E1C": {
+      "offset": 24092,
+      "offset_hex": "0x5E1C",
+      "length": 7,
+      "ptr": 24096,
+      "ptr_hex": "0x5E20",
+      "text": "####.##",
+      "inline": true,
+      "refs": [
+        "0000:4088"
+      ]
+    },
+    "0x5E28": {
+      "offset": 24104,
+      "offset_hex": "0x5E28",
+      "length": 15,
+      "ptr": 24108,
+      "ptr_hex": "0x5E2C",
+      "text": "%MN        -   ",
+      "inline": true,
+      "refs": [
+        "0000:40C1"
+      ]
+    },
+    "0x5E3C": {
+      "offset": 24124,
+      "offset_hex": "0x5E3C",
+      "length": 15,
+      "ptr": 24128,
+      "ptr_hex": "0x5E40",
+      "text": "%NI        -   ",
+      "inline": true,
+      "refs": [
+        "0000:40FB"
+      ]
+    },
+    "0x5E50": {
+      "offset": 24144,
+      "offset_hex": "0x5E50",
+      "length": 14,
+      "ptr": 24148,
+      "ptr_hex": "0x5E54",
+      "text": "AUSTENITIZING ",
+      "inline": true,
+      "refs": [
+        "0000:415B"
+      ]
+    },
+    "0x5E62": {
+      "offset": 24162,
+      "offset_hex": "0x5E62",
+      "length": 15,
+      "ptr": 24166,
+      "ptr_hex": "0x5E66",
+      "text": "%CR        -   ",
+      "inline": true,
+      "refs": [
+        "0000:419D"
+      ]
+    },
+    "0x5E76": {
+      "offset": 24182,
+      "offset_hex": "0x5E76",
+      "length": 15,
+      "ptr": 24186,
+      "ptr_hex": "0x5E7A",
+      "text": "%MO        -   ",
+      "inline": true,
+      "refs": [
+        "0000:41FA"
+      ]
+    },
+    "0x5E8A": {
+      "offset": 24202,
+      "offset_hex": "0x5E8A",
+      "length": 19,
+      "ptr": 24206,
+      "ptr_hex": "0x5E8E",
+      "text": "TEMPERATURE    -   ",
+      "inline": true,
+      "refs": [
+        "0000:4237"
+      ]
+    },
+    "0x5EA2": {
+      "offset": 24226,
+      "offset_hex": "0x5EA2",
+      "length": 15,
+      "ptr": 24230,
+      "ptr_hex": "0x5EA6",
+      "text": "%SI        -   ",
+      "inline": true,
+      "refs": [
+        "0000:4291"
+      ]
+    },
+    "0x5EB6": {
+      "offset": 24246,
+      "offset_hex": "0x5EB6",
+      "length": 19,
+      "ptr": 24250,
+      "ptr_hex": "0x5EBA",
+      "text": "TIME (min)     -   ",
+      "inline": true,
+      "refs": [
+        "0000:42CE"
+      ]
+    },
+    "0x5ECE": {
+      "offset": 24270,
+      "offset_hex": "0x5ECE",
+      "length": 17,
+      "ptr": 24274,
+      "ptr_hex": "0x5ED2",
+      "text": "* %CU        -   ",
+      "inline": true,
+      "refs": [
+        "0000:430B"
+      ]
+    },
+    "0x5EE4": {
+      "offset": 24292,
+      "offset_hex": "0x5EE4",
+      "length": 17,
+      "ptr": 24296,
+      "ptr_hex": "0x5EE8",
+      "text": "* %AL        -   ",
+      "inline": true,
+      "refs": [
+        "0000:4343"
+      ]
+    },
+    "0x5EFA": {
+      "offset": 24314,
+      "offset_hex": "0x5EFA",
+      "length": 15,
+      "ptr": 24318,
+      "ptr_hex": "0x5EFE",
+      "text": "%P         -   ",
+      "inline": true,
+      "refs": [
+        "0000:4378"
+      ]
+    },
+    "0x5F0E": {
+      "offset": 24334,
+      "offset_hex": "0x5F0E",
+      "length": 6,
+      "ptr": 24338,
+      "ptr_hex": "0x5F12",
+      "text": "#.### ",
+      "inline": true,
+      "refs": [
+        "0000:4381"
+      ]
+    },
+    "0x5F18": {
+      "offset": 24344,
+      "offset_hex": "0x5F18",
+      "length": 17,
+      "ptr": 24348,
+      "ptr_hex": "0x5F1C",
+      "text": "* %V         -   ",
+      "inline": true,
+      "refs": [
+        "0000:43B5"
+      ]
+    },
+    "0x5F2E": {
+      "offset": 24366,
+      "offset_hex": "0x5F2E",
+      "length": 19,
+      "ptr": 24370,
+      "ptr_hex": "0x5F32",
+      "text": "GRAIN SIZE     -   ",
+      "inline": true,
+      "refs": [
+        "0000:43F2"
+      ]
+    },
+    "0x5F46": {
+      "offset": 24390,
+      "offset_hex": "0x5F46",
+      "length": 8,
+      "ptr": 24394,
+      "ptr_hex": "0x5F4A",
+      "text": "ASTM ## ",
+      "inline": true,
+      "refs": [
+        "0000:43FB"
+      ]
+    },
+    "0x5F52": {
+      "offset": 24402,
+      "offset_hex": "0x5F52",
+      "length": 10,
+      "ptr": 24406,
+      "ptr_hex": "0x5F56",
+      "text": "QUENCH -  ",
+      "inline": true,
+      "refs": [
+        "0000:4452"
+      ]
+    },
+    "0x5F60": {
+      "offset": 24416,
+      "offset_hex": "0x5F60",
+      "length": 15,
+      "ptr": 24420,
+      "ptr_hex": "0x5F64",
+      "text": "\\     \\ \\     \\",
+      "inline": true,
+      "refs": [
+        "0000:4473"
+      ]
+    },
+    "0x5F74": {
+      "offset": 24436,
+      "offset_hex": "0x5F74",
+      "length": 20,
+      "ptr": 24440,
+      "ptr_hex": "0x5F78",
+      "text": "SURFACE %C      -   ",
+      "inline": true,
+      "refs": [
+        "0000:44A9"
+      ]
+    },
+    "0x5F8C": {
+      "offset": 24460,
+      "offset_hex": "0x5F8C",
+      "length": 21,
+      "ptr": 24464,
+      "ptr_hex": "0x5F90",
+      "text": "AVG. HT COEF.    -   ",
+      "inline": true,
+      "refs": [
+        "0000:44E6"
+      ]
+    },
+    "0x5FA6": {
+      "offset": 24486,
+      "offset_hex": "0x5FA6",
+      "length": 9,
+      "ptr": 24490,
+      "ptr_hex": "0x5FAA",
+      "text": "TOT. CASE",
+      "inline": true,
+      "refs": [
+        "0000:4520"
+      ]
+    },
+    "0x5FB4": {
+      "offset": 24500,
+      "offset_hex": "0x5FB4",
+      "length": 8,
+      "ptr": 24504,
+      "ptr_hex": "0x5FB8",
+      "text": "###.### ",
+      "inline": true,
+      "refs": [
+        "0000:4548"
+      ]
+    },
+    "0x5FC0": {
+      "offset": 24512,
+      "offset_hex": "0x5FC0",
+      "length": 20,
+      "ptr": 24516,
+      "ptr_hex": "0x5FC4",
+      "text": "START TEMP       -  ",
+      "inline": true,
+      "refs": [
+        "0000:4589"
+      ]
+    },
+    "0x5FD8": {
+      "offset": 24536,
+      "offset_hex": "0x5FD8",
+      "length": 20,
+      "ptr": 24540,
+      "ptr_hex": "0x5FDC",
+      "text": "END TEMP         -  ",
+      "inline": true,
+      "refs": [
+        "0000:45E6"
+      ]
+    },
+    "0x5FF0": {
+      "offset": 24560,
+      "offset_hex": "0x5FF0",
+      "length": 20,
+      "ptr": 24564,
+      "ptr_hex": "0x5FF4",
+      "text": "AGITATION (cm/s) -  ",
+      "inline": true,
+      "refs": [
+        "0000:4643"
+      ]
+    },
+    "0x6008": {
+      "offset": 24584,
+      "offset_hex": "0x6008",
+      "length": 6,
+      "ptr": 24588,
+      "ptr_hex": "0x600C",
+      "text": "###.##",
+      "inline": true,
+      "refs": [
+        "0000:464C"
+      ]
+    },
+    "0x6012": {
+      "offset": 24594,
+      "offset_hex": "0x6012",
+      "length": 20,
+      "ptr": 24598,
+      "ptr_hex": "0x6016",
+      "text": "FINAL AMBIENT    -  ",
+      "inline": true,
+      "refs": [
+        "0000:4680"
+      ]
+    },
+    "0x602A": {
+      "offset": 24618,
+      "offset_hex": "0x602A",
+      "length": 13,
+      "ptr": 24622,
+      "ptr_hex": "0x602E",
+      "text": "PRESENTATION ",
+      "inline": true,
+      "refs": [
+        "0000:46FD"
+      ]
+    },
+    "0x603C": {
+      "offset": 24636,
+      "offset_hex": "0x603C",
+      "length": 5,
+      "ptr": 24640,
+      "ptr_hex": "0x6040",
+      "text": "#### ",
+      "inline": true,
+      "refs": [
+        "0000:42D7"
+      ]
+    },
+    "0x6046": {
+      "offset": 24646,
+      "offset_hex": "0x6046",
+      "length": 4,
+      "ptr": 24650,
+      "ptr_hex": "0x604A",
+      "text": "  - ",
+      "inline": true,
+      "refs": [
+        "0000:453F"
+      ]
+    },
+    "0x604E": {
+      "offset": 24654,
+      "offset_hex": "0x604E",
+      "length": 9,
+      "ptr": 24658,
+      "ptr_hex": "0x6052",
+      "text": "  (LOWEST",
+      "inline": true,
+      "refs": [
+        "0000:4752"
+      ]
+    },
+    "0x605C": {
+      "offset": 24668,
+      "offset_hex": "0x605C",
+      "length": 9,
+      "ptr": 24672,
+      "ptr_hex": "0x6060",
+      "text": "(STANDARD",
+      "inline": true,
+      "refs": [
+        "0000:475E"
+      ]
+    },
+    "0x606A": {
+      "offset": 24682,
+      "offset_hex": "0x606A",
+      "length": 9,
+      "ptr": 24686,
+      "ptr_hex": "0x606E",
+      "text": "(EXTENDED",
+      "inline": true,
+      "refs": [
+        "0000:476A"
+      ]
+    },
+    "0x6078": {
+      "offset": 24696,
+      "offset_hex": "0x6078",
+      "length": 10,
+      "ptr": 24700,
+      "ptr_hex": "0x607C",
+      "text": " ACCURACY)",
+      "inline": true,
+      "refs": [
+        "0000:4773"
+      ]
+    },
+    "0x6086": {
+      "offset": 24710,
+      "offset_hex": "0x6086",
+      "length": 21,
+      "ptr": 24714,
+      "ptr_hex": "0x608A",
+      "text": "HARD. TYPE        -  ",
+      "inline": true,
+      "refs": [
+        "0000:47B5"
+      ]
+    },
+    "0x60A0": {
+      "offset": 24736,
+      "offset_hex": "0x60A0",
+      "length": 7,
+      "ptr": 24740,
+      "ptr_hex": "0x60A4",
+      "text": "TEMPER ",
+      "inline": true,
+      "refs": [
+        "0000:4803"
+      ]
+    },
+    "0x60AC": {
+      "offset": 24748,
+      "offset_hex": "0x60AC",
+      "length": 20,
+      "ptr": 24752,
+      "ptr_hex": "0x60B0",
+      "text": "HARD. SCALE MAX   - ",
+      "inline": true,
+      "refs": [
+        "0000:4845"
+      ]
+    },
+    "0x60C4": {
+      "offset": 24772,
+      "offset_hex": "0x60C4",
+      "length": 2,
+      "ptr": 24776,
+      "ptr_hex": "0x60C8",
+      "text": "RC",
+      "inline": true,
+      "refs": [
+        "0000:4852",
+        "0000:4F3E",
+        "0000:6405",
+        "0000:641F",
+        "0000:87FA"
+      ]
+    },
+    "0x60CE": {
+      "offset": 24782,
+      "offset_hex": "0x60CE",
+      "length": 4,
+      "ptr": 24786,
+      "ptr_hex": "0x60D2",
+      "text": "  ##",
+      "inline": true,
+      "refs": [
+        "0000:487A",
+        "0000:4898"
+      ]
+    },
+    "0x60DA": {
+      "offset": 24794,
+      "offset_hex": "0x60DA",
+      "length": 15,
+      "ptr": 24798,
+      "ptr_hex": "0x60DE",
+      "text": "%C SCALE MAX - ",
+      "inline": true,
+      "refs": [
+        "0000:495F"
+      ]
+    },
+    "0x60EE": {
+      "offset": 24814,
+      "offset_hex": "0x60EE",
+      "length": 6,
+      "ptr": 24818,
+      "ptr_hex": "0x60F2",
+      "text": "##.## ",
+      "inline": true,
+      "refs": [
+        "0000:4968"
+      ]
+    },
+    "0x60F8": {
+      "offset": 24824,
+      "offset_hex": "0x60F8",
+      "length": 19,
+      "ptr": 24828,
+      "ptr_hex": "0x60FC",
+      "text": "TEMPERATURE    -   ",
+      "inline": true,
+      "refs": [
+        "0000:499C"
+      ]
+    },
+    "0x6110": {
+      "offset": 24848,
+      "offset_hex": "0x6110",
+      "length": 8,
+      "ptr": 24852,
+      "ptr_hex": "0x6114",
+      "text": "TITLE - ",
+      "inline": true,
+      "refs": [
+        "0000:49F6"
+      ]
+    },
+    "0x611C": {
+      "offset": 24860,
+      "offset_hex": "0x611C",
+      "length": 19,
+      "ptr": 24864,
+      "ptr_hex": "0x6120",
+      "text": "TIME (min)     -   ",
+      "inline": true,
+      "refs": [
+        "0000:4A21"
+      ]
+    },
+    "0x6134": {
+      "offset": 24884,
+      "offset_hex": "0x6134",
+      "length": 19,
+      "ptr": 24888,
+      "ptr_hex": "0x6138",
+      "text": "FACTOR         -   ",
+      "inline": true,
+      "refs": [
+        "0000:4A5E"
+      ]
+    },
+    "0x614C": {
+      "offset": 24908,
+      "offset_hex": "0x614C",
+      "length": 4,
+      "ptr": 24912,
+      "ptr_hex": "0x6150",
+      "text": "#.##",
+      "inline": true,
+      "refs": [
+        "0000:4A67",
+        "0000:7BCB",
+        "0000:7C41",
+        "0000:8428"
+      ]
+    },
+    "0x6154": {
+      "offset": 24916,
+      "offset_hex": "0x6154",
+      "length": 23,
+      "ptr": 24920,
+      "ptr_hex": "0x6158",
+      "text": "ERROR IN CALCULATIONS (",
+      "inline": true,
+      "refs": [
+        "0000:4B5C"
+      ]
+    },
+    "0x6170": {
+      "offset": 24944,
+      "offset_hex": "0x6170",
+      "length": 56,
+      "ptr": 24948,
+      "ptr_hex": "0x6174",
+      "text": "           AC3  HAS ENCOUNTERED A NON-RECOVERABLE ERROR.",
+      "inline": true,
+      "refs": [
+        "0000:4C20"
+      ]
+    },
+    "0x61AC": {
+      "offset": 25004,
+      "offset_hex": "0x61AC",
+      "length": 34,
+      "ptr": 25008,
+      "ptr_hex": "0x61B0",
+      "text": "                           ERROR #",
+      "inline": true,
+      "refs": [
+        "0000:4C32"
+      ]
+    },
+    "0x61D2": {
+      "offset": 25042,
+      "offset_hex": "0x61D2",
+      "length": 65,
+      "ptr": 25046,
+      "ptr_hex": "0x61D6",
+      "text": "   PLEASE NOTE THE ABOVE INFORMATION AND NOTIFY MARATHON MONITORS",
+      "inline": true,
+      "refs": [
+        "0000:4C4F"
+      ]
+    },
+    "0x6218": {
+      "offset": 25112,
+      "offset_hex": "0x6218",
+      "length": 41,
+      "ptr": 25116,
+      "ptr_hex": "0x621C",
+      "text": "                     HIT A KEY TO RESTART",
+      "inline": true,
+      "refs": [
+        "0000:4C61"
+      ]
+    },
+    "0x6246": {
+      "offset": 25158,
+      "offset_hex": "0x6246",
+      "length": 26,
+      "ptr": 25162,
+      "ptr_hex": "0x624A",
+      "text": "** PROBLEM * MATH OVERFLOW",
+      "inline": true,
+      "refs": [
+        "0000:4C97"
+      ]
+    },
+    "0x6264": {
+      "offset": 25188,
+      "offset_hex": "0x6264",
+      "length": 31,
+      "ptr": 25192,
+      "ptr_hex": "0x6268",
+      "text": ". CHECK INPUTS FOR OUT-OF-RANGE",
+      "inline": true,
+      "refs": [
+        "0000:4CA0"
+      ]
+    },
+    "0x6288": {
+      "offset": 25224,
+      "offset_hex": "0x6288",
+      "length": 34,
+      "ptr": 25228,
+      "ptr_hex": "0x628C",
+      "text": "** PROBLEM * HARDWARE DEVICE FAULT",
+      "inline": true,
+      "refs": [
+        "0000:4CC8"
+      ]
+    },
+    "0x62AE": {
+      "offset": 25262,
+      "offset_hex": "0x62AE",
+      "length": 50,
+      "ptr": 25266,
+      "ptr_hex": "0x62B2",
+      "text": ",#.##,#.##,#.##,#.##,#.##,#.##,#.##,#.##,#.##,#.##",
+      "inline": true,
+      "refs": [
+        "0000:4D5B"
+      ]
+    },
+    "0x62E4": {
+      "offset": 25316,
+      "offset_hex": "0x62E4",
+      "length": 60,
+      "ptr": 25320,
+      "ptr_hex": "0x62E8",
+      "text": "_,####_,####_,####_,####_,####_,####_,####_,####_,####_,####",
+      "inline": true,
+      "refs": [
+        "0000:4D64"
+      ]
+    },
+    "0x6324": {
+      "offset": 25380,
+      "offset_hex": "0x6324",
+      "length": 21,
+      "ptr": 25384,
+      "ptr_hex": "0x6328",
+      "text": "METALLURGICAL RESULTS",
+      "inline": true,
+      "refs": [
+        "0000:4D6D"
+      ]
+    },
+    "0x633E": {
+      "offset": 25406,
+      "offset_hex": "0x633E",
+      "length": 77,
+      "ptr": 25410,
+      "ptr_hex": "0x6342",
+      "text": "NODE    DEPTH   %C    FE3C   MART   BAIN  PEARL   FERR   AUST    ASQU    TMPR",
+      "inline": true,
+      "refs": [
+        "0000:4D76"
+      ]
+    },
+    "0x6390": {
+      "offset": 25488,
+      "offset_hex": "0x6390",
+      "length": 77,
+      "ptr": 25492,
+      "ptr_hex": "0x6394",
+      "text": "----   ------  ----   ----   ----   ----   ----   ----   ----   -----   -----",
+      "inline": true,
+      "refs": [
+        "0000:4D7F"
+      ]
+    },
+    "0x63E2": {
+      "offset": 25570,
+      "offset_hex": "0x63E2",
+      "length": 12,
+      "ptr": 25574,
+      "ptr_hex": "0x63E6",
+      "text": "COOLING DATA",
+      "inline": true,
+      "refs": [
+        "0000:4D88"
+      ]
+    },
+    "0x63F2": {
+      "offset": 25586,
+      "offset_hex": "0x63F2",
+      "length": 16,
+      "ptr": 25590,
+      "ptr_hex": "0x63F6",
+      "text": "TEMPERATURE, DEG",
+      "inline": true,
+      "refs": [
+        "0000:4D91"
+      ]
+    },
+    "0x6406": {
+      "offset": 25606,
+      "offset_hex": "0x6406",
+      "length": 74,
+      "ptr": 25610,
+      "ptr_hex": "0x640A",
+      "text": "   ###.###  #.##  ###.#  ###.#  ###.#  ###.#  ###.#  ###.#  ####.#  ####.#",
+      "inline": true,
+      "refs": [
+        "0000:4D9A"
+      ]
+    },
+    "0x6454": {
+      "offset": 25684,
+      "offset_hex": "0x6454",
+      "length": 7,
+      "ptr": 25688,
+      "ptr_hex": "0x6458",
+      "text": "LIBRARY",
+      "inline": true,
+      "refs": [
+        "0000:4EBA"
+      ]
+    },
+    "0x6460": {
+      "offset": 25696,
+      "offset_hex": "0x6460",
+      "length": 6,
+      "ptr": 25700,
+      "ptr_hex": "0x6464",
+      "text": "CUSTOM",
+      "inline": true,
+      "refs": [
+        "0000:4EC3"
+      ]
+    },
+    "0x646E": {
+      "offset": 25710,
+      "offset_hex": "0x646E",
+      "length": 4,
+      "ptr": 25714,
+      "ptr_hex": "0x6472",
+      "text": "NONE",
+      "inline": true,
+      "refs": [
+        "0000:4D4A"
+      ]
+    },
+    "0x6476": {
+      "offset": 25718,
+      "offset_hex": "0x6476",
+      "length": 2,
+      "ptr": 25722,
+      "ptr_hex": "0x647A",
+      "text": "CC",
+      "inline": true,
+      "refs": [
+        "0000:4E05"
+      ]
+    },
+    "0x647C": {
+      "offset": 25724,
+      "offset_hex": "0x647C",
+      "length": 2,
+      "ptr": 25728,
+      "ptr_hex": "0x6480",
+      "text": "FF",
+      "inline": true,
+      "refs": [
+        "0000:4E1A"
+      ]
+    },
+    "0x6482": {
+      "offset": 25730,
+      "offset_hex": "0x6482",
+      "length": 2,
+      "ptr": 25734,
+      "ptr_hex": "0x6486",
+      "text": "PP",
+      "inline": true,
+      "refs": [
+        "0000:4E2F"
+      ]
+    },
+    "0x6488": {
+      "offset": 25736,
+      "offset_hex": "0x6488",
+      "length": 2,
+      "ptr": 25740,
+      "ptr_hex": "0x648C",
+      "text": "BB",
+      "inline": true,
+      "refs": [
+        "0000:4E44"
+      ]
+    },
+    "0x648E": {
+      "offset": 25742,
+      "offset_hex": "0x648E",
+      "length": 2,
+      "ptr": 25746,
+      "ptr_hex": "0x6492",
+      "text": "MM",
+      "inline": true,
+      "refs": [
+        "0000:4E59"
+      ]
+    },
+    "0x6494": {
+      "offset": 25748,
+      "offset_hex": "0x6494",
+      "length": 2,
+      "ptr": 25752,
+      "ptr_hex": "0x6498",
+      "text": "AA",
+      "inline": true,
+      "refs": [
+        "0000:4E6E"
+      ]
+    },
+    "0x649E": {
+      "offset": 25758,
+      "offset_hex": "0x649E",
+      "length": 7,
+      "ptr": 25762,
+      "ptr_hex": "0x64A2",
+      "text": "   8620",
+      "inline": true,
+      "refs": [
+        "0000:4F80"
+      ]
+    },
+    "0x64AA": {
+      "offset": 25770,
+      "offset_hex": "0x64AA",
+      "length": 7,
+      "ptr": 25774,
+      "ptr_hex": "0x64AE",
+      "text": "UNIFORM",
+      "inline": true,
+      "refs": [
+        "0000:5039"
+      ]
+    },
+    "0x64B6": {
+      "offset": 25782,
+      "offset_hex": "0x64B6",
+      "length": 15,
+      "ptr": 25786,
+      "ptr_hex": "0x64BA",
+      "text": "CARBURIZED CASE",
+      "inline": true,
+      "refs": [
+        "0000:50C2"
+      ]
+    },
+    "0x64CA": {
+      "offset": 25802,
+      "offset_hex": "0x64CA",
+      "length": 7,
+      "ptr": 25806,
+      "ptr_hex": "0x64CE",
+      "text": "    OIL",
+      "inline": true,
+      "refs": [
+        "0000:50D4"
+      ]
+    },
+    "0x6516": {
+      "offset": 25878,
+      "offset_hex": "0x6516",
+      "length": 39,
+      "ptr": 25882,
+      "ptr_hex": "0x651A",
+      "text": "SET AUSTENITIZING TEMPERATURE AND TIME ",
+      "inline": true,
+      "refs": [
+        "0000:53C9"
+      ]
+    },
+    "0x6542": {
+      "offset": 25922,
+      "offset_hex": "0x6542",
+      "length": 40,
+      "ptr": 25926,
+      "ptr_hex": "0x6546",
+      "text": "AUST/TEMPERATURE     TIME     GRAIN/SIZE",
+      "inline": true,
+      "refs": [
+        "0000:53D2"
+      ]
+    },
+    "0x656E": {
+      "offset": 25966,
+      "offset_hex": "0x656E",
+      "length": 43,
+      "ptr": 25970,
+      "ptr_hex": "0x6572",
+      "text": " ENTER AUSTENITE GRAIN SIZE OF THE MATERIAL",
+      "inline": true,
+      "refs": [
+        "0000:5456"
+      ]
+    },
+    "0x659E": {
+      "offset": 26014,
+      "offset_hex": "0x659E",
+      "length": 31,
+      "ptr": 26018,
+      "ptr_hex": "0x65A2",
+      "text": "ENTER AUSTENITIZING TIME (min) ",
+      "inline": true,
+      "refs": [
+        "0000:54E7"
+      ]
+    },
+    "0x65C6": {
+      "offset": 26054,
+      "offset_hex": "0x65C6",
+      "length": 38,
+      "ptr": 26058,
+      "ptr_hex": "0x65CA",
+      "text": "ENTER AUSTENITIZING TEMPERATURE IN DEG",
+      "inline": true,
+      "refs": [
+        "0000:5583"
+      ]
+    },
+    "0x65F8": {
+      "offset": 26104,
+      "offset_hex": "0x65F8",
+      "length": 34,
+      "ptr": 26108,
+      "ptr_hex": "0x65FC",
+      "text": "SELECT DESIRED PRESENTATION OPTION",
+      "inline": true,
+      "refs": [
+        "0000:566B"
+      ]
+    },
+    "0x661E": {
+      "offset": 26142,
+      "offset_hex": "0x661E",
+      "length": 26,
+      "ptr": 26146,
+      "ptr_hex": "0x6622",
+      "text": "TITLE  IN/MM  F/C  RC/HV  ",
+      "inline": true,
+      "refs": [
+        "0000:5674"
+      ]
+    },
+    "0x663C": {
+      "offset": 26172,
+      "offset_hex": "0x663C",
+      "length": 53,
+      "ptr": 26176,
+      "ptr_hex": "0x6640",
+      "text": "HRD/SCAL  CRB/SCAL  EGA/CGA  ACCUR  SCR/RPT  DISK/RPT",
+      "inline": true,
+      "refs": [
+        "0000:567D"
+      ]
+    },
+    "0x6676": {
+      "offset": 26230,
+      "offset_hex": "0x6676",
+      "length": 1,
+      "ptr": 26234,
+      "ptr_hex": "0x667A",
+      "text": "X",
+      "inline": true,
+      "refs": [
+        "0000:5746"
+      ]
+    },
+    "0x667C": {
+      "offset": 26236,
+      "offset_hex": "0x667C",
+      "length": 3,
+      "ptr": 26240,
+      "ptr_hex": "0x6680",
+      "text": " ##",
+      "inline": true,
+      "refs": [
+        "0000:58E6",
+        "0000:5A78",
+        "0000:5EBF"
+      ]
+    },
+    "0x6684": {
+      "offset": 26244,
+      "offset_hex": "0x6684",
+      "length": 10,
+      "ptr": 26248,
+      "ptr_hex": "0x6688",
+      "text": "  ######.#",
+      "inline": true,
+      "refs": [
+        "0000:5A8F"
+      ]
+    },
+    "0x6692": {
+      "offset": 26258,
+      "offset_hex": "0x6692",
+      "length": 6,
+      "ptr": 26262,
+      "ptr_hex": "0x6696",
+      "text": "  ####",
+      "inline": true,
+      "refs": [
+        "0000:5AE0"
+      ]
+    },
+    "0x669C": {
+      "offset": 26268,
+      "offset_hex": "0x669C",
+      "length": 13,
+      "ptr": 26272,
+      "ptr_hex": "0x66A0",
+      "text": "STEP     TIME",
+      "inline": true,
+      "refs": [
+        "0000:5BF9"
+      ]
+    },
+    "0x66AE": {
+      "offset": 26286,
+      "offset_hex": "0x66AE",
+      "length": 6,
+      "ptr": 26290,
+      "ptr_hex": "0x66B2",
+      "text": "  ##  ",
+      "inline": true,
+      "refs": [
+        "0000:5C30"
+      ]
+    },
+    "0x66B8": {
+      "offset": 26296,
+      "offset_hex": "0x66B8",
+      "length": 13,
+      "ptr": 26300,
+      "ptr_hex": "0x66BC",
+      "text": "----   ------",
+      "inline": true,
+      "refs": [
+        "0000:5C83"
+      ]
+    },
+    "0x66CA": {
+      "offset": 26314,
+      "offset_hex": "0x66CA",
+      "length": 6,
+      "ptr": 26318,
+      "ptr_hex": "0x66CE",
+      "text": "  ----",
+      "inline": true,
+      "refs": [
+        "0000:5C92"
+      ]
+    },
+    "0x66D4": {
+      "offset": 26324,
+      "offset_hex": "0x66D4",
+      "length": 7,
+      "ptr": 26328,
+      "ptr_hex": "0x66D8",
+      "text": "NODE ->",
+      "inline": true,
+      "refs": [
+        "0000:6086"
+      ]
+    },
+    "0x66E0": {
+      "offset": 26336,
+      "offset_hex": "0x66E0",
+      "length": 5,
+      "ptr": 26340,
+      "ptr_hex": "0x66E4",
+      "text": "   ##",
+      "inline": true,
+      "refs": [
+        "0000:60A3"
+      ]
+    },
+    "0x66EA": {
+      "offset": 26346,
+      "offset_hex": "0x66EA",
+      "length": 20,
+      "ptr": 26350,
+      "ptr_hex": "0x66EE",
+      "text": "    TIME QUEN HTCOEF",
+      "inline": true,
+      "refs": [
+        "0000:60DE"
+      ]
+    },
+    "0x6702": {
+      "offset": 26370,
+      "offset_hex": "0x6702",
+      "length": 20,
+      "ptr": 26374,
+      "ptr_hex": "0x6706",
+      "text": "      \\/   \\/     \\/",
+      "inline": true,
+      "refs": [
+        "0000:60F0"
+      ]
+    },
+    "0x671A": {
+      "offset": 26394,
+      "offset_hex": "0x671A",
+      "length": 20,
+      "ptr": 26398,
+      "ptr_hex": "0x671E",
+      "text": "######.# #### #.####",
+      "inline": true,
+      "refs": [
+        "0000:614C"
+      ]
+    },
+    "0x6748": {
+      "offset": 26440,
+      "offset_hex": "0x6748",
+      "length": 5,
+      "ptr": 26444,
+      "ptr_hex": "0x674C",
+      "text": " ####",
+      "inline": true,
+      "refs": [
+        "0000:61DB"
+      ]
+    },
+    "0x6752": {
+      "offset": 26450,
+      "offset_hex": "0x6752",
+      "length": 64,
+      "ptr": 26454,
+      "ptr_hex": "0x6756",
+      "text": "** PROBLEM ** MUST RUN STRUCTURE AND HARDNESS CALCULATIONS FIRST",
+      "inline": true,
+      "refs": [
+        "0000:626B"
+      ]
+    },
+    "0x679A": {
+      "offset": 26522,
+      "offset_hex": "0x679A",
+      "length": 62,
+      "ptr": 26526,
+      "ptr_hex": "0x679E",
+      "text": "GRAPHICS CARD NOT INSTALLED EGA GRAPHICS OPTIONS NOT AVAILABLE",
+      "inline": true,
+      "refs": [
+        "0000:6321"
+      ]
+    },
+    "0x67DC": {
+      "offset": 26588,
+      "offset_hex": "0x67DC",
+      "length": 32,
+      "ptr": 26592,
+      "ptr_hex": "0x67E0",
+      "text": "ENTER THE TITLE (32 LETTERS MAX)",
+      "inline": true,
+      "refs": [
+        "0000:6351"
+      ]
+    },
+    "0x6800": {
+      "offset": 26624,
+      "offset_hex": "0x6800",
+      "length": 2,
+      "ptr": 26628,
+      "ptr_hex": "0x6804",
+      "text": "HV",
+      "inline": true,
+      "refs": [
+        "0000:6413",
+        "0000:6458",
+        "0000:6505",
+        "0000:86A5",
+        "0000:89A8"
+      ]
+    },
+    "0x6806": {
+      "offset": 26630,
+      "offset_hex": "0x6806",
+      "length": 33,
+      "ptr": 26634,
+      "ptr_hex": "0x680A",
+      "text": "ENTER THE MAX FOR HARDNESS SCALE ",
+      "inline": true,
+      "refs": [
+        "0000:6436"
+      ]
+    },
+    "0x682C": {
+      "offset": 26668,
+      "offset_hex": "0x682C",
+      "length": 2,
+      "ptr": 26672,
+      "ptr_hex": "0x6830",
+      "text": ") ",
+      "inline": true,
+      "refs": [
+        "0000:6446"
+      ]
+    },
+    "0x683E": {
+      "offset": 26686,
+      "offset_hex": "0x683E",
+      "length": 19,
+      "ptr": 26690,
+      "ptr_hex": "0x6842",
+      "text": "ENTER %C SCALE MAX ",
+      "inline": true,
+      "refs": [
+        "0000:652E"
+      ]
+    },
+    "0x685A": {
+      "offset": 26714,
+      "offset_hex": "0x685A",
+      "length": 10,
+      "ptr": 26718,
+      "ptr_hex": "0x685E",
+      "text": "QUDATA.LIB",
+      "inline": true,
+      "refs": [
+        "0000:65C9"
+      ]
+    },
+    "0x6868": {
+      "offset": 26728,
+      "offset_hex": "0x6868",
+      "length": 28,
+      "ptr": 26732,
+      "ptr_hex": "0x686C",
+      "text": "SELECT DESIRED QUENCH OPTION",
+      "inline": true,
+      "refs": [
+        "0000:65D2"
+      ]
+    },
+    "0x6888": {
+      "offset": 26760,
+      "offset_hex": "0x6888",
+      "length": 76,
+      "ptr": 26764,
+      "ptr_hex": "0x688C",
+      "text": "LIBRARY   COEFFICIENT(S)   AGITATION   START/TEMP   END/TEMP   FINAL/AMBIENT",
+      "inline": true,
+      "refs": [
+        "0000:65DB"
+      ]
+    },
+    "0x68D8": {
+      "offset": 26840,
+      "offset_hex": "0x68D8",
+      "length": 35,
+      "ptr": 26844,
+      "ptr_hex": "0x68DC",
+      "text": "LIBRARY QUENCH NAME (7 LETTERS MAX)",
+      "inline": true,
+      "refs": [
+        "0000:6686"
+      ]
+    },
+    "0x6900": {
+      "offset": 26880,
+      "offset_hex": "0x6900",
+      "length": 42,
+      "ptr": 26884,
+      "ptr_hex": "0x6904",
+      "text": "CHOOSE QUENCH COEFFICIENT TABLE ENTRY (DEG",
+      "inline": true,
+      "refs": [
+        "0000:672F"
+      ]
+    },
+    "0x692E": {
+      "offset": 26926,
+      "offset_hex": "0x692E",
+      "length": 11,
+      "ptr": 26930,
+      "ptr_hex": "0x6932",
+      "text": ") TO CHANGE",
+      "inline": true,
+      "refs": [
+        "0000:6737"
+      ]
+    },
+    "0x693E": {
+      "offset": 26942,
+      "offset_hex": "0x693E",
+      "length": 2,
+      "ptr": 26946,
+      "ptr_hex": "0x6942",
+      "text": "  ",
+      "inline": true,
+      "refs": [
+        "0000:6745"
+      ]
+    },
+    "0x6944": {
+      "offset": 26948,
+      "offset_hex": "0x6944",
+      "length": 28,
+      "ptr": 26952,
+      "ptr_hex": "0x6948",
+      "text": "INPUT QUENCH COEFFICIENT FOR",
+      "inline": true,
+      "refs": [
+        "0000:68A8"
+      ]
+    },
+    "0x6964": {
+      "offset": 26980,
+      "offset_hex": "0x6964",
+      "length": 19,
+      "ptr": 26984,
+      "ptr_hex": "0x6968",
+      "text": " IN cal/sq cm/sec/C",
+      "inline": true,
+      "refs": [
+        "0000:68B8"
+      ]
+    },
+    "0x697C": {
+      "offset": 27004,
+      "offset_hex": "0x697C",
+      "length": 8,
+      "ptr": 27008,
+      "ptr_hex": "0x6980",
+      "text": "** NOW =",
+      "inline": true,
+      "refs": [
+        "0000:68DF"
+      ]
+    },
+    "0x6988": {
+      "offset": 27016,
+      "offset_hex": "0x6988",
+      "length": 5,
+      "ptr": 27020,
+      "ptr_hex": "0x698C",
+      "text": " **  ",
+      "inline": true,
+      "refs": [
+        "0000:68E7"
+      ]
+    },
+    "0x6992": {
+      "offset": 27026,
+      "offset_hex": "0x6992",
+      "length": 35,
+      "ptr": 27030,
+      "ptr_hex": "0x6996",
+      "text": "QUENCH LIBRARY NAME (7 LETTERS MAX)",
+      "inline": true,
+      "refs": [
+        "0000:698B"
+      ]
+    },
+    "0x69BA": {
+      "offset": 27066,
+      "offset_hex": "0x69BA",
+      "length": 19,
+      "ptr": 27070,
+      "ptr_hex": "0x69BE",
+      "text": " TO LIBRARY ? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:69CA"
+      ]
+    },
+    "0x69D2": {
+      "offset": 27090,
+      "offset_hex": "0x69D2",
+      "length": 13,
+      "ptr": 27094,
+      "ptr_hex": "0x69D6",
+      "text": "** WARNING * ",
+      "inline": true,
+      "refs": [
+        "0000:6A20"
+      ]
+    },
+    "0x69E4": {
+      "offset": 27108,
+      "offset_hex": "0x69E4",
+      "length": 36,
+      "ptr": 27112,
+      "ptr_hex": "0x69E8",
+      "text": " IS IN THE LIBRARY - REPLACE ? (Y/N)",
+      "inline": true,
+      "refs": [
+        "0000:6A28"
+      ]
+    },
+    "0x6A0C": {
+      "offset": 27148,
+      "offset_hex": "0x6A0C",
+      "length": 48,
+      "ptr": 27152,
+      "ptr_hex": "0x6A10",
+      "text": "** PROBLEM * LIBRARY IS FULL - NEED TO MAKE ROOM",
+      "inline": true,
+      "refs": [
+        "0000:6A98"
+      ]
+    },
+    "0x6A40": {
+      "offset": 27200,
+      "offset_hex": "0x6A40",
+      "length": 38,
+      "ptr": 27204,
+      "ptr_hex": "0x6A44",
+      "text": "ENTER STARTING QUENCH TEMPERATURE, DEG",
+      "inline": true,
+      "refs": [
+        "0000:6AE3"
+      ]
+    },
+    "0x6A6A": {
+      "offset": 27242,
+      "offset_hex": "0x6A6A",
+      "length": 36,
+      "ptr": 27246,
+      "ptr_hex": "0x6A6E",
+      "text": "ENTER ENDING QUENCH TEMPERATURE, DEG",
+      "inline": true,
+      "refs": [
+        "0000:6B0A"
+      ]
+    },
+    "0x6A9A": {
+      "offset": 27290,
+      "offset_hex": "0x6A9A",
+      "length": 34,
+      "ptr": 27294,
+      "ptr_hex": "0x6A9E",
+      "text": "ENTER QUENCH AGITATION IN cm/sec  ",
+      "inline": true,
+      "refs": [
+        "0000:6C3D"
+      ]
+    },
+    "0x6AC4": {
+      "offset": 27332,
+      "offset_hex": "0x6AC4",
+      "length": 36,
+      "ptr": 27336,
+      "ptr_hex": "0x6AC8",
+      "text": "ENTER FINAL AMBIENT TEMPERATURE, DEG",
+      "inline": true,
+      "refs": [
+        "0000:6CD9"
+      ]
+    },
+    "0x6AEC": {
+      "offset": 27372,
+      "offset_hex": "0x6AEC",
+      "length": 58,
+      "ptr": 27376,
+      "ptr_hex": "0x6AF0",
+      "text": "SELECT DESIRED TEMPER TEMPERATURE OR AMOUNT OF TEMPER TIME",
+      "inline": true,
+      "refs": [
+        "0000:6DC1"
+      ]
+    },
+    "0x6B2A": {
+      "offset": 27434,
+      "offset_hex": "0x6B2A",
+      "length": 40,
+      "ptr": 27438,
+      "ptr_hex": "0x6B2E",
+      "text": "TEMPERATURE      AMT-OF-TIME      FACTOR",
+      "inline": true,
+      "refs": [
+        "0000:6DCA"
+      ]
+    },
+    "0x6B56": {
+      "offset": 27478,
+      "offset_hex": "0x6B56",
+      "length": 22,
+      "ptr": 27482,
+      "ptr_hex": "0x6B5A",
+      "text": "ENTER TEMPERING FACTOR",
+      "inline": true,
+      "refs": [
+        "0000:6E4E"
+      ]
+    },
+    "0x6B74": {
+      "offset": 27508,
+      "offset_hex": "0x6B74",
+      "length": 27,
+      "ptr": 27512,
+      "ptr_hex": "0x6B78",
+      "text": "ENTER TEMPERING TEMPERATURE",
+      "inline": true,
+      "refs": [
+        "0000:6EEA"
+      ]
+    },
+    "0x6B9C": {
+      "offset": 27548,
+      "offset_hex": "0x6B9C",
+      "length": 27,
+      "ptr": 27552,
+      "ptr_hex": "0x6BA0",
+      "text": "ENTER TEMPERING TIME (min) ",
+      "inline": true,
+      "refs": [
+        "0000:6FD2"
+      ]
+    },
+    "0x6BCC": {
+      "offset": 27596,
+      "offset_hex": "0x6BCC",
+      "length": 16,
+      "ptr": 27600,
+      "ptr_hex": "0x6BD0",
+      "text": "AS-QUENCHED     ",
+      "inline": true,
+      "refs": [
+        "0000:78FA"
+      ]
+    },
+    "0x6BE0": {
+      "offset": 27616,
+      "offset_hex": "0x6BE0",
+      "length": 13,
+      "ptr": 27620,
+      "ptr_hex": "0x6BE4",
+      "text": "TEMPERED     ",
+      "inline": true,
+      "refs": [
+        "0000:791E"
+      ]
+    },
+    "0x6BF2": {
+      "offset": 27634,
+      "offset_hex": "0x6BF2",
+      "length": 6,
+      "ptr": 27638,
+      "ptr_hex": "0x6BF6",
+      "text": "CARBON",
+      "inline": true,
+      "refs": [
+        "0000:7942"
+      ]
+    },
+    "0x6C00": {
+      "offset": 27648,
+      "offset_hex": "0x6C00",
+      "length": 2,
+      "ptr": 27652,
+      "ptr_hex": "0x6C04",
+      "text": "%C",
+      "inline": true,
+      "refs": [
+        "0000:7A26"
+      ]
+    },
+    "0x6C1A": {
+      "offset": 27674,
+      "offset_hex": "0x6C1A",
+      "length": 6,
+      "ptr": 27678,
+      "ptr_hex": "0x6C1E",
+      "text": "DEPTH,",
+      "inline": true,
+      "refs": [
+        "0000:80B4"
+      ]
+    },
+    "0x6C2C": {
+      "offset": 27692,
+      "offset_hex": "0x6C2C",
+      "length": 4,
+      "ptr": 27696,
+      "ptr_hex": "0x6C30",
+      "text": ".###",
+      "inline": true,
+      "refs": [
+        "0000:8405"
+      ]
+    },
+    "0x6C3C": {
+      "offset": 27708,
+      "offset_hex": "0x6C3C",
+      "length": 4,
+      "ptr": 27712,
+      "ptr_hex": "0x6C40",
+      "text": "###.",
+      "inline": true,
+      "refs": [
+        "0000:844B"
+      ]
+    },
+    "0x6C4C": {
+      "offset": 27724,
+      "offset_hex": "0x6C4C",
+      "length": 5,
+      "ptr": 27728,
+      "ptr_hex": "0x6C50",
+      "text": " (mm)",
+      "inline": true,
+      "refs": [
+        "0000:8545"
+      ]
+    },
+    "0x6C56": {
+      "offset": 27734,
+      "offset_hex": "0x6C56",
+      "length": 5,
+      "ptr": 27738,
+      "ptr_hex": "0x6C5A",
+      "text": " (in)",
+      "inline": true,
+      "refs": [
+        "0000:8551"
+      ]
+    },
+    "0x6C68": {
+      "offset": 27752,
+      "offset_hex": "0x6C68",
+      "length": 2,
+      "ptr": 27756,
+      "ptr_hex": "0x6C6C",
+      "text": " H",
+      "inline": true,
+      "refs": [
+        "0000:8654"
+      ]
+    },
+    "0x6C6E": {
+      "offset": 27758,
+      "offset_hex": "0x6C6E",
+      "length": 2,
+      "ptr": 27762,
+      "ptr_hex": "0x6C72",
+      "text": " A",
+      "inline": true,
+      "refs": [
+        "0000:865D"
+      ]
+    },
+    "0x6C74": {
+      "offset": 27764,
+      "offset_hex": "0x6C74",
+      "length": 2,
+      "ptr": 27768,
+      "ptr_hex": "0x6C78",
+      "text": " R",
+      "inline": true,
+      "refs": [
+        "0000:8666"
+      ]
+    },
+    "0x6C7A": {
+      "offset": 27770,
+      "offset_hex": "0x6C7A",
+      "length": 2,
+      "ptr": 27774,
+      "ptr_hex": "0x6C7E",
+      "text": " D",
+      "inline": true,
+      "refs": [
+        "0000:866F"
+      ]
+    },
+    "0x6C80": {
+      "offset": 27776,
+      "offset_hex": "0x6C80",
+      "length": 2,
+      "ptr": 27780,
+      "ptr_hex": "0x6C84",
+      "text": " N",
+      "inline": true,
+      "refs": [
+        "0000:8678"
+      ]
+    },
+    "0x6C86": {
+      "offset": 27782,
+      "offset_hex": "0x6C86",
+      "length": 2,
+      "ptr": 27786,
+      "ptr_hex": "0x6C8A",
+      "text": " E",
+      "inline": true,
+      "refs": [
+        "0000:8681"
+      ]
+    },
+    "0x6C8C": {
+      "offset": 27788,
+      "offset_hex": "0x6C8C",
+      "length": 2,
+      "ptr": 27792,
+      "ptr_hex": "0x6C90",
+      "text": " S",
+      "inline": true,
+      "refs": [
+        "0000:868A",
+        "0000:8693"
+      ]
+    },
+    "0x6CBA": {
+      "offset": 27834,
+      "offset_hex": "0x6CBA",
+      "length": 7,
+      "ptr": 27838,
+      "ptr_hex": "0x6CBE",
+      "text": "MAT'L =",
+      "inline": true,
+      "refs": [
+        "0000:8B95"
+      ]
+    },
+    "0x6CC6": {
+      "offset": 27846,
+      "offset_hex": "0x6CC6",
+      "length": 12,
+      "ptr": 27850,
+      "ptr_hex": "0x6CCA",
+      "text": "QUENCHANT - ",
+      "inline": true,
+      "refs": [
+        "0000:8BD4"
+      ]
+    },
+    "0x6CD6": {
+      "offset": 27862,
+      "offset_hex": "0x6CD6",
+      "length": 15,
+      "ptr": 27866,
+      "ptr_hex": "0x6CDA",
+      "text": "TEMPERING TEMP ",
+      "inline": true,
+      "refs": [
+        "0000:8BFF"
+      ]
+    },
+    "0x6CEA": {
+      "offset": 27882,
+      "offset_hex": "0x6CEA",
+      "length": 14,
+      "ptr": 27886,
+      "ptr_hex": "0x6CEE",
+      "text": "AUS TEMP  ####",
+      "inline": true,
+      "refs": [
+        "0000:8C6A"
+      ]
+    },
+    "0x6CFC": {
+      "offset": 27900,
+      "offset_hex": "0x6CFC",
+      "length": 15,
+      "ptr": 27904,
+      "ptr_hex": "0x6D00",
+      "text": "QUENCH TEMP ###",
+      "inline": true,
+      "refs": [
+        "0000:8CB9"
+      ]
+    },
+    "0x6D10": {
+      "offset": 27920,
+      "offset_hex": "0x6D10",
+      "length": 15,
+      "ptr": 27924,
+      "ptr_hex": "0x6D14",
+      "text": "TEMPERING TIME ",
+      "inline": true,
+      "refs": [
+        "0000:8CFB"
+      ]
+    },
+    "0x6D24": {
+      "offset": 27940,
+      "offset_hex": "0x6D24",
+      "length": 8,
+      "ptr": 27944,
+      "ptr_hex": "0x6D28",
+      "text": "#### MIN",
+      "inline": true,
+      "refs": [
+        "0000:8D04"
+      ]
+    },
+    "0x6D30": {
+      "offset": 27952,
+      "offset_hex": "0x6D30",
+      "length": 14,
+      "ptr": 27956,
+      "ptr_hex": "0x6D34",
+      "text": "AUS TIME   ###",
+      "inline": true,
+      "refs": [
+        "0000:8D38"
+      ]
+    },
+    "0x6D42": {
+      "offset": 27970,
+      "offset_hex": "0x6D42",
+      "length": 4,
+      "ptr": 27974,
+      "ptr_hex": "0x6D46",
+      "text": " MIN",
+      "inline": true,
+      "refs": [
+        "0000:8D53"
+      ]
+    },
+    "0x6D4A": {
+      "offset": 27978,
+      "offset_hex": "0x6D4A",
+      "length": 2,
+      "ptr": 27982,
+      "ptr_hex": "0x6D4E",
+      "text": " C",
+      "inline": true,
+      "refs": [
+        "0000:8DBD"
+      ]
+    },
+    "0x6D50": {
+      "offset": 27984,
+      "offset_hex": "0x6D50",
+      "length": 2,
+      "ptr": 27988,
+      "ptr_hex": "0x6D54",
+      "text": " F",
+      "inline": true,
+      "refs": [
+        "0000:8DC9"
+      ]
+    },
+    "0x7330": {
+      "offset": 29488,
+      "offset_hex": "0x7330",
+      "length": 64,
+      "ptr": 29492,
+      "ptr_hex": "0x7334",
+      "text": ".1           1           10         100         1000       10000",
+      "inline": true,
+      "refs": [
+        "08E5:5E88"
+      ]
+    },
+    "0x7374": {
+      "offset": 29556,
+      "offset_hex": "0x7374",
+      "length": 64,
+      "ptr": 29560,
+      "ptr_hex": "0x7378",
+      "text": " 1          10          100        1000        10000      100000",
+      "inline": true,
+      "refs": [
+        "08E5:5E94"
+      ]
+    },
+    "0x73B8": {
+      "offset": 29624,
+      "offset_hex": "0x73B8",
+      "length": 12,
+      "ptr": 29628,
+      "ptr_hex": "0x73BC",
+      "text": "TIME SECONDS",
+      "inline": true,
+      "refs": [
+        "08E5:5ED8"
+      ]
+    },
+    "0x73CC": {
+      "offset": 29644,
+      "offset_hex": "0x73CC",
+      "length": 10,
+      "ptr": 29648,
+      "ptr_hex": "0x73D0",
+      "text": " MMI AC3  ",
+      "inline": true,
+      "refs": [
+        "08E5:5F60"
+      ]
+    },
+    "0x73DA": {
+      "offset": 29658,
+      "offset_hex": "0x73DA",
+      "length": 11,
+      "ptr": 29662,
+      "ptr_hex": "0x73DE",
+      "text": "CCT DISPLAY",
+      "inline": true,
+      "refs": [
+        "08E5:5F7F"
+      ]
+    },
+    "0x73EA": {
+      "offset": 29674,
+      "offset_hex": "0x73EA",
+      "length": 11,
+      "ptr": 29678,
+      "ptr_hex": "0x73EE",
+      "text": "TEMPERATURE",
+      "inline": true,
+      "refs": [
+        "08E5:5FC4"
+      ]
+    },
+    "0x73FA": {
+      "offset": 29690,
+      "offset_hex": "0x73FA",
+      "length": 5,
+      "ptr": 29694,
+      "ptr_hex": "0x73FE",
+      "text": "MATL ",
+      "inline": true,
+      "refs": [
+        "08E5:5FB2"
+      ]
+    },
+    "0x7404": {
+      "offset": 29700,
+      "offset_hex": "0x7404",
+      "length": 7,
+      "ptr": 29704,
+      "ptr_hex": "0x7408",
+      "text": "SURFACE",
+      "inline": true,
+      "refs": [
+        "08E5:608D"
+      ]
+    },
+    "0x7410": {
+      "offset": 29712,
+      "offset_hex": "0x7410",
+      "length": 9,
+      "ptr": 29716,
+      "ptr_hex": "0x7414",
+      "text": "AC3: ####",
+      "inline": true,
+      "refs": [
+        "08E5:60BF"
+      ]
+    },
+    "0x741E": {
+      "offset": 29726,
+      "offset_hex": "0x741E",
+      "length": 9,
+      "ptr": 29730,
+      "ptr_hex": "0x7422",
+      "text": "AC1: ####",
+      "inline": true,
+      "refs": [
+        "08E5:6111"
+      ]
+    },
+    "0x742C": {
+      "offset": 29740,
+      "offset_hex": "0x742C",
+      "length": 9,
+      "ptr": 29744,
+      "ptr_hex": "0x7430",
+      "text": "MS:  ####",
+      "inline": true,
+      "refs": [
+        "08E5:6163"
+      ]
+    },
+    "0x743A": {
+      "offset": 29754,
+      "offset_hex": "0x743A",
+      "length": 9,
+      "ptr": 29758,
+      "ptr_hex": "0x743E",
+      "text": "MF:  ####",
+      "inline": true,
+      "refs": [
+        "08E5:61B5"
+      ]
+    },
+    "0x7448": {
+      "offset": 29768,
+      "offset_hex": "0x7448",
+      "length": 9,
+      "ptr": 29772,
+      "ptr_hex": "0x744C",
+      "text": "AC3: ####",
+      "inline": true,
+      "refs": [
+        "08E5:6257"
+      ]
+    },
+    "0x7456": {
+      "offset": 29782,
+      "offset_hex": "0x7456",
+      "length": 9,
+      "ptr": 29786,
+      "ptr_hex": "0x745A",
+      "text": "AC1: ####",
+      "inline": true,
+      "refs": [
+        "08E5:62AB"
+      ]
+    },
+    "0x7464": {
+      "offset": 29796,
+      "offset_hex": "0x7464",
+      "length": 9,
+      "ptr": 29800,
+      "ptr_hex": "0x7468",
+      "text": "MS:  ####",
+      "inline": true,
+      "refs": [
+        "08E5:6302"
+      ]
+    },
+    "0x7472": {
+      "offset": 29810,
+      "offset_hex": "0x7472",
+      "length": 9,
+      "ptr": 29814,
+      "ptr_hex": "0x7476",
+      "text": "MF:  ####",
+      "inline": true,
+      "refs": [
+        "08E5:6359"
+      ]
+    },
+    "0x7480": {
+      "offset": 29824,
+      "offset_hex": "0x7480",
+      "length": 4,
+      "ptr": 29828,
+      "ptr_hex": "0x7484",
+      "text": "CORE",
+      "inline": true,
+      "refs": [
+        "08E5:620B"
+      ]
+    },
+    "0x748C": {
+      "offset": 29836,
+      "offset_hex": "0x748C",
+      "length": 4,
+      "ptr": 29840,
+      "ptr_hex": "0x7490",
+      "text": "1000",
+      "inline": true,
+      "refs": [
+        "08E5:63D7"
+      ]
+    },
+    "0x749C": {
+      "offset": 29852,
+      "offset_hex": "0x749C",
+      "length": 1,
+      "ptr": 29856,
+      "ptr_hex": "0x74A0",
+      "text": "C",
+      "inline": true,
+      "refs": [
+        "08E5:64E9"
+      ]
+    },
+    "0x74A2": {
+      "offset": 29858,
+      "offset_hex": "0x74A2",
+      "length": 4,
+      "ptr": 29862,
+      "ptr_hex": "0x74A6",
+      "text": "1600",
+      "inline": true,
+      "refs": [
+        "08E5:6519"
+      ]
+    },
+    "0x74AA": {
+      "offset": 29866,
+      "offset_hex": "0x74AA",
+      "length": 4,
+      "ptr": 29870,
+      "ptr_hex": "0x74AE",
+      "text": "1200",
+      "inline": true,
+      "refs": [
+        "08E5:653B"
+      ]
+    },
+    "0x74B2": {
+      "offset": 29874,
+      "offset_hex": "0x74B2",
+      "length": 4,
+      "ptr": 29878,
+      "ptr_hex": "0x74B6",
+      "text": " 800",
+      "inline": true,
+      "refs": [
+        "08E5:655D"
+      ]
+    },
+    "0x74BA": {
+      "offset": 29882,
+      "offset_hex": "0x74BA",
+      "length": 4,
+      "ptr": 29886,
+      "ptr_hex": "0x74BE",
+      "text": " 400",
+      "inline": true,
+      "refs": [
+        "08E5:657F"
+      ]
+    },
+    "0x74C2": {
+      "offset": 29890,
+      "offset_hex": "0x74C2",
+      "length": 3,
+      "ptr": 29894,
+      "ptr_hex": "0x74C6",
+      "text": "  0",
+      "inline": true,
+      "refs": [
+        "08E5:65A1"
+      ]
+    },
+    "0x74CA": {
+      "offset": 29898,
+      "offset_hex": "0x74CA",
+      "length": 1,
+      "ptr": 29902,
+      "ptr_hex": "0x74CE",
+      "text": "F",
+      "inline": true,
+      "refs": [
+        "08E5:65CE"
+      ]
+    },
+    "0x76C0": {
+      "offset": 30400,
+      "offset_hex": "0x76C0",
+      "length": 1,
+      "ptr": 30404,
+      "ptr_hex": "0x76C4",
+      "text": "$",
+      "inline": true,
+      "refs": [
+        "13BB:4BF6"
+      ]
+    },
+    "0x7876": {
+      "offset": 30838,
+      "offset_hex": "0x7876",
+      "length": 8,
+      "ptr": 30842,
+      "ptr_hex": "0x787A",
+      "text": "######.#",
+      "inline": true,
+      "refs": [
+        "13BB:70B2"
+      ]
+    },
+    "0x7882": {
+      "offset": 30850,
+      "offset_hex": "0x7882",
+      "length": 2,
+      "ptr": 30854,
+      "ptr_hex": "0x7886",
+      "text": "##",
+      "inline": true,
+      "refs": [
+        "13BB:708A"
+      ]
+    },
+    "0x7888": {
+      "offset": 30856,
+      "offset_hex": "0x7888",
+      "length": 4,
+      "ptr": 30860,
+      "ptr_hex": "0x788C",
+      "text": "####",
+      "inline": true,
+      "refs": [
+        "13BB:70EB",
+        "13BB:7139"
+      ]
+    },
+    "0x7894": {
+      "offset": 30868,
+      "offset_hex": "0x7894",
+      "length": 5,
+      "ptr": 30872,
+      "ptr_hex": "0x7898",
+      "text": "PAUSE",
+      "inline": true,
+      "refs": [
+        "13BB:757D"
+      ]
+    },
+    "0x789E": {
+      "offset": 30878,
+      "offset_hex": "0x789E",
+      "length": 5,
+      "ptr": 30882,
+      "ptr_hex": "0x78A2",
+      "text": "     ",
+      "inline": true,
+      "refs": [
+        "13BB:75B8"
+      ]
+    },
+    "0x78A8": {
+      "offset": 30888,
+      "offset_hex": "0x78A8",
+      "length": 61,
+      "ptr": 30892,
+      "ptr_hex": "0x78AC",
+      "text": "SF  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 CORE",
+      "inline": true,
+      "refs": [
+        "13BB:81FB"
+      ]
+    },
+    "0x78EA": {
+      "offset": 30954,
+      "offset_hex": "0x78EA",
+      "length": 8,
+      "ptr": 30958,
+      "ptr_hex": "0x78EE",
+      "text": "arbide  ",
+      "inline": true,
+      "refs": [
+        "13BB:8256"
+      ]
+    },
+    "0x78F6": {
+      "offset": 30966,
+      "offset_hex": "0x78F6",
+      "length": 10,
+      "ptr": 30970,
+      "ptr_hex": "0x78FA",
+      "text": "ustenite  ",
+      "inline": true,
+      "refs": [
+        "13BB:8296"
+      ]
+    },
+    "0x7904": {
+      "offset": 30980,
+      "offset_hex": "0x7904",
+      "length": 8,
+      "ptr": 30984,
+      "ptr_hex": "0x7908",
+      "text": "errite  ",
+      "inline": true,
+      "refs": [
+        "13BB:82D9"
+      ]
+    },
+    "0x7910": {
+      "offset": 30992,
+      "offset_hex": "0x7910",
+      "length": 9,
+      "ptr": 30996,
+      "ptr_hex": "0x7914",
+      "text": "earlite  ",
+      "inline": true,
+      "refs": [
+        "13BB:831C"
+      ]
+    },
+    "0x791E": {
+      "offset": 31006,
+      "offset_hex": "0x791E",
+      "length": 8,
+      "ptr": 31010,
+      "ptr_hex": "0x7922",
+      "text": "ainite  ",
+      "inline": true,
+      "refs": [
+        "13BB:835F"
+      ]
+    },
+    "0x792A": {
+      "offset": 31018,
+      "offset_hex": "0x792A",
+      "length": 9,
+      "ptr": 31022,
+      "ptr_hex": "0x792E",
+      "text": "artensite",
+      "inline": true,
+      "refs": [
+        "13BB:839F"
+      ]
+    },
+    "0x7938": {
+      "offset": 31032,
+      "offset_hex": "0x7938",
+      "length": 8,
+      "ptr": 31036,
+      "ptr_hex": "0x793C",
+      "text": "TIME (s)",
+      "inline": true,
+      "refs": [
+        "13BB:83F5"
+      ]
+    },
+    "0x7944": {
+      "offset": 31044,
+      "offset_hex": "0x7944",
+      "length": 6,
+      "ptr": 31048,
+      "ptr_hex": "0x7948",
+      "text": "MAT'L ",
+      "inline": true,
+      "refs": [
+        "13BB:8494"
+      ]
+    },
+    "0x794E": {
+      "offset": 31054,
+      "offset_hex": "0x794E",
+      "length": 8,
+      "ptr": 31058,
+      "ptr_hex": "0x7952",
+      "text": "SURF %C ",
+      "inline": true,
+      "refs": [
+        "13BB:84B3"
+      ]
+    },
+    "0x795A": {
+      "offset": 31066,
+      "offset_hex": "0x795A",
+      "length": 7,
+      "ptr": 31070,
+      "ptr_hex": "0x795E",
+      "text": "\\     \\",
+      "inline": true,
+      "refs": [
+        "13BB:8524"
+      ]
+    },
+    "0x7966": {
+      "offset": 31078,
+      "offset_hex": "0x7966",
+      "length": 6,
+      "ptr": 31082,
+      "ptr_hex": "0x796A",
+      "text": "##.###",
+      "inline": true,
+      "refs": [
+        "13BB:857E"
+      ]
+    },
+    "0x7970": {
+      "offset": 31088,
+      "offset_hex": "0x7970",
+      "length": 9,
+      "ptr": 31092,
+      "ptr_hex": "0x7974",
+      "text": "MMI AC3  ",
+      "inline": true,
+      "refs": [
+        "13BB:8622"
+      ]
+    },
+    "0x797E": {
+      "offset": 31102,
+      "offset_hex": "0x797E",
+      "length": 9,
+      "ptr": 31106,
+      "ptr_hex": "0x7982",
+      "text": "STRUCTURE",
+      "inline": true,
+      "refs": [
+        "13BB:862B"
+      ]
+    },
+    "0x798C": {
+      "offset": 31116,
+      "offset_hex": "0x798C",
+      "length": 9,
+      "ptr": 31120,
+      "ptr_hex": "0x7990",
+      "text": "DISPLAY  ",
+      "inline": true,
+      "refs": [
+        "13BB:8634"
+      ]
+    },
+    "0x799A": {
+      "offset": 31130,
+      "offset_hex": "0x799A",
+      "length": 4,
+      "ptr": 31134,
+      "ptr_hex": "0x799E",
+      "text": "100-",
+      "inline": true,
+      "refs": [
+        "13BB:764A"
+      ]
+    },
+    "0x79A2": {
+      "offset": 31138,
+      "offset_hex": "0x79A2",
+      "length": 3,
+      "ptr": 31142,
+      "ptr_hex": "0x79A6",
+      "text": "90-",
+      "inline": true,
+      "refs": [
+        "13BB:76F0"
+      ]
+    },
+    "0x79AA": {
+      "offset": 31146,
+      "offset_hex": "0x79AA",
+      "length": 1,
+      "ptr": 31150,
+      "ptr_hex": "0x79AE",
+      "text": "%",
+      "inline": true,
+      "refs": [
+        "13BB:7756"
+      ]
+    },
+    "0x79B0": {
+      "offset": 31152,
+      "offset_hex": "0x79B0",
+      "length": 3,
+      "ptr": 31156,
+      "ptr_hex": "0x79B4",
+      "text": "80-",
+      "inline": true,
+      "refs": [
+        "13BB:77BC"
+      ]
+    },
+    "0x79B8": {
+      "offset": 31160,
+      "offset_hex": "0x79B8",
+      "length": 1,
+      "ptr": 31164,
+      "ptr_hex": "0x79BC",
+      "text": "T",
+      "inline": true,
+      "refs": [
+        "13BB:7822",
+        "13BB:7CC8"
+      ]
+    },
+    "0x79BE": {
+      "offset": 31166,
+      "offset_hex": "0x79BE",
+      "length": 1,
+      "ptr": 31170,
+      "ptr_hex": "0x79C2",
+      "text": "R",
+      "inline": true,
+      "refs": [
+        "13BB:7888",
+        "13BB:7B52"
+      ]
+    },
+    "0x79C4": {
+      "offset": 31172,
+      "offset_hex": "0x79C4",
+      "length": 3,
+      "ptr": 31176,
+      "ptr_hex": "0x79C8",
+      "text": "70-",
+      "inline": true,
+      "refs": [
+        "13BB:78AA"
+      ]
+    },
+    "0x79CC": {
+      "offset": 31180,
+      "offset_hex": "0x79CC",
+      "length": 1,
+      "ptr": 31184,
+      "ptr_hex": "0x79D0",
+      "text": "A",
+      "inline": true,
+      "refs": [
+        "13BB:7910",
+        "13BB:7C40",
+        "13BB:8275"
+      ]
+    },
+    "0x79D2": {
+      "offset": 31186,
+      "offset_hex": "0x79D2",
+      "length": 1,
+      "ptr": 31190,
+      "ptr_hex": "0x79D6",
+      "text": "N",
+      "inline": true,
+      "refs": [
+        "13BB:7976",
+        "13BB:7E1C"
+      ]
+    },
+    "0x79D8": {
+      "offset": 31192,
+      "offset_hex": "0x79D8",
+      "length": 3,
+      "ptr": 31196,
+      "ptr_hex": "0x79DC",
+      "text": "60-",
+      "inline": true,
+      "refs": [
+        "13BB:7998"
+      ]
+    },
+    "0x79E0": {
+      "offset": 31200,
+      "offset_hex": "0x79E0",
+      "length": 1,
+      "ptr": 31204,
+      "ptr_hex": "0x79E4",
+      "text": "S",
+      "inline": true,
+      "refs": [
+        "13BB:79FE"
+      ]
+    },
+    "0x79E6": {
+      "offset": 31206,
+      "offset_hex": "0x79E6",
+      "length": 1,
+      "ptr": 31210,
+      "ptr_hex": "0x79EA",
+      "text": "F",
+      "inline": true,
+      "refs": [
+        "13BB:7A64",
+        "13BB:82B8"
+      ]
+    },
+    "0x79EC": {
+      "offset": 31212,
+      "offset_hex": "0x79EC",
+      "length": 3,
+      "ptr": 31216,
+      "ptr_hex": "0x79F0",
+      "text": "50-",
+      "inline": true,
+      "refs": [
+        "13BB:7A86"
+      ]
+    },
+    "0x79F4": {
+      "offset": 31220,
+      "offset_hex": "0x79F4",
+      "length": 1,
+      "ptr": 31224,
+      "ptr_hex": "0x79F8",
+      "text": "O",
+      "inline": true,
+      "refs": [
+        "13BB:7AEC",
+        "13BB:7DB6"
+      ]
+    },
+    "0x79FA": {
+      "offset": 31226,
+      "offset_hex": "0x79FA",
+      "length": 3,
+      "ptr": 31230,
+      "ptr_hex": "0x79FE",
+      "text": "40-",
+      "inline": true,
+      "refs": [
+        "13BB:7B74"
+      ]
+    },
+    "0x7A02": {
+      "offset": 31234,
+      "offset_hex": "0x7A02",
+      "length": 1,
+      "ptr": 31238,
+      "ptr_hex": "0x7A06",
+      "text": "M",
+      "inline": true,
+      "refs": [
+        "13BB:7BDA",
+        "13BB:837E"
+      ]
+    },
+    "0x7A08": {
+      "offset": 31240,
+      "offset_hex": "0x7A08",
+      "length": 3,
+      "ptr": 31244,
+      "ptr_hex": "0x7A0C",
+      "text": "30-",
+      "inline": true,
+      "refs": [
+        "13BB:7C62"
+      ]
+    },
+    "0x7A10": {
+      "offset": 31248,
+      "offset_hex": "0x7A10",
+      "length": 1,
+      "ptr": 31252,
+      "ptr_hex": "0x7A14",
+      "text": "I",
+      "inline": true,
+      "refs": [
+        "13BB:7D2E"
+      ]
+    },
+    "0x7A16": {
+      "offset": 31254,
+      "offset_hex": "0x7A16",
+      "length": 3,
+      "ptr": 31258,
+      "ptr_hex": "0x7A1A",
+      "text": "20-",
+      "inline": true,
+      "refs": [
+        "13BB:7D50"
+      ]
+    },
+    "0x7A1E": {
+      "offset": 31262,
+      "offset_hex": "0x7A1E",
+      "length": 3,
+      "ptr": 31266,
+      "ptr_hex": "0x7A22",
+      "text": "10-",
+      "inline": true,
+      "refs": [
+        "13BB:7E3E"
+      ]
+    },
+    "0x7A26": {
+      "offset": 31270,
+      "offset_hex": "0x7A26",
+      "length": 2,
+      "ptr": 31274,
+      "ptr_hex": "0x7A2A",
+      "text": "0 ",
+      "inline": true,
+      "refs": [
+        "13BB:7F2C"
+      ]
+    },
+    "0x7A2C": {
+      "offset": 31276,
+      "offset_hex": "0x7A2C",
+      "length": 2,
+      "ptr": 31280,
+      "ptr_hex": "0x7A30",
+      "text": " C",
+      "inline": true,
+      "refs": [
+        "13BB:8235"
+      ]
+    },
+    "0x7A32": {
+      "offset": 31282,
+      "offset_hex": "0x7A32",
+      "length": 1,
+      "ptr": 31286,
+      "ptr_hex": "0x7A36",
+      "text": "P",
+      "inline": true,
+      "refs": [
+        "13BB:82FB"
+      ]
+    },
+    "0x7A38": {
+      "offset": 31288,
+      "offset_hex": "0x7A38",
+      "length": 1,
+      "ptr": 31292,
+      "ptr_hex": "0x7A3C",
+      "text": "B",
+      "inline": true,
+      "refs": [
+        "13BB:833E"
+      ]
+    },
+    "0x7A3E": {
+      "offset": 31294,
+      "offset_hex": "0x7A3E",
+      "length": 5,
+      "ptr": 31298,
+      "ptr_hex": "0x7A42",
+      "text": "STEP ",
+      "inline": true,
+      "refs": [
+        "13BB:83D6"
+      ]
+    },
+    "0x7A48": {
+      "offset": 31304,
+      "offset_hex": "0x7A48",
+      "length": 5,
+      "ptr": 31308,
+      "ptr_hex": "0x7A4C",
+      "text": "SURF,",
+      "inline": true,
+      "refs": [
+        "13BB:8426"
+      ]
+    },
+    "0x7A52": {
+      "offset": 31314,
+      "offset_hex": "0x7A52",
+      "length": 5,
+      "ptr": 31318,
+      "ptr_hex": "0x7A56",
+      "text": "CORE,",
+      "inline": true,
+      "refs": [
+        "13BB:845A"
+      ]
+    },
+    "0x7A5C": {
+      "offset": 31324,
+      "offset_hex": "0x7A5C",
+      "length": 4,
+      "ptr": 31328,
+      "ptr_hex": "0x7A60",
+      "text": "CASE",
+      "inline": true,
+      "refs": [
+        "13BB:84D2"
+      ]
+    },
+    "0x7A64": {
+      "offset": 31332,
+      "offset_hex": "0x7A64",
+      "length": 4,
+      "ptr": 31336,
+      "ptr_hex": "0x7A68",
+      "text": "#.##",
+      "inline": true,
+      "refs": [
+        "13BB:854F"
+      ]
+    }
+  },
+  "raw_strings": [
+    {
+      "offset": 22552,
+      "offset_hex": "0x5818",
+      "length": 4,
+      "text": "33KA"
+    },
+    {
+      "offset": 27504,
+      "offset_hex": "0x6B70",
+      "length": 4,
+      "text": "333?"
+    },
+    {
+      "offset": 28002,
+      "offset_hex": "0x6D62",
+      "length": 4,
+      "text": "Q:*;"
+    },
+    {
+      "offset": 28031,
+      "offset_hex": "0x6D7F",
+      "length": 5,
+      "text": "Bff_B"
+    },
+    {
+      "offset": 28095,
+      "offset_hex": "0x6DBF",
+      "length": 5,
+      "text": "?ff&?"
+    },
+    {
+      "offset": 28210,
+      "offset_hex": "0x6E32",
+      "length": 4,
+      "text": " ?)\\"
+    },
+    {
+      "offset": 28315,
+      "offset_hex": "0x6E9B",
+      "length": 5,
+      "text": "=Zd;?"
+    },
+    {
+      "offset": 28333,
+      "offset_hex": "0x6EAD",
+      "length": 4,
+      "text": "Om?{"
+    },
+    {
+      "offset": 28383,
+      "offset_hex": "0x6EDF",
+      "length": 5,
+      "text": "Bfff?"
+    },
+    {
+      "offset": 28418,
+      "offset_hex": "0x6F02",
+      "length": 4,
+      "text": "$Bff"
+    },
+    {
+      "offset": 28426,
+      "offset_hex": "0x6F0A",
+      "length": 8,
+      "text": "L>333?ff"
+    },
+    {
+      "offset": 28510,
+      "offset_hex": "0x6F5E",
+      "length": 4,
+      "text": "YC33"
+    },
+    {
+      "offset": 28543,
+      "offset_hex": "0x6F7F",
+      "length": 7,
+      "text": "B33kBff"
+    },
+    {
+      "offset": 28646,
+      "offset_hex": "0x6FE6",
+      "length": 4,
+      "text": "0A3s"
+    },
+    {
+      "offset": 28717,
+      "offset_hex": "0x702D",
+      "length": 5,
+      "text": "9'D33"
+    },
+    {
+      "offset": 28742,
+      "offset_hex": "0x7046",
+      "length": 5,
+      "text": "0D333"
+    },
+    {
+      "offset": 28906,
+      "offset_hex": "0x70EA",
+      "length": 4,
+      "text": "B>)\\"
+    },
+    {
+      "offset": 28913,
+      "offset_hex": "0x70F1",
+      "length": 9,
+      "text": "Gq@33s?k}"
+    },
+    {
+      "offset": 28947,
+      "offset_hex": "0x7113",
+      "length": 6,
+      "text": "@33#@="
+    },
+    {
+      "offset": 28959,
+      "offset_hex": "0x711F",
+      "length": 5,
+      "text": ">E/#;"
+    },
+    {
+      "offset": 28997,
+      "offset_hex": "0x7145",
+      "length": 4,
+      "text": "Qx?o"
+    },
+    {
+      "offset": 29026,
+      "offset_hex": "0x7162",
+      "length": 4,
+      "text": "Y?q="
+    },
+    {
+      "offset": 29070,
+      "offset_hex": "0x718E",
+      "length": 4,
+      "text": "Z@lC"
+    },
+    {
+      "offset": 29083,
+      "offset_hex": "0x719B",
+      "length": 5,
+      "text": "?33s@"
+    },
+    {
+      "offset": 29191,
+      "offset_hex": "0x7207",
+      "length": 4,
+      "text": ">}?5"
+    },
+    {
+      "offset": 29223,
+      "offset_hex": "0x7227",
+      "length": 6,
+      "text": "?5^z?H"
+    },
+    {
+      "offset": 29238,
+      "offset_hex": "0x7236",
+      "length": 4,
+      "text": "{9Xs"
+    },
+    {
+      "offset": 29251,
+      "offset_hex": "0x7243",
+      "length": 5,
+      "text": "?ffF?"
+    },
+    {
+      "offset": 29259,
+      "offset_hex": "0x724B",
+      "length": 5,
+      "text": "?q=J?"
+    },
+    {
+      "offset": 29278,
+      "offset_hex": "0x725E",
+      "length": 7,
+      "text": "0@r3\\9H"
+    },
+    {
+      "offset": 29343,
+      "offset_hex": "0x729F",
+      "length": 4,
+      "text": "CffF"
+    },
+    {
+      "offset": 29385,
+      "offset_hex": "0x72C9",
+      "length": 4,
+      "text": "~J?/"
+    },
+    {
+      "offset": 29427,
+      "offset_hex": "0x72F3",
+      "length": 5,
+      "text": ">77\\@"
+    },
+    {
+      "offset": 29482,
+      "offset_hex": "0x732A",
+      "length": 6,
+      "text": "HAq=^A"
+    },
+    {
+      "offset": 30069,
+      "offset_hex": "0x7575",
+      "length": 5,
+      "text": "j<=}?"
+    },
+    {
+      "offset": 30099,
+      "offset_hex": "0x7593",
+      "length": 5,
+      "text": ">33;A"
+    },
+    {
+      "offset": 30114,
+      "offset_hex": "0x75A2",
+      "length": 4,
+      "text": "u?)\\"
+    },
+    {
+      "offset": 30146,
+      "offset_hex": "0x75C2",
+      "length": 4,
+      "text": "::sh"
+    },
+    {
+      "offset": 30153,
+      "offset_hex": "0x75C9",
+      "length": 5,
+      "text": ":G9q="
+    },
+    {
+      "offset": 30270,
+      "offset_hex": "0x763E",
+      "length": 4,
+      "text": "HB9E"
+    },
+    {
+      "offset": 30358,
+      "offset_hex": "0x7696",
+      "length": 6,
+      "text": "9?ff\\B"
+    },
+    {
+      "offset": 30432,
+      "offset_hex": "0x76E0",
+      "length": 6,
+      "text": "$Afff?"
+    },
+    {
+      "offset": 30482,
+      "offset_hex": "0x7712",
+      "length": 4,
+      "text": ")\\O>"
+    },
+    {
+      "offset": 30660,
+      "offset_hex": "0x77C4",
+      "length": 4,
+      "text": "n>X9"
+    },
+    {
+      "offset": 31346,
+      "offset_hex": "0x7A72",
+      "length": 74,
+      "text": " .66,.65,.63,.60,.56,.51,.45,.38,.30,.23,.17,.12,.08,.05,.03,.02,.01,0,0,0"
+    },
+    {
+      "offset": 31422,
+      "offset_hex": "0x7ABE",
+      "length": 51,
+      "text": "P .002,.002,.003,.007,.012,.020,.020,.020,.005,.002"
+    },
+    {
+      "offset": 31690,
+      "offset_hex": "0x7BCA",
+      "length": 8,
+      "text": ".EXE.BAS"
+    },
+    {
+      "offset": 31701,
+      "offset_hex": "0x7BD5",
+      "length": 26,
+      "text": "P^P^P^P^P^P^P^P^P^P^P^P^P^"
+    },
+    {
+      "offset": 31933,
+      "offset_hex": "0x7CBD",
+      "length": 16,
+      "text": "P^P^P^P^P^P^P^P^"
+    },
+    {
+      "offset": 31965,
+      "offset_hex": "0x7CDD",
+      "length": 48,
+      "text": "P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^P^"
+    },
+    {
+      "offset": 32982,
+      "offset_hex": "0x80D6",
+      "length": 6,
+      "text": "<DIR> "
+    },
+    {
+      "offset": 33019,
+      "offset_hex": "0x80FB",
+      "length": 12,
+      "text": "\"\"+,:;<=>[]|"
+    },
+    {
+      "offset": 33032,
+      "offset_hex": "0x8108",
+      "length": 20,
+      "text": "COMSPEC=\\COMMAND.COM"
+    },
+    {
+      "offset": 33120,
+      "offset_hex": "0x8160",
+      "length": 8,
+      "text": "        "
+    },
+    {
+      "offset": 34225,
+      "offset_hex": "0x85B1",
+      "length": 4,
+      "text": "'PI3"
+    },
+    {
+      "offset": 34372,
+      "offset_hex": "0x8644",
+      "length": 12,
+      "text": ";C_FILE_INFO"
+    }
+  ]
+}

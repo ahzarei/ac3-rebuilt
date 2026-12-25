@@ -1,0 +1,33 @@
+# Python / Build / Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Proprietary binary artifacts & raw disassembly dumps (never commit)
+*.EXE
+*.exe
+*.bin
+tools/ac3_unpacked.bin
+tools/decompiled/
+tools/jarea3_decompiled.txt
+
+# Generated media & report outputs
+*.png
+*.gif
+*.pdf
+*.xlsx
