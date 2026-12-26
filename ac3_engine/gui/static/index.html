@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      const saved = localStorage.getItem("ac3-color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+  <title>MMI AC3 v1.2 — Heat Treatment Workbench</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Sticky Top Command Bar -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">AC3</span>
+            <div class="brand-text">
+              <h1>MMI AC3 <span class="ver-text">1.2</span></h1>
+            </div>
+          </div>
+
+          <span class="topbar-divider" aria-hidden="true"></span>
+
+          <nav class="step-nav" aria-label="Page sections">
+            <a href="#section-setup" class="step-link active" id="nav-setup">Setup</a>
+            <a href="#section-results" class="step-link" id="nav-results">Results</a>
+          </nav>
+
+          <span class="topbar-divider" aria-hidden="true"></span>
+
+          <div class="case-doc">
+            <label class="sr-only" for="case-title">Case Title</label>
+            <input id="case-title" class="title-input" type="text" value="4140 Oil Quench" placeholder="Untitled simulation..." />
+            <span id="status-pill" class="status-pill" role="status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="status-text">Ready</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <input id="file-open-ac3" type="file" accept=".ac3,.AC3" hidden />
+
+          <div class="action-group">
+            <button id="btn-open-ac3" type="button" class="btn btn-subtle" title="Open an existing .AC3 case file">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <span>Open</span>
+            </button>
+            <button id="btn-save-ac3" type="button" class="btn btn-subtle" title="Save current setup as .AC3">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+              <span>Save .AC3</span>
+            </button>
+
+            <div class="dropdown">
+              <button id="btn-export-menu" type="button" class="btn btn-subtle" aria-haspopup="menu" aria-expanded="false">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Export</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="export-menu" class="dropdown-menu" role="menu" hidden>
+                <div class="menu-label">Data &amp; Reports</div>
+                <button type="button" role="menuitem" data-export="pdf"><span>Engineering Report</span><kbd>.PDF</kbd></button>
+                <button type="button" role="menuitem" data-export="xlsx"><span>Excel Workbook</span><kbd>.XLSX</kbd></button>
+                <button type="button" role="menuitem" data-export="prn"><span>Legacy AC3 Output</span><kbd>.PRN</kbd></button>
+                <button type="button" role="menuitem" data-export="tmp"><span>Cooling Matrix</span><kbd>.TMP</kbd></button>
+                <button type="button" role="menuitem" data-export="csv_nodes"><span>Nodes Table</span><kbd>.CSV</kbd></button>
+                <button type="button" role="menuitem" data-export="csv_cooling"><span>Cooling History</span><kbd>.CSV</kbd></button>
+                <button type="button" role="menuitem" data-export="json"><span>Raw JSON Payload</span><kbd>.JSON</kbd></button>
+                <hr class="menu-sep" />
+                <div class="menu-label">Publication Figures (180 DPI)</div>
+                <button type="button" role="menuitem" data-export="png_dashboard"><span>4-Panel Dashboard</span><kbd>.PNG</kbd></button>
+                <button type="button" role="menuitem" data-export="png_cct"><span>CCT Diagram</span><kbd>.PNG</kbd></button>
+                <button type="button" role="menuitem" data-export="png_hardness"><span>Hardness Profile</span><kbd>.PNG</kbd></button>
+                <button type="button" role="menuitem" data-export="png_microstructure"><span>Microstructure</span><kbd>.PNG</kbd></button>
+                <button type="button" role="menuitem" data-export="png_cooling"><span>Cooling Curves</span><kbd>.PNG</kbd></button>
+              </div>
+            </div>
+          </div>
+
+          <button id="btn-theme-toggle" type="button" class="btn btn-icon btn-subtle" title="Switch light / dark theme" aria-label="Switch color theme">
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+          </button>
+
+          <button id="btn-run" type="button" class="btn btn-primary" title="Run simulation (Ctrl+Enter)">
+            <span class="btn-spinner" aria-hidden="true"></span>
+            <svg class="btn-play-ico" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span class="btn-label">Simulate</span>
+            <kbd class="btn-kbd">Ctrl↵</kbd>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <!-- =================================================================
+           SECTION 1: SIMULATION SETUP (INPUT SPECIFICATIONS)
+           ================================================================= -->
+      <section id="section-setup" class="stage-section" aria-labelledby="heading-setup">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-kicker">01</span>
+            <h2 id="heading-setup">Simulation Setup</h2>
+          </div>
+
+          <div class="section-tools">
+            <div class="units-bar" aria-label="Display units">
+              <div class="seg-mini" data-select="unit-length" title="Length unit">
+                <button type="button" class="active" data-val="mm">mm</button>
+                <button type="button" data-val="in">in</button>
+              </div>
+              <select id="unit-length" hidden><option value="mm">mm</option><option value="in">in</option></select>
+
+              <div class="seg-mini" data-select="unit-temp" title="Temperature unit">
+                <button type="button" class="active" data-val="C">°C</button>
+                <button type="button" data-val="F">°F</button>
+              </div>
+              <select id="unit-temp" hidden><option value="C">°C</option><option value="F">°F</option></select>
+
+              <div class="seg-mini" data-select="unit-hardness" title="Hardness scale">
+                <button type="button" class="active" data-val="RC">HRC</button>
+                <button type="button" data-val="HV">HV</button>
+              </div>
+              <select id="unit-hardness" hidden><option value="RC">HRC</option><option value="HV">HV</option></select>
+            </div>
+
+            <label class="switch-pill">
+              <span>Auto-run</span>
+              <input id="auto-run" type="checkbox" class="switch-input" checked />
+            </label>
+          </div>
+        </div>
+
+        <div class="setup-grid">
+          <!-- Card 1: Steel & Alloy Chemistry -->
+          <article class="card setup-card">
+            <div class="card-head">
+              <h3>Alloy Chemistry</h3>
+              <div class="card-head-right">
+                <button id="btn-reset-steel" type="button" class="btn-reset" title="Restore library composition" hidden>↺ Reset</button>
+                <span id="badge-steel" class="sum-badge">4140</span>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="preset-chips" id="steel-quick-chips" aria-label="Common steel presets">
+                <button type="button" class="chip" data-steel="4140">4140</button>
+                <button type="button" class="chip" data-steel="1070">1070</button>
+                <button type="button" class="chip" data-steel="8620">8620</button>
+                <button type="button" class="chip" data-steel="4340">4340</button>
+                <button type="button" class="chip" data-steel="5015">5015</button>
+                <button type="button" class="chip" data-steel="1045">1045</button>
+              </div>
+
+              <div class="field">
+                <label for="steel-search">Steel Grade (173 Library Steels)</label>
+                <div class="combobox" id="steel-combobox">
+                  <svg class="search-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                  <input
+                    id="steel-search"
+                    type="text"
+                    role="combobox"
+                    aria-expanded="false"
+                    aria-autocomplete="list"
+                    aria-controls="steel-listbox"
+                    placeholder="Search or choose steel grade..."
+                    autocomplete="off"
+                  />
+                  <button type="button" id="steel-combo-toggle" class="combo-caret" tabindex="-1" aria-label="Show all steel grades">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <ul id="steel-listbox" class="combo-list" role="listbox" hidden></ul>
+                  <select id="steel-select" hidden aria-hidden="true"></select>
+                </div>
+              </div>
+
+              <div class="comp-grid">
+                <div class="el-cell"><label for="el-C">C</label><div class="unit-input"><input id="el-C" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-Mn">Mn</label><div class="unit-input"><input id="el-Mn" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-Cr">Cr</label><div class="unit-input"><input id="el-Cr" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-Mo">Mo</label><div class="unit-input"><input id="el-Mo" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-Ni">Ni</label><div class="unit-input"><input id="el-Ni" type="number" step="0.01" min="0" max="4" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-Si">Si</label><div class="unit-input"><input id="el-Si" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-V">V</label><div class="unit-input"><input id="el-V" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-Cu">Cu</label><div class="unit-input"><input id="el-Cu" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-Al_W">Al/W</label><div class="unit-input"><input id="el-Al_W" type="number" step="0.01" min="0" max="2" /><span>%</span></div></div>
+                <div class="el-cell"><label for="el-P">P</label><div class="unit-input"><input id="el-P" type="number" step="0.001" min="0" max="0.035" /><span>%</span></div></div>
+              </div>
+
+              <div class="field-inline">
+                <label for="grain-size">ASTM Prior-Austenite Grain Size #</label>
+                <div class="range-pair">
+                  <input id="grain-size-range" type="range" min="4" max="10" step="0.5" value="7" aria-hidden="true" />
+                  <input id="grain-size" type="number" step="0.5" min="4" max="10" value="7" class="num-mini" />
+                </div>
+              </div>
+
+              <div class="alloy-metrics" aria-label="Calculated alloy indices">
+                <div class="alloy-metric">
+                  <span>Carbon Eq. (CE<sub>IIW</sub>)</span>
+                  <strong class="mono" id="metric-ce">—</strong>
+                </div>
+                <div class="alloy-metric">
+                  <span>Total Alloying</span>
+                  <strong class="mono" id="metric-total-alloy">—</strong>
+                </div>
+                <div class="alloy-metric">
+                  <span>Fe Balance</span>
+                  <strong class="mono" id="metric-fe">—</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Part Geometry & Quenchant -->
+          <article class="card setup-card">
+            <div class="card-head">
+              <h3>Part &amp; Quenchant</h3>
+              <span id="badge-quench" class="sum-badge">Ø25 · OIL</span>
+            </div>
+
+            <div class="card-body">
+              <div class="seg-control" role="group" aria-label="Part geometry">
+                <button type="button" class="seg-btn active" data-geom="round">● Round Bar (Cylinder)</button>
+                <button type="button" class="seg-btn" data-geom="flat">▬ Flat Plate</button>
+                <select id="geometry" hidden>
+                  <option value="round">Round Bar</option>
+                  <option value="flat">Flat Plate</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="diameter-mm" id="lbl-diameter">Diameter</label>
+                  <div class="unit-input"><input id="diameter-mm" type="number" step="0.5" min="1" max="760" value="25" /><span>mm</span></div>
+                </div>
+                <div class="field">
+                  <label for="agitation">Agitation</label>
+                  <div class="unit-input"><input id="agitation" type="number" step="1" min="0" max="999" value="0" /><span>cm/s</span></div>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="quenchant-select">Quenchant Medium</label>
+                  <select id="quenchant-select"></select>
+                </div>
+                <div class="field">
+                  <label for="accuracy-mode">FDM Solver Mode</label>
+                  <select id="accuracy-mode">
+                    <option value="1">1 — Fast (Coarse)</option>
+                    <option value="2" selected>2 — Standard AC3</option>
+                    <option value="3">3 — Extended FDM</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-row three">
+                <div class="field compact">
+                  <label for="start-qt">Bath Start</label>
+                  <div class="unit-input"><input id="start-qt" type="number" step="1" min="-101" max="232" value="25" /><span>°C</span></div>
+                </div>
+                <div class="field compact">
+                  <label for="end-qt">Bath End</label>
+                  <div class="unit-input"><input id="end-qt" type="number" step="1" min="-101" max="232" value="25" /><span>°C</span></div>
+                </div>
+                <div class="field compact">
+                  <label for="final-amb">Ambient</label>
+                  <div class="unit-input"><input id="final-amb" type="number" step="1" min="-101" max="232" value="25" /><span>°C</span></div>
+                </div>
+              </div>
+
+              <div class="ht-box">
+                <div class="ht-trigger-bar">
+                  <div class="ht-trigger-info">
+                    <span class="ht-trigger-title">Heat Transfer Curve h(T)</span>
+                    <span id="ht-mod-badge" class="mod-pill" hidden>Modified</span>
+                  </div>
+                  <div class="ht-trigger-actions">
+                    <button id="btn-reset-ht" type="button" class="btn-reset" title="Reset h(T) to quenchant preset" hidden>↺ Reset</button>
+                    <button id="btn-open-ht-modal" type="button" class="btn btn-sm btn-subtle">Edit h(T) Table…</button>
+                  </div>
+                </div>
+                <div class="mini-canvas-wrap">
+                  <canvas id="canvas-ht-preview" height="92"></canvas>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Thermal Cycle & Carburizing -->
+          <article class="card setup-card">
+            <div class="card-head">
+              <h3>Thermal Cycle &amp; Carburizing</h3>
+              <span id="badge-cycle" class="sum-badge">860° → 400°</span>
+            </div>
+
+            <div class="card-body">
+              <div class="cycle-preview" aria-hidden="true">
+                <svg id="svg-cycle" viewBox="0 0 280 68" width="100%" height="68"></svg>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="aus-temp">Austenitizing Temp</label>
+                  <div class="unit-input"><input id="aus-temp" type="number" step="5" min="750" max="1050" value="860" /><span>°C</span></div>
+                </div>
+                <div class="field">
+                  <label for="aus-time">Soak Time</label>
+                  <div class="unit-input"><input id="aus-time" type="number" step="5" min="1" max="6000" value="60" /><span>min</span></div>
+                </div>
+              </div>
+
+              <div class="field-row three">
+                <div class="field compact">
+                  <label for="temper-temp">Temper</label>
+                  <div class="unit-input"><input id="temper-temp" type="number" step="5" min="21" max="676" value="400" /><span>°C</span></div>
+                </div>
+                <div class="field compact">
+                  <label for="temper-time">Time</label>
+                  <div class="unit-input"><input id="temper-time" type="number" step="5" min="1" max="6000" value="60" /><span>min</span></div>
+                </div>
+                <div class="field compact">
+                  <label for="temper-factor">Factor</label>
+                  <input id="temper-factor" type="number" step="0.05" min="0.7" max="1.5" value="1.0" />
+                </div>
+              </div>
+
+              <div class="carb-box">
+                <label class="switch-row">
+                  <span class="carb-title">
+                    Surface Carburizing
+                    <span id="badge-carb" class="sum-badge muted">Off</span>
+                  </span>
+                  <input id="carb-enabled" type="checkbox" class="switch-input" />
+                </label>
+
+                <div id="carb-controls" class="carb-fields is-disabled">
+                  <div class="field-row">
+                    <div class="field compact">
+                      <label for="carb-csurf">Surface Carbon</label>
+                      <div class="unit-input"><input id="carb-csurf" type="number" step="0.05" min="0.1" max="2.0" value="0.90" disabled /><span>%C</span></div>
+                    </div>
+                    <div class="field compact">
+                      <label for="carb-depth">Case Depth</label>
+                      <div class="unit-input"><input id="carb-depth" type="number" step="0.1" min="0" max="380" value="1.5" disabled /><span>mm</span></div>
+                    </div>
+                  </div>
+                  <div class="mini-canvas-wrap">
+                    <canvas id="canvas-carb-preview" height="92"></canvas>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Transition Action Strip -->
+        <div class="setup-cta-bar">
+          <div class="cta-summary" id="setup-summary-line">4140 · Ø25 mm Round · OIL Quench · 860°C → 400°C</div>
+          <button id="btn-run-scroll" type="button" class="btn btn-primary btn-lg">
+            <span>Run Simulation &amp; View Results</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <!-- =================================================================
+           SECTION 2: RESULTS & ANALYSIS (SCROLL DOWN)
+           ================================================================= -->
+      <section id="section-results" class="stage-section results-section" aria-labelledby="heading-results">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-kicker">02</span>
+            <h2 id="heading-results">Results &amp; Analysis</h2>
+            <span class="section-meta mono" id="results-subtitle">4140 · Ø25 mm · OIL Quench · 860°C → 400°C</span>
+          </div>
+
+          <a href="#section-setup" class="btn btn-subtle btn-sm">↑ Setup</a>
+        </div>
+
+        <div id="alert-banner" class="alert-banner" role="alert" hidden></div>
+
+        <!-- Unified Telemetry Readout Strip -->
+        <div class="kpi-strip" aria-label="Key simulation metrics">
+          <div class="kpi-cell">
+            <div class="kpi-top">
+              <span class="kpi-label">Surface Hardness</span>
+              <span class="kpi-tag" id="kpi-surf-m">M —%</span>
+            </div>
+            <div class="kpi-val" id="kpi-surf-h">—</div>
+            <div class="kpi-phase-bar" id="bar-surf" title="Surface phase distribution"></div>
+          </div>
+
+          <div class="kpi-cell">
+            <div class="kpi-top">
+              <span class="kpi-label">Core Hardness</span>
+              <span class="kpi-tag" id="kpi-core-m">M —%</span>
+            </div>
+            <div class="kpi-val" id="kpi-core-h">—</div>
+            <div class="kpi-phase-bar" id="bar-core" title="Core phase distribution"></div>
+          </div>
+
+          <div class="kpi-cell">
+            <div class="kpi-top">
+              <span class="kpi-label">Critical Temperatures</span>
+              <span class="kpi-tag" id="kpi-bs">Bs —</span>
+            </div>
+            <div class="kpi-val" id="kpi-ac">—</div>
+            <div class="kpi-sub">Ac1 / Ac3 equilibrium</div>
+          </div>
+
+          <div class="kpi-cell">
+            <div class="kpi-top">
+              <span class="kpi-label">Martensite Start / Finish</span>
+              <span class="kpi-tag" id="kpi-ecd">ECD —</span>
+            </div>
+            <div class="kpi-val" id="kpi-ms">—</div>
+            <div class="kpi-sub" id="kpi-cr">Surface CR₇₀₀: —</div>
+          </div>
+        </div>
+
+        <!-- Results Navigation Tabs -->
+        <div class="tabs-bar">
+          <div role="tablist" aria-label="Simulation views" class="tablist">
+            <button type="button" role="tab" id="tab-overview" aria-selected="true" data-panel="panel-overview">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span>Overview</span>
+            </button>
+            <button type="button" role="tab" id="tab-cct" aria-selected="false" data-panel="panel-cct">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16c2-6 5-10 12-10"/><path d="M10 17c2-4 5-6 9-6"/></svg>
+              <span>CCT Diagram</span>
+            </button>
+            <button type="button" role="tab" id="tab-hardness" aria-selected="false" data-panel="panel-hardness">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 7 9 10 15 14 21 17"/><polyline points="3 12 9 14 15 17 21 19" stroke-dasharray="3 2"/></svg>
+              <span>Hardness &amp; %C</span>
+            </button>
+            <button type="button" role="tab" id="tab-micro" aria-selected="false" data-panel="panel-micro">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M3 21h18"/></svg>
+              <span>Microstructure</span>
+            </button>
+            <button type="button" role="tab" id="tab-cooling" aria-selected="false" data-panel="panel-cooling">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              <span>Cooling &amp; h(T)</span>
+            </button>
+            <button type="button" role="tab" id="tab-table" aria-selected="false" data-panel="panel-table">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+              <span>Data Table</span>
+            </button>
+            <button type="button" role="tab" id="tab-sweep" aria-selected="false" data-panel="panel-sweep">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="18" r="2"/><circle cx="12" cy="11" r="2"/><circle cx="19" cy="6" r="2"/><path d="M6.5 16.5l4-4m3-2.5l4-3"/></svg>
+              <span>Parametric Sweep</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="panels-host">
+          <!-- 1. Overview -->
+          <section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview">
+            <div class="panel-inner dashboard-grid">
+              <div class="card chart-card">
+                <div class="card-head">
+                  <h3>CCT Diagram &amp; Cooling Overlay</h3>
+                  <button type="button" class="btn-link" data-jump="tab-cct">Inspect ↗</button>
+                </div>
+                <div class="canvas-box"><canvas id="cv-ov-cct"></canvas></div>
+              </div>
+              <div class="card chart-card">
+                <div class="card-head">
+                  <h3>Hardness &amp; Carbon Profile</h3>
+                  <button type="button" class="btn-link" data-jump="tab-hardness">Inspect ↗</button>
+                </div>
+                <div class="canvas-box"><canvas id="cv-ov-hardness"></canvas></div>
+              </div>
+              <div class="card chart-card">
+                <div class="card-head">
+                  <h3>Microstructure Distribution</h3>
+                  <button type="button" class="btn-link" data-jump="tab-micro">Inspect ↗</button>
+                </div>
+                <div class="canvas-box"><canvas id="cv-ov-micro"></canvas></div>
+                <div class="legend-bar compact-legend" id="legend-ov-micro"></div>
+              </div>
+              <div class="card chart-card">
+                <div class="card-head">
+                  <h3>Cooling Curves (T vs. t)</h3>
+                  <button type="button" class="btn-link" data-jump="tab-cooling">Inspect ↗</button>
+                </div>
+                <div class="canvas-box"><canvas id="cv-ov-cooling"></canvas></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 2. CCT Diagram -->
+          <section role="tabpanel" id="panel-cct" aria-labelledby="tab-cct" hidden="until-found">
+            <div class="panel-inner">
+              <div class="card chart-card tall">
+                <div class="card-head">
+                  <h3>Continuous Cooling Transformation (CCT) Diagram</h3>
+                  <div class="inline-controls">
+                    <label class="chip-toggle"><input id="cct-show-cooling" type="checkbox" checked /> Cooling curves</label>
+                    <label class="chip-toggle"><input id="cct-show-core" type="checkbox" checked /> Core CCT</label>
+                    <button type="button" class="btn btn-sm btn-subtle" data-dl-canvas="cv-cct" data-dl-name="cct_diagram.png">Save PNG</button>
+                  </div>
+                </div>
+                <div class="canvas-box"><canvas id="cv-cct"></canvas></div>
+                <div class="legend-bar" id="legend-cct"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. Hardness & Carbon -->
+          <section role="tabpanel" id="panel-hardness" aria-labelledby="tab-hardness" hidden="until-found">
+            <div class="panel-inner">
+              <div class="card chart-card tall">
+                <div class="card-head">
+                  <h3>Hardness &amp; Carbon Profile vs. Depth</h3>
+                  <div class="inline-controls">
+                    <label class="chip-toggle"><input id="hrd-show-carbon" type="checkbox" checked /> %C overlay</label>
+                    <button type="button" class="btn btn-sm btn-subtle" data-dl-canvas="cv-hardness" data-dl-name="hardness_profile.png">Save PNG</button>
+                  </div>
+                </div>
+                <div class="canvas-box"><canvas id="cv-hardness"></canvas></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 4. Microstructure -->
+          <section role="tabpanel" id="panel-micro" aria-labelledby="tab-micro" hidden="until-found">
+            <div class="panel-inner">
+              <div class="card chart-card tall">
+                <div class="card-head">
+                  <h3>Phase Evolution Across Section Depth</h3>
+                  <div class="inline-controls">
+                    <button type="button" id="btn-phase-play" class="btn btn-sm btn-subtle">▶ Play Quench</button>
+                    <button type="button" class="btn btn-sm btn-subtle" data-dl-canvas="cv-micro" data-dl-name="microstructure.png">Save PNG</button>
+                  </div>
+                </div>
+                <div class="scrubber-bar">
+                  <span class="scrubber-lbl">Quench Timeline</span>
+                  <input id="phase-step-slider" type="range" min="0" max="53" value="53" />
+                  <span id="phase-step-readout" class="scrubber-pill mono">Final</span>
+                </div>
+                <div class="canvas-box"><canvas id="cv-micro"></canvas></div>
+                <div class="legend-bar" id="legend-micro"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 5. Cooling & h(T) -->
+          <section role="tabpanel" id="panel-cooling" aria-labelledby="tab-cooling" hidden="until-found">
+            <div class="panel-inner split-grid">
+              <div class="card chart-card">
+                <div class="card-head">
+                  <h3>Section Cooling Curves</h3>
+                  <button type="button" class="btn btn-sm btn-subtle" data-dl-canvas="cv-cooling" data-dl-name="cooling_curves.png">Save PNG</button>
+                </div>
+                <div class="canvas-box"><canvas id="cv-cooling"></canvas></div>
+              </div>
+              <div class="card chart-card">
+                <div class="card-head">
+                  <h3>Quenchant Curve h(T)</h3>
+                  <button type="button" class="btn btn-sm btn-subtle" data-dl-canvas="cv-ht" data-dl-name="quenchant_ht.png">Save PNG</button>
+                </div>
+                <div class="canvas-box"><canvas id="cv-ht"></canvas></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 6. Data Table -->
+          <section role="tabpanel" id="panel-table" aria-labelledby="tab-table" hidden="until-found">
+            <div class="panel-inner">
+              <div class="card table-card">
+                <div class="card-head">
+                  <h3 id="nodes-table-caption">Metallurgical Results — 20 Radial Nodes</h3>
+                  <div class="inline-controls">
+                    <button type="button" id="btn-toggle-prn" class="btn btn-sm btn-subtle">Raw .PRN</button>
+                    <button type="button" id="btn-copy-table" class="btn btn-sm btn-subtle">Copy TSV</button>
+                  </div>
+                </div>
+                <div id="nodes-table-view">
+                  <div tabindex="0" role="region" aria-labelledby="nodes-table-caption" class="table-wrapper">
+                    <table id="nodes-table">
+                      <thead>
+                        <tr>
+                          <th>Node</th>
+                          <th id="th-depth">Depth (mm)</th>
+                          <th>%C</th>
+                          <th>Phase Mix</th>
+                          <th>Fe₃C</th>
+                          <th>Mart.</th>
+                          <th>Bain.</th>
+                          <th>Pearl.</th>
+                          <th>Ferr.</th>
+                          <th>Aust.</th>
+                          <th id="th-asqu">ASQU (RC)</th>
+                          <th id="th-tmpr">TMPR (RC)</th>
+                          <th>CR₇₀₀ (°C/h)</th>
+                        </tr>
+                      </thead>
+                      <tbody id="nodes-tbody"></tbody>
+                    </table>
+                  </div>
+                </div>
+                <pre id="prn-preview" class="prn-box" hidden></pre>
+              </div>
+            </div>
+          </section>
+
+          <!-- 7. Parametric Sweep -->
+          <section role="tabpanel" id="panel-sweep" aria-labelledby="tab-sweep" hidden="until-found">
+            <div class="panel-inner">
+              <div class="card sweep-controls-card">
+                <div class="card-head">
+                  <h3>Parametric Sweep Explorer</h3>
+                  <div class="segmented" role="radiogroup" aria-label="Sweep dimension">
+                    <label><input type="radio" name="sweep-mode" value="1d" checked /> <span>1D Line Sweep</span></label>
+                    <label><input type="radio" name="sweep-mode" value="2d" /> <span>2D Heatmap</span></label>
+                  </div>
+                </div>
+
+                <div class="sweep-form">
+                  <div class="field">
+                    <label for="sw-metric">Target Metric</label>
+                    <select id="sw-metric"></select>
+                  </div>
+
+                  <div class="field">
+                    <label for="sw-px">Parameter X</label>
+                    <select id="sw-px"></select>
+                  </div>
+                  <div class="field compact"><label for="sw-x-start">X Start</label><input id="sw-x-start" type="number" step="any" value="5" /></div>
+                  <div class="field compact"><label for="sw-x-end">X End</label><input id="sw-x-end" type="number" step="any" value="80" /></div>
+                  <div class="field compact"><label for="sw-x-steps">Steps</label><input id="sw-x-steps" type="number" min="2" max="40" value="10" /></div>
+
+                  <div class="field sweep-y-only" hidden>
+                    <label for="sw-py">Parameter Y</label>
+                    <select id="sw-py"></select>
+                  </div>
+                  <div class="field compact sweep-y-only" hidden><label for="sw-y-start">Y Start</label><input id="sw-y-start" type="number" step="any" value="200" /></div>
+                  <div class="field compact sweep-y-only" hidden><label for="sw-y-end">Y End</label><input id="sw-y-end" type="number" step="any" value="600" /></div>
+                  <div class="field compact sweep-y-only" hidden><label for="sw-y-steps">Steps</label><input id="sw-y-steps" type="number" min="2" max="14" value="6" /></div>
+
+                  <div class="sweep-btns">
+                    <button id="btn-run-sweep" type="button" class="btn btn-primary">Run Sweep</button>
+                    <button id="btn-export-sweep" type="button" class="btn btn-subtle" disabled>Export CSV</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card chart-card tall">
+                <div class="card-head">
+                  <h3 id="sweep-chart-title">Sweep Output</h3>
+                  <button type="button" class="btn btn-sm btn-subtle" data-dl-canvas="cv-sweep" data-dl-name="sweep_result.png">Save PNG</button>
+                </div>
+                <div class="canvas-box"><canvas id="cv-sweep"></canvas></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+
+  <!-- Native Modal Dialog for Editing Custom h(T) Table (Zero Layout Shift) -->
+  <dialog id="dlg-ht" class="modal-dialog" closedby="any" aria-labelledby="dlg-ht-title">
+    <div class="modal-head">
+      <div>
+        <h1 id="dlg-ht-title">Quenchant Heat Transfer Curve h(T)</h1>
+        <p class="modal-sub" id="dlg-ht-sub">Editing custom values in cal/(cm²·s·°C) from 0 °C to 900 °C</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn btn-icon btn-subtle" aria-label="Close dialog">✕</button>
+      </form>
+    </div>
+
+    <div class="modal-body ht-modal-grid">
+      <div class="h-grid" id="h-table-inputs"></div>
+      <div class="ht-modal-chart">
+        <div class="ht-modal-chart-label">
+          <span>Live Curve Preview</span>
+          <span id="ht-modal-readout" class="mono ht-modal-readout"></span>
+        </div>
+        <div class="canvas-box ht-modal-canvas-box"><canvas id="cv-ht-modal"></canvas></div>
+      </div>
+    </div>
+
+    <div class="modal-foot">
+      <button id="btn-modal-reset-ht" type="button" class="btn btn-subtle">↺ Reset to Preset Defaults</button>
+      <form method="dialog">
+        <button type="submit" class="btn btn-primary" autofocus>Done</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="/static/api.js"></script>
+  <script src="/static/charts.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

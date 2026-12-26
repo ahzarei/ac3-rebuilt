@@ -1,6 +1,18 @@
-# MMI AC3 v1.2 — Exact Decompiled Python Engine (`ac3-rebuilt v1.0.0`)
+# MMI AC3 v1.2 — Exact Decompiled Python Engine & Web GUI (`ac3-rebuilt v1.0.0`)
 
-A verbatim, binary-verified Python rebuild of **MMI AC3 v1.2** (1989 MS-DOS QuickBASIC 4.5 steel heat-treatment simulator, `AC3.EXE`), verified against **200 immutable SHA-256-locked real `AC3.EXE` Golden cases**, **50 unseen Holdout cases**, and **`E15_UQH0.AC3` Mode-3**.
+A verbatim, binary-verified Python rebuild of **MMI AC3 v1.2** (1989 MS-DOS QuickBASIC 4.5 steel heat-treatment simulator, `AC3.EXE`), verified against **200 immutable SHA-256-locked real `AC3.EXE` Golden cases**, **50 unseen Holdout cases**, **199 independent adversarial holdout cases**, and **`E15_UQH0.AC3` Mode-3**.
+
+> **Live Web App (runs 100% in your browser via Pyodide WebAssembly):**
+> **[https://ahzarei.github.io/ac3-rebuilt/](https://ahzarei.github.io/ac3-rebuilt/)**
+
+## Interactive Web GUI
+
+Use the **live web version directly on GitHub Pages** (zero install — runs the exact `ac3_engine` Python code + NumPy inside a Pyodide Web Worker), or run locally with FastAPI for instant native Python execution and full PDF/XLSX export:
+
+```bash
+pip install -e ".[gui]"
+python -m ac3_engine.gui
+```
 
 ## Verification Highlights
 

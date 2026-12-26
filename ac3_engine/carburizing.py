@@ -18,6 +18,11 @@ import math
 from pathlib import Path
 import numpy as np
 
+try:
+    from scipy.special import erfc as _erfc
+except ImportError:
+    _erfc = np.vectorize(math.erfc)
+
 from .exceptions import AC3FileFormatError
 
 AC3_CARB_WEIGHTS = np.array(
@@ -148,11 +153,9 @@ def generate_carburized_profile(
     lo, hi = 0.0, 4.0
     for _ in range(40):
         mid = 0.5 * (lo + hi)
-        if math.erfc(mid) > y_target:
+        if float(_erfc(mid)) > y_target:
             lo = mid
         else:
             hi = mid
     two_sqrt_dt = case_depth_mm / max(1e-6, 0.5 * (lo + hi))
-    scaled = np.asarray(depths_mm, dtype=float) / two_sqrt_dt
-    erfc_vals = np.fromiter((math.erfc(float(v)) for v in scaled.flat), dtype=float, count=scaled.size).reshape(scaled.shape)
-    return c_core + (c_surface - c_core) * erfc_vals
+    return c_core + (c_surface - c_core) * np.asarray(_erfc(depths_mm / two_sqrt_dt), dtype=float)
