@@ -9,13 +9,36 @@ function postProgress(stage) {
   self.postMessage({ type: "progress", stage });
 }
 
+async function loadNumpyWithRetry(py, attempts = 2) {
+  let lastErr = null;
+  for (let i = 1; i <= attempts; i++) {
+    try {
+      postProgress(i === 1 ? "Loading NumPy…" : `Retrying NumPy (${i}/${attempts})…`);
+      await py.loadPackage("numpy", {
+        messageCallback: (msg) => {
+          if (msg && /Loading|Loaded/i.test(msg)) {
+            postProgress(msg.length > 26 ? msg.slice(0, 26) + "…" : msg);
+          }
+        },
+        errorCallback: (err) => {
+          postProgress("NumPy warning: " + String(err).slice(0, 32));
+        },
+      });
+      return;
+    } catch (err) {
+      lastErr = err;
+      if (i < attempts) await new Promise((r) => setTimeout(r, 1200));
+    }
+  }
+  throw lastErr || new Error("Failed to load NumPy");
+}
+
 async function boot(bundleUrl) {
   postProgress("Loading Python…");
   importScripts(PYODIDE_BASE + "pyodide.js");
   pyodide = await loadPyodide({ indexURL: PYODIDE_BASE });
 
-  postProgress("Loading NumPy…");
-  await pyodide.loadPackage("numpy");
+  await loadNumpyWithRetry(pyodide, 2);
 
   postProgress("Loading AC3…");
   const resp = await fetch(bundleUrl);
