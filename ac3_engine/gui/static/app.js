@@ -26,6 +26,10 @@
     const txt = $("status-text");
     if (txt) txt.textContent = text;
     if (pill) pill.className = "status-pill" + (kind ? " " + kind : "");
+    const mPill = $("mobile-status");
+    const mTxt = $("mobile-status-text");
+    if (mTxt) mTxt.textContent = text;
+    if (mPill) mPill.className = "status-pill" + (kind ? " " + kind : "");
   }
 
   function showAlert(msg) {
@@ -911,16 +915,20 @@
     refreshElementHighlights();
     refreshInspectorBadges();
 
-    // Scrollspy for 1. Setup / 2. Results header nav
+    // Scrollspy for 1. Setup / 2. Results header nav (desktop + mobile)
     const navSetup = $("nav-setup");
     const navResults = $("nav-results");
+    const mNavSetup = $("m-nav-setup");
+    const mNavResults = $("m-nav-results");
     const secResults = $("section-results");
-    if (navSetup && navResults && secResults && "IntersectionObserver" in window) {
+    if (secResults && "IntersectionObserver" in window) {
       const obs = new IntersectionObserver(
         (entries) => {
           const inResults = entries[0].isIntersecting;
-          navSetup.classList.toggle("active", !inResults);
-          navResults.classList.toggle("active", inResults);
+          if (navSetup) navSetup.classList.toggle("active", !inResults);
+          if (navResults) navResults.classList.toggle("active", inResults);
+          if (mNavSetup) mNavSetup.classList.toggle("active", !inResults);
+          if (mNavResults) mNavResults.classList.toggle("active", inResults);
         },
         { rootMargin: "-35% 0px -55% 0px" }
       );
@@ -1218,6 +1226,16 @@
       clearTimeout(window._ac3ResizeT);
       window._ac3ResizeT = setTimeout(redrawAll, 100);
     });
+    if ("ResizeObserver" in window) {
+      const panelsHost = document.querySelector(".panels-host");
+      if (panelsHost) {
+        let roTimer = null;
+        new ResizeObserver(() => {
+          clearTimeout(roTimer);
+          roTimer = setTimeout(redrawAll, 80);
+        }).observe(panelsHost);
+      }
+    }
 
     runSimulation();
   }

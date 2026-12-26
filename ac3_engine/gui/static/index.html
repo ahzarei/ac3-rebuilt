@@ -2,8 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f6f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#101316" media="(prefers-color-scheme: dark)" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <script>
     try {
       const saved = localStorage.getItem("ac3-color-scheme");
@@ -25,6 +28,7 @@
             <span class="brand-mark" aria-hidden="true">AC3</span>
             <div class="brand-text">
               <h1>MMI AC3 <span class="ver-text">1.2</span></h1>
+              <a class="author-byline" href="https://github.com/ahzarei" target="_blank" rel="noopener">by Amirhossein Zarei</a>
             </div>
           </div>
 
@@ -51,19 +55,19 @@
           <input id="file-open-ac3" type="file" accept=".ac3,.AC3" hidden />
 
           <div class="action-group">
-            <button id="btn-open-ac3" type="button" class="btn btn-subtle" title="Open an existing .AC3 case file">
+            <button id="btn-open-ac3" type="button" class="btn btn-subtle btn-file-act" title="Open an existing .AC3 case file">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-              <span>Open</span>
+              <span class="act-lbl">Open</span>
             </button>
-            <button id="btn-save-ac3" type="button" class="btn btn-subtle" title="Save current setup as .AC3">
+            <button id="btn-save-ac3" type="button" class="btn btn-subtle btn-file-act" title="Save current setup as .AC3">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
-              <span>Save .AC3</span>
+              <span class="act-lbl">Save .AC3</span>
             </button>
 
             <div class="dropdown">
               <button id="btn-export-menu" type="button" class="btn btn-subtle" aria-haspopup="menu" aria-expanded="false">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>Export</span>
+                <span class="act-lbl">Export</span>
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
               <div id="export-menu" class="dropdown-menu" role="menu" hidden>
@@ -98,6 +102,17 @@
             <kbd class="btn-kbd">Ctrl↵</kbd>
           </button>
         </div>
+      </div>
+    <!-- Mobile-only quick nav bar inside sticky header -->
+      <div class="mobile-subbar" aria-label="Mobile quick controls">
+        <nav class="mobile-nav" aria-label="Page sections">
+          <a href="#section-setup" class="m-nav-link active" id="m-nav-setup">01 Setup</a>
+          <a href="#section-results" class="m-nav-link" id="m-nav-results">02 Results</a>
+        </nav>
+        <span id="mobile-status" class="status-pill" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="mobile-status-text">Ready</span>
+        </span>
       </div>
     </header>
 
@@ -671,6 +686,20 @@
         </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-author">
+          <strong>MMI AC3 v1.2</strong> — Rebuilt &amp; Engineered by
+          <a href="https://github.com/ahzarei" target="_blank" rel="noopener" class="author-link">Amirhossein Zarei</a>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/ahzarei/ac3-rebuilt" target="_blank" rel="noopener">GitHub Repository</a>
+          <span aria-hidden="true">·</span>
+          <span>Runs locally in browser via Pyodide WebAssembly</span>
+        </div>
+      </div>
+    </footer>
   </div>
 
   <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
