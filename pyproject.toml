@@ -9,6 +9,11 @@ description = "Exact decompiled Python rebuild of MMI AC3 v1.2 steel heat-treatm
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
+authors = [{name = "Amirhossein Zarei"}]
+
+[project.urls]
+Homepage = "https://ahzarei.github.io/ac3-rebuilt/"
+Repository = "https://github.com/ahzarei/ac3-rebuilt"
 dependencies = [
     "numpy>=1.24",
     "matplotlib>=3.7",

@@ -1,6 +1,16 @@
-/* MMI AC3 v1.2 — Workbench Frontend Controller */
+/* MMI AC3 v1.2 — Workbench Frontend Controller
+ * Author: Amirhossein Zarei (ahzarei) — https://github.com/ahzarei/ac3-rebuilt
+ */
 (function () {
   "use strict";
+
+  const AC3_PROVENANCE = Object.freeze({
+    author: "Amirhossein Zarei",
+    handle: "ahzarei",
+    repo: "https://github.com/ahzarei/ac3-rebuilt",
+    sig: "eyJhdXRob3IiOiJBbWlyaG9zc2VpbiBaYXJlaSIsImhhbmRsZSI6ImFoemFyZWkiLCJyZXBvIjoiaHR0cHM6Ly9naXRodWIuY29tL2FoemFyZWkvYWMzLXJlYnVpbHQiLCJwcm9qZWN0IjoiYWMzLXJlYnVpbHQiLCJ5ZWFyIjoyMDI2fQ==",
+  });
+  window.AC3_PROVENANCE = AC3_PROVENANCE;
 
   const ELS = ["C", "Mn", "Ni", "Cr", "Mo", "Si", "V", "Cu", "Al_W", "P"];
   const state = {
@@ -157,6 +167,7 @@
     const fill = `${path} L 252 60 L 8 60 Z`;
 
     svg.innerHTML = `
+      <metadata>MMI AC3 v1.2 | ${AC3_PROVENANCE.author} (${AC3_PROVENANCE.handle}) | ${AC3_PROVENANCE.repo}</metadata>
       <path d="${fill}" fill="var(--accent)" fill-opacity="0.07"/>
       <path d="${path}" fill="none" stroke="var(--text)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="74" cy="${yAus}" r="2.5" fill="var(--accent)"/>
@@ -1209,7 +1220,21 @@
       btn.addEventListener("click", () => {
         const cv = $(btn.dataset.dlCanvas);
         if (!cv) return;
-        cv.toBlob((blob) => {
+        // Stamp subtle provenance footer onto exported PNG copy without touching live canvas
+        const out = document.createElement("canvas");
+        out.width = cv.width;
+        out.height = cv.height;
+        const octx = out.getContext("2d");
+        octx.drawImage(cv, 0, 0);
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        octx.save();
+        octx.font = `${Math.round(9 * dpr)}px 'JetBrains Mono', Consolas, monospace`;
+        octx.fillStyle = "rgba(120, 130, 142, 0.55)";
+        octx.textAlign = "right";
+        octx.textBaseline = "bottom";
+        octx.fillText(`AC3 v1.2 · ${AC3_PROVENANCE.author} (${AC3_PROVENANCE.handle})`, out.width - 8 * dpr, out.height - 4 * dpr);
+        octx.restore();
+        out.toBlob((blob) => {
           if (blob) triggerDownload(blob, btn.dataset.dlName || "chart.png");
         });
       });

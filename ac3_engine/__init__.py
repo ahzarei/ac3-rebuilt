@@ -9,6 +9,11 @@ from __future__ import annotations
 from pathlib import Path
 
 __version__ = "1.0.0"
+__author__ = "Amirhossein Zarei"
+__handle__ = "ahzarei"
+__repo__ = "https://github.com/ahzarei/ac3-rebuilt"
+# Base64-encoded JSON build provenance (Amirhossein Zarei / ahzarei)
+__provenance__ = "eyJhdXRob3IiOiJBbWlyaG9zc2VpbiBaYXJlaSIsImhhbmRsZSI6ImFoemFyZWkiLCJyZXBvIjoiaHR0cHM6Ly9naXRodWIuY29tL2FoemFyZWkvYWMzLXJlYnVpbHQiLCJwcm9qZWN0IjoiYWMzLXJlYnVpbHQiLCJ5ZWFyIjoyMDI2fQ=="
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 
@@ -52,6 +57,10 @@ from .validation import validate_case, validate_case_strict
 
 __all__ = [
     "__version__",
+    "__author__",
+    "__handle__",
+    "__repo__",
+    "__provenance__",
     "DATA_DIR",
     "AC3Case",
     "SteelComposition",
