@@ -351,8 +351,7 @@
       if (s.Mo > 0) alloys.push(`Mo ${s.Mo.toFixed(2)}`);
       if (s.Ni > 0) alloys.push(`Ni ${s.Ni.toFixed(2)}`);
       li.innerHTML = `<span class="combo-name">${s.name}</span><span class="combo-meta">${alloys.join(" · ")}</span>`;
-      li.addEventListener("pointerdown", (ev) => {
-        ev.preventDefault();
+      li.addEventListener("click", () => {
         closeSteelCombo();
         applySteelPreset(s.name);
       });
@@ -995,6 +994,7 @@
     });
 
     // Unified Searchable Steel Combobox
+    const steelBox = $("steel-combobox");
     const steelInp = $("steel-search");
     const steelList = $("steel-listbox");
     const steelToggle = $("steel-combo-toggle");
@@ -1002,6 +1002,9 @@
       steelInp.addEventListener("focus", () => {
         steelInp.select();
         openSteelCombo(true);
+      });
+      steelInp.addEventListener("click", () => {
+        if (steelList.hidden) openSteelCombo(true);
       });
       steelInp.addEventListener("input", () => {
         populateSteels(steelInp.value);
@@ -1032,16 +1035,19 @@
           ev.preventDefault();
           closeSteelCombo();
           steelInp.blur();
+        } else if (ev.key === "Tab") {
+          closeSteelCombo();
         }
       });
-      steelInp.addEventListener("blur", () => {
-        setTimeout(() => {
-          if (!steelList.hidden) closeSteelCombo();
-        }, 120);
+      // Close ONLY on clicks outside the combobox so scrollbar drag & touch scroll never dismiss the list
+      document.addEventListener("pointerdown", (ev) => {
+        if (!steelList.hidden && steelBox && !steelBox.contains(ev.target)) {
+          closeSteelCombo();
+        }
       });
       if (steelToggle) {
-        steelToggle.addEventListener("pointerdown", (ev) => {
-          ev.preventDefault();
+        steelToggle.addEventListener("click", (ev) => {
+          ev.stopPropagation();
           if (steelList.hidden) {
             steelInp.focus();
             openSteelCombo(true);
