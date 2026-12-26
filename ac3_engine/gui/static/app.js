@@ -1146,10 +1146,12 @@
       });
     });
 
-    // Open / Save .AC3
+    // Open / Save .AC3 (desktop buttons + mobile menu items)
     $("btn-open-ac3").addEventListener("click", () => $("file-open-ac3").click());
     $("file-open-ac3").addEventListener("change", (e) => openAC3(e.target.files[0]));
     $("btn-save-ac3").addEventListener("click", saveAC3);
+    if ($("m-btn-open")) $("m-btn-open").addEventListener("click", () => { expMenu.hidden = true; $("file-open-ac3").click(); });
+    if ($("m-btn-save")) $("m-btn-save").addEventListener("click", () => { expMenu.hidden = true; saveAC3(); });
 
     ["cct-show-cooling", "cct-show-core", "hrd-show-carbon"].forEach((id) => {
       $(id).addEventListener("change", redrawAll);
