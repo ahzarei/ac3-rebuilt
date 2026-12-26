@@ -12,6 +12,9 @@ A verbatim, binary-verified Python rebuild of **MMI AC3 v1.2** (1989 MS-DOS Quic
 | **Carburizing (`Depth`, `%C`)** | `199/199` (100.0%) | `199/199` (100.0%) | `199/199` (100.0%) |
 | **`E15_UQH0.AC3` Mode-3 (Unique Ho)** | PASS | PASS | **PASS (`0°C`, `0.0 RC`, `0.1%`)** |
 | **50 Unseen Holdout Cases (`seed=999999`)** | `49/50` (98.0%) | `46/50` (92.0%) | `46/50` (92.0%) |
+| **199 Independent Adversarial Holdout Cases (`HS001..HS100` + `HR001..HR100`)** | **`194/199` (97.5%)** | **`180/199` (90.5%)** | **`175/199` (87.9%)** |
+| — Holdout Hardness Accuracy (`6,760` RC + `840` HV unseen cells) | `Overall MAE = 0.0024 RC` | `Max = 0.3 RC` | `HV MAE = 0.13 HV` (`Max = 2.1 HV`) |
+| — Holdout Thermal Accuracy (`213,840` unseen cells) | `198/198` (100.0%) | `198/198` (100.0%) | `197/198` `0°C` exact (`Max = 1°C`) |
 | **Coursework Sweeps (`1070`, `5015`, Carburizing)** | `MAE = 0.006 RC` | `1070 = 0.000 RC` | `5015 Tmpr = 0.010 RC` |
 
 ## Architecture
